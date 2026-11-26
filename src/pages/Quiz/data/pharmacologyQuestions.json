@@ -243,7 +243,7 @@
     "id": "ph-endocrine-1",
     "topicId": "methimazole",
     "category": "Endocrine",
-    "question_fa": "کدام نکته فارماکولوژیک درباره Methimazole و Propylthiouracil (PTU) در اوایل بارداری صحیح است؟",
+    "question_fa": "در اوایل بارداری (سه‌ماهه‌ی اول)، کدام دارو برای درمان پرکاری تیروئید ترجیح داده می‌شود؟",
     "options": [
       {
         "id": "a",
@@ -693,7 +693,7 @@
     "id": "ph-antiparasitic-2",
     "topicId": "praziquantel",
     "category": "Antiparasitic",
-    "question_fa": "در Neurocysticercosis، التهاب پس از مرگ انگل با کدام مکانیسم ممکن است اهمیت پیدا کند؟",
+    "question_fa": "در Neurocysticercosis، چرا ممکن است هنگام درمان ضدانگلی، گلوکوکورتیکوئید تجویز شود؟",
     "options": [
       {
         "id": "a",
@@ -707,13 +707,13 @@
       },
       {
         "id": "c",
-        "text_fa": "برای پیشگیری از آلرژی غذایی",
-        "text_en": "To prevent food allergy"
+        "text_fa": "برای افزایش نفوذ داروی ضدانگلی به داخل کیست",
+        "text_en": "To increase drug penetration into the cyst"
       },
       {
         "id": "d",
-        "text_fa": "بدون دلیل خاص، صرفاً یک عادت تجویزی",
-        "text_en": "No specific reason"
+        "text_fa": "برای کاهش دفع کلیوی دارو و افزایش غلظت پلاسمایی آن",
+        "text_en": "To reduce renal clearance and raise drug levels"
       }
     ],
     "correctOptionId": "b",
