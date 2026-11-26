@@ -3042,8 +3042,8 @@
       },
       {
         "id": "b",
-        "text_fa": "همه بدخیم‌اند",
-        "text_en": "All are malignant"
+        "text_fa": "همه‌ی تومورهای عروقی بدخیم و دارای پتانسیل متاستاز بالا هستند",
+        "text_en": "All vascular tumors are malignant with high metastatic potential"
       },
       {
         "id": "c",
@@ -4097,13 +4097,13 @@
       },
       {
         "id": "c",
-        "text_fa": "فقط چربی",
-        "text_en": "Only fat"
+        "text_fa": "بافت چربیِ بالغ به‌عنوان جزء غالب",
+        "text_en": "Mature adipose tissue as the predominant component"
       },
       {
         "id": "d",
-        "text_fa": "استخوان بالغ",
-        "text_en": "Mature bone"
+        "text_fa": "استخوان لاملارِ بالغ همراه با مغز خون‌ساز",
+        "text_en": "Mature lamellar bone with hematopoietic marrow"
       }
     ],
     "correctOptionId": "a",
@@ -4187,13 +4187,13 @@
       },
       {
         "id": "c",
-        "text_fa": "آبسه",
-        "text_en": "Abscess"
+        "text_fa": "آبسه‌ی منفرد دیواره‌ی روده با چرک",
+        "text_en": "A single suppurative bowel-wall abscess"
       },
       {
         "id": "d",
-        "text_fa": "واریس مری",
-        "text_en": "Esophageal varices"
+        "text_fa": "واریس‌های مری ناشی از فشار خون پورت",
+        "text_en": "Esophageal varices from portal hypertension"
       }
     ],
     "correctOptionId": "a",
@@ -4997,13 +4997,13 @@
       },
       {
         "id": "c",
-        "text_fa": "تروما",
-        "text_en": "Trauma"
+        "text_fa": "آسیب مستقیم تروماتیک به بافت لنفاوی مخاط",
+        "text_en": "Direct traumatic injury to mucosal lymphoid tissue"
       },
       {
         "id": "d",
-        "text_fa": "کمبود ویتامین",
-        "text_en": "Vitamin deficiency"
+        "text_fa": "کمبود تغذیه‌ایِ ویتامین و ریزمغذی‌ها",
+        "text_en": "Nutritional vitamin and micronutrient deficiency"
       }
     ],
     "correctOptionId": "a",
@@ -5262,18 +5262,18 @@
       },
       {
         "id": "b",
-        "text_fa": "کمبود ویتامین D",
-        "text_en": "Vitamin D deficiency"
+        "text_fa": "کمبود مزمن ویتامین D و کلسیم رژیمی",
+        "text_en": "Chronic dietary vitamin D and calcium deficiency"
       },
       {
         "id": "c",
-        "text_fa": "عفونت استرپتوکوک",
-        "text_en": "Streptococcal infection"
+        "text_fa": "عفونت استرپتوکوکیِ اخیر حلق",
+        "text_en": "Recent streptococcal pharyngeal infection"
       },
       {
         "id": "d",
-        "text_fa": "تروما",
-        "text_en": "Trauma"
+        "text_fa": "تروماتیسمِ مکررِ مفصلیِ موضعی",
+        "text_en": "Repeated local joint trauma"
       }
     ],
     "correctOptionId": "a",
@@ -5442,18 +5442,18 @@
       },
       {
         "id": "b",
-        "text_fa": "کم‌خونی",
-        "text_en": "Anemia"
+        "text_fa": "کم‌خونیِ مزمن ناشی از نارسایی مغز استخوان",
+        "text_en": "Chronic anemia from marrow failure"
       },
       {
         "id": "c",
-        "text_fa": "سنگ کلیه",
-        "text_en": "Kidney stones"
+        "text_fa": "سنگ‌های کلیویِ ناشی از هیپرکلسمی",
+        "text_en": "Renal stones from hypercalcemia"
       },
       {
         "id": "d",
-        "text_fa": "فشار خون بالا",
-        "text_en": "Hypertension"
+        "text_fa": "فشار خون بالای ثانویه به درد مزمن",
+        "text_en": "Secondary hypertension from chronic pain"
       }
     ],
     "correctOptionId": "a",
@@ -7247,13 +7247,13 @@
       },
       {
         "id": "c",
-        "text_fa": "کمبود ویتامین",
-        "text_en": "Vitamin deficiency"
+        "text_fa": "کمبود ویتامینِ زمینه‌ای به‌عنوان علت مستقیم پریکاردیت",
+        "text_en": "An underlying vitamin deficiency as the direct cause of pericarditis"
       },
       {
         "id": "d",
-        "text_fa": "ژنتیک",
-        "text_en": "Genetic mutation"
+        "text_fa": "جهش ژنتیکیِ ارثی به‌عنوان علت غالب پریکاردیت",
+        "text_en": "An inherited genetic mutation as the predominant cause of pericarditis"
       }
     ],
     "correctOptionId": "a",
@@ -7342,8 +7342,8 @@
       },
       {
         "id": "d",
-        "text_fa": "آنمی",
-        "text_en": "Anemia"
+        "text_fa": "کم‌خونیِ مزمن به‌عنوان علت نارسایی راست قلب",
+        "text_en": "Chronic anemia as the cause of right-heart failure"
       }
     ],
     "correctOptionId": "a",
@@ -8412,18 +8412,18 @@
       },
       {
         "id": "b",
-        "text_fa": "مننژیت",
-        "text_en": "Meningitis"
+        "text_fa": "مننژیتِ باکتریاییِ حاد با درگیری سیستمیک",
+        "text_en": "Acute bacterial meningitis with systemic involvement"
       },
       {
         "id": "c",
-        "text_fa": "پنومونی",
-        "text_en": "Pneumonia"
+        "text_fa": "پنومونیِ لوبارِ شدید همراه با باکتریمی",
+        "text_en": "Severe lobar pneumonia with bacteremia"
       },
       {
         "id": "d",
-        "text_fa": "سنگ کلیه",
-        "text_en": "Kidney stones"
+        "text_fa": "سنگ‌های ادراریِ دوطرفه با هیدرونفروز",
+        "text_en": "Bilateral urinary stones with hydronephrosis"
       }
     ],
     "correctOptionId": "a",

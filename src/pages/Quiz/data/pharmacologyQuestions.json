@@ -372,8 +372,8 @@
       },
       {
         "id": "b",
-        "text_fa": "بدون تداخل قابل‌توجه",
-        "text_en": "No significant interaction"
+        "text_fa": "ایبوپروفن با القای آنزیم‌های کبدی متابولیسم متوترکسات را تسریع و اثر آن را کم می‌کند",
+        "text_en": "Ibuprofen induces hepatic enzymes, accelerating methotrexate metabolism and reducing its effect"
       },
       {
         "id": "c",
@@ -532,8 +532,8 @@
       },
       {
         "id": "d",
-        "text_fa": "بی‌ربط به دارو",
-        "text_en": "Unrelated to drug"
+        "text_fa": "عارضه‌ی آنتی‌کولینرژیک ناشی از داروهای هم‌زمان درمان COPD",
+        "text_en": "Anticholinergic adverse effect from concurrent COPD medications"
       }
     ],
     "correctOptionId": "b",
@@ -922,8 +922,8 @@
       },
       {
         "id": "d",
-        "text_fa": "بی‌ربط به دارو",
-        "text_en": "Unrelated to medication"
+        "text_fa": "سندرم ترشح نامناسب ADH (SIADH) ناشی از لیتیوم",
+        "text_en": "Lithium-induced syndrome of inappropriate ADH (SIADH)"
       }
     ],
     "correctOptionId": "a",
@@ -942,8 +942,8 @@
       },
       {
         "id": "b",
-        "text_fa": "افزایش دوز هالوپریدول",
-        "text_en": "Increase haloperidol dose"
+        "text_fa": "ادامه‌ی هالوپریدول با دوز بالاتر برای کنترل آژیتاسیون",
+        "text_en": "Continue haloperidol at a higher dose to control agitation"
       },
       {
         "id": "c",
@@ -952,8 +952,8 @@
       },
       {
         "id": "d",
-        "text_fa": "مشاهده بدون درمان",
-        "text_en": "Observation only"
+        "text_fa": "بنزودیازپین وریدی به‌عنوان درمان قطعی و خط اول دیستونی",
+        "text_en": "IV benzodiazepine as definitive first-line treatment of dystonia"
       }
     ],
     "correctOptionId": "a",
@@ -1062,18 +1062,18 @@
       },
       {
         "id": "b",
-        "text_fa": "هیپرگلیسمی موقت",
-        "text_en": "Transient hyperglycemia"
+        "text_fa": "هیپرگلیسمیِ گذرا به‌علت ترشح جبرانیِ کاتکول‌آمین",
+        "text_en": "Transient hyperglycemia from compensatory catecholamine release"
       },
       {
         "id": "c",
-        "text_fa": "بدون خطر خاص",
-        "text_en": "No particular risk"
+        "text_fa": "افزایش فشار خون به‌علت احتباس سدیم و آب",
+        "text_en": "Hypertension from sodium and water retention"
       },
       {
         "id": "d",
-        "text_fa": "افزایش موقت قد",
-        "text_en": "Transient height increase"
+        "text_fa": "تحریک رشد استخوانی به‌علت افزایش هورمون رشد",
+        "text_en": "Bone-growth stimulation from increased growth hormone"
       }
     ],
     "correctOptionId": "a",
