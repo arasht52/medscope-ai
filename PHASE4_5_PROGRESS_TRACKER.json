@@ -1,0 +1,18 @@
+{
+ "phase": "4.5",
+ "generated": "2026-11-28",
+ "status": "READY FOR HUMAN EXPERT REVIEW",
+ "coverage": {
+  "nominal": 150,
+  "unverified_scientific_pending": 120,
+  "publishable_now": 30,
+  "quiz_eligible": 24
+ },
+ "scientific_fixes": {
+  "replaced": 4,
+  "detached": 2,
+  "clarified": 1
+ },
+ "final_search_added": 3,
+ "backlog_topics": 37
+}

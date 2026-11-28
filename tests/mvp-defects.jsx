@@ -53,9 +53,18 @@ window.mvpTest = (async () => {
   check(!document.querySelector(".question-card"), "Unavailable quiz generated questions");
   routed("/quiz", "/quiz", <QuizHome />);
   check(!document.body.textContent.includes("Histology Image Quiz"), "Disabled entry remains");
-  const eligible = histology.items.filter(it => it.image_url && it.image?.url === it.image_url && it.image.verifiedOpenLicense);
+  // Histology Memory Game pairs the validated SCHEMATIC with the term; newly added
+  // real photos are PENDING_HUMAN_VALIDATION and must never enter the game.
+  const schematicUrl = (it) => {
+    const d = (it.images || []).find(im => im.type === "diagram" && im.url);
+    if (d?.url) return d.url;
+    if (it.image?.type === "diagram" && it.image?.verifiedOpenLicense && it.image?.url) return it.image.url;
+    return null;
+  };
+  const eligible = histology.items.filter(it => schematicUrl(it));
   const deck = buildDeck("histology", 100);
   check(deck.length === eligible.length * 2, "Eligible image pool mismatch");
+  check(deck.filter(c => c.kind === "image").every(c => !/-photo\.(jpg|png)$/i.test(c.content || "")), "PENDING real photo leaked into memory game");
   for (const card of deck) {
     check(card.content, "Blank card");
     check(deck.filter(c => c.pairId === card.pairId).length === 2, "Invalid pair");

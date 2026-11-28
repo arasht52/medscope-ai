@@ -68,50 +68,68 @@
         }
       ],
       "image_caption": "نمودار شماتیک — نمای میکروسکوپی اپیتلیوم سنگفرشی ساده — لایه‌ای نازک از سلول‌های پهن، رنگ‌آمیزی H&E (جایگزین موقت تا افزودن عکس میکروسکوپی واقعی)",
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/simple-squamous-epithelium-photo.jpg",
+          "caption": "اپیتلیوم سنگفرشی ساده — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/simple-squamous-epithelium-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — اپیتلیوم سنگفرشی ساده",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/simple-squamous-epithelium.svg",
           "caption": "نمودار شماتیک — نمای میکروسکوپی اپیتلیوم سنگفرشی ساده — لایه‌ای نازک از سلول‌های پهن، رنگ‌آمیزی H&E (جایگزین موقت تا افزودن عکس میکروسکوپی واقعی)",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/simple-squamous-epithelium.svg",
-        "alt": "Simple Squamous Epithelium — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
-        "labels": [
-          {
-            "name": "Squamous cell",
-            "x": 27.5,
-            "y": 30,
-            "description": "سلول پهن و نازک؛ سیتوپلاسم بسیار کم به نظر می‌رسد."
-          },
-          {
-            "name": "Flattened nucleus",
-            "x": 43,
-            "y": 37.5,
-            "description": "هسته‌ی پهن و بیضی‌شکل در مرکز سلول."
-          },
-          {
-            "name": "Basement membrane",
-            "x": 60,
-            "y": 49,
-            "description": "غشای پایه که اپیتلیوم روی آن قرار گرفته است."
+        "url": "/images/histology/simple-squamous-epithelium-photo.jpg",
+        "alt": "اپیتلیوم سنگفرشی ساده — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
+        "labels": [],
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Squamous_Epithelium_(40823230315).jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Berkshire Community College Bioscience Image Library",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Squamous_Epithelium_(40823230315).jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Squamous_Epithelium_(40823230315).jpg",
+          "licenseName": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-27 — Wikimedia Commons API (extmetadata)",
+          "attributionRequired": false,
+          "accessDate": "2026-11-27",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              541
+            ],
+            "commonsOriginalDimensions": [
+              3264,
+              1840
+            ],
+            "localSha256": "a924f0bb507517aa010f7e93a9f8e5da6cc6b28ad97dbf3fd0d5bf735d5fcd71",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ‌آمیزی و بزرگ‌نمایی هنوز به‌طور مستند تأیید نشده‌اند؛ در انتظار تأیید علمی متخصص.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
           }
-        ],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        }
       },
       "learning_objectives": [
         "شناسایی اپیتلیوم سنگفرشی ساده در مقاطع بافتی",
@@ -210,31 +228,68 @@
         }
       ],
       "image_caption": "نمودار شماتیک — نمای میکروسکوپی اپیتلیوم سنگفرشی مطبق — چندین لایه سلولی با سلول‌های سطحی پهن (جایگزین موقت تا افزودن عکس میکروسکوپی واقعی)",
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/stratified-squamous-epithelium-photo.jpg",
+          "caption": "اپیتلیوم سنگفرشی مطبق — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/stratified-squamous-epithelium-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — اپیتلیوم سنگفرشی مطبق",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/stratified-squamous-epithelium.svg",
           "caption": "نمودار شماتیک — نمای میکروسکوپی اپیتلیوم سنگفرشی مطبق — چندین لایه سلولی با سلول‌های سطحی پهن (جایگزین موقت تا افزودن عکس میکروسکوپی واقعی)",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/stratified-squamous-epithelium.svg",
-        "alt": "Stratified Squamous Epithelium — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
+        "url": "/images/histology/stratified-squamous-epithelium-photo.jpg",
+        "alt": "اپیتلیوم سنگفرشی مطبق — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
         "labels": [],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Stratified_Squamous_Epithelium_(40230837610).jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Berkshire Community College Bioscience Image Library",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Stratified_Squamous_Epithelium_(40230837610).jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Stratified_Squamous_Epithelium_(40230837610).jpg",
+          "licenseName": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-27 — Wikimedia Commons API (extmetadata)",
+          "attributionRequired": false,
+          "accessDate": "2026-11-27",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              541
+            ],
+            "commonsOriginalDimensions": [
+              3264,
+              1840
+            ],
+            "localSha256": "6ccb04b98f55dd6cd434f930fccc7404b3407b4d99f71716f43f4cf14b815932",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ‌آمیزی و بزرگ‌نمایی هنوز به‌طور مستند تأیید نشده‌اند؛ در انتظار تأیید علمی متخصص.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
       }
     },
     {
@@ -278,31 +333,68 @@
         }
       ],
       "image_caption": "نمودار شماتیک — نمای میکروسکوپی غضروف هیالین — کندروسیت‌ها در لاکونا درون ماتریکس شیشه‌ای (جایگزین موقت تا افزودن عکس میکروسکوپی واقعی)",
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/hyaline-cartilage-photo.jpg",
+          "caption": "غضروف هیالین — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/hyaline-cartilage-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — غضروف هیالین",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/hyaline-cartilage.svg",
           "caption": "نمودار شماتیک — نمای میکروسکوپی غضروف هیالین — کندروسیت‌ها در لاکونا درون ماتریکس شیشه‌ای (جایگزین موقت تا افزودن عکس میکروسکوپی واقعی)",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/hyaline-cartilage.svg",
-        "alt": "Hyaline Cartilage — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
+        "url": "/images/histology/hyaline-cartilage-photo.jpg",
+        "alt": "غضروف هیالین — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
         "labels": [],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Hyaline_Cartilage_(26989336187).jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Berkshire Community College Bioscience Image Library",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Hyaline_Cartilage_(26989336187).jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Hyaline_Cartilage_(26989336187).jpg",
+          "licenseName": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-27 — Wikimedia Commons API (extmetadata)",
+          "attributionRequired": false,
+          "accessDate": "2026-11-27",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              541
+            ],
+            "commonsOriginalDimensions": [
+              3264,
+              1840
+            ],
+            "localSha256": "4ca4f31b4319f72d9400b0bf8d00c0f6fba1c4b1f1734b5988499b0a13656f41",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ‌آمیزی و بزرگ‌نمایی هنوز به‌طور مستند تأیید نشده‌اند؛ در انتظار تأیید علمی متخصص.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
       }
     },
     {
@@ -341,31 +433,68 @@
         }
       ],
       "image_caption": "نمودار شماتیک — نمای میکروسکوپی بافت همبند متراکم منظم — رشته‌های کلاژن موازی (مانند تاندون) (جایگزین موقت تا افزودن عکس میکروسکوپی واقعی)",
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/dense-regular-connective-tissue-photo.jpg",
+          "caption": "بافت همبند متراکم منظم - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/dense-regular-connective-tissue-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — بافت همبند متراکم منظم",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/dense-regular-connective-tissue.svg",
           "caption": "نمودار شماتیک — نمای میکروسکوپی بافت همبند متراکم منظم — رشته‌های کلاژن موازی (مانند تاندون) (جایگزین موقت تا افزودن عکس میکروسکوپی واقعی)",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/dense-regular-connective-tissue.svg",
-        "alt": "Dense Regular Connective Tissue — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
+        "url": "/images/histology/dense-regular-connective-tissue-photo.jpg",
+        "alt": "بافت همبند متراکم منظم - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
         "labels": [],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Dense_regular2.jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Echinaceapallida",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dense_regular2.jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Dense_regular2.jpg",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-28 - Wikimedia Commons API (extmetadata)",
+          "attributionRequired": true,
+          "accessDate": "2026-11-28",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              550
+            ],
+            "commonsOriginalDimensions": [
+              1881,
+              1077
+            ],
+            "localSha256": "d8701f9f58fa2354e9f5378e724290b8baa354ad0cf8e3a056f51e611e9a40de",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ آمیزی/بزرگ نمایی هنوز مستند تایید نشده؛ در انتظار تایید علمی.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
       }
     },
     {
@@ -406,31 +535,68 @@
         }
       ],
       "image_caption": "نمودار شماتیک — نمای میکروسکوپی عضله اسکلتی — فیبرهای استوانه‌ای مخطط چندهسته‌ای (جایگزین موقت تا افزودن عکس میکروسکوپی واقعی)",
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/skeletal-muscle-photo.jpg",
+          "caption": "عضله اسکلتی — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/skeletal-muscle-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — عضله اسکلتی",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/skeletal-muscle.svg",
           "caption": "نمودار شماتیک — نمای میکروسکوپی عضله اسکلتی — فیبرهای استوانه‌ای مخطط چندهسته‌ای (جایگزین موقت تا افزودن عکس میکروسکوپی واقعی)",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/skeletal-muscle.svg",
-        "alt": "Skeletal Muscle — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
+        "url": "/images/histology/skeletal-muscle-photo.jpg",
+        "alt": "عضله اسکلتی — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
         "labels": [],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Musc_est_long_400.JPG",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Ganímedes",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Musc_est_long_400.JPG",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Musc_est_long_400.JPG",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-27 — Wikimedia Commons API (extmetadata)",
+          "attributionRequired": true,
+          "accessDate": "2026-11-27",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              720
+            ],
+            "commonsOriginalDimensions": [
+              4000,
+              3000
+            ],
+            "localSha256": "53c00ccba5b65492edd06b677caefa211585dc346fd8fe30cc098d59db9ce205",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ‌آمیزی و بزرگ‌نمایی هنوز به‌طور مستند تأیید نشده‌اند؛ در انتظار تأیید علمی متخصص.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
       }
     },
     {
@@ -438,7 +604,7 @@
       "title_en": "Cardiac Muscle",
       "title_fa": "عضله قلبی",
       "category": "muscle",
-      "image_url": "/images/histology/cardiac-muscle.svg",
+      "image_url": "/images/histology/cardiac-muscle-100x.svg",
       "microscopic_features": [
         "فیبرهای انشعابی با هسته مرکزی (عموماً تک‌هسته‌ای)",
         "وجود دیسک‌های بینابینی (intercalated discs)",
@@ -470,31 +636,67 @@
         }
       ],
       "image_caption": "نمودار شماتیک — نمای میکروسکوپی عضله قلبی — فیبرهای مخطط با دیسک‌های بینابینی (intercalated discs) (جایگزین موقت تا افزودن عکس میکروسکوپی واقعی)",
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/cardiac-muscle-photo.jpg",
+          "caption": "عضله قلبی — عکس میکروسکوپی واقعی",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/cardiac-muscle-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — عضله قلبی",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/cardiac-muscle.svg",
           "caption": "نمودار شماتیک — نمای میکروسکوپی عضله قلبی — فیبرهای مخطط با دیسک‌های بینابینی (intercalated discs) (جایگزین موقت تا افزودن عکس میکروسکوپی واقعی)",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/cardiac-muscle.svg",
-        "alt": "Cardiac Muscle — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
+        "url": "/images/histology/cardiac-muscle-photo.jpg",
+        "alt": "عضله قلبی — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
         "labels": [],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Cardiac_muscle_305.png",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION (in-pixel labels)",
+        "rightsCredit": {
+          "creator": "RWhitwam",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cardiac_muscle_305.png",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Cardiac_muscle_305.png",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-28 — Wikimedia Commons API",
+          "attributionRequired": true,
+          "accessDate": "2026-11-28",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              286
+            ],
+            "commonsOriginalDimensions": [
+              2200,
+              656
+            ],
+            "localSha256": "32e577b31b8a38284cb5c98af53199f819d46c76f00523380d49ad96da77c84b",
+            "resample": "PNG->JPEG q88 for mobile (Commons 960px rendition). No crop/recolor.",
+            "evidenceNote": "نسبت ابعاد با downscale سازگار است اما به‌تنهایی اثبات قطعی عدم دستکاری نیست."
+          }
+        }
       }
     },
     {
@@ -533,31 +735,68 @@
         }
       ],
       "image_caption": "نمودار شماتیک — نمای میکروسکوپی عضله صاف — سلول‌های دوکی‌شکل تک‌هسته‌ای بدون مخطط بودن (جایگزین موقت تا افزودن عکس میکروسکوپی واقعی)",
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/smooth-muscle-photo.jpg",
+          "caption": "عضله صاف - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/smooth-muscle-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — عضله صاف",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/smooth-muscle.svg",
           "caption": "نمودار شماتیک — نمای میکروسکوپی عضله صاف — سلول‌های دوکی‌شکل تک‌هسته‌ای بدون مخطط بودن (جایگزین موقت تا افزودن عکس میکروسکوپی واقعی)",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/smooth-muscle.svg",
-        "alt": "Smooth Muscle — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
+        "url": "/images/histology/smooth-muscle-photo.jpg",
+        "alt": "عضله صاف - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
         "labels": [],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Smooth_muscle_tissue.jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Juan Carlos Fonseca Mata",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smooth_muscle_tissue.jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Smooth_muscle_tissue.jpg",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-28 - Wikimedia Commons API (extmetadata)",
+          "attributionRequired": true,
+          "accessDate": "2026-11-28",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              720
+            ],
+            "commonsOriginalDimensions": [
+              1956,
+              1467
+            ],
+            "localSha256": "8169b42f44b1722b5d1e16a15b31e2252c9b4ea3ea135b1c36224d478cbfd49d",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ آمیزی/بزرگ نمایی هنوز مستند تایید نشده؛ در انتظار تایید علمی.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
       }
     },
     {
@@ -596,31 +835,68 @@
         }
       ],
       "image_caption": "نمودار شماتیک — نمای میکروسکوپی عصب محیطی — دسته‌های آکسون پوشیده‌شده با میلین و پری‌نوریوم (جایگزین موقت تا افزودن عکس میکروسکوپی واقعی)",
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/peripheral-nerve-photo.jpg",
+          "caption": "عصب محیطی - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/peripheral-nerve-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — عصب محیطی",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/peripheral-nerve.svg",
           "caption": "نمودار شماتیک — نمای میکروسکوپی عصب محیطی — دسته‌های آکسون پوشیده‌شده با میلین و پری‌نوریوم (جایگزین موقت تا افزودن عکس میکروسکوپی واقعی)",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/peripheral-nerve.svg",
-        "alt": "Peripheral Nerve — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
+        "url": "/images/histology/peripheral-nerve-photo.jpg",
+        "alt": "عصب محیطی - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
         "labels": [],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Nervous_Tissue_Nerve_Bundle_(40106758500).jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Berkshire Community College Bioscience Image Library",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nervous_Tissue_Nerve_Bundle_(40106758500).jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Nervous_Tissue_Nerve_Bundle_(40106758500).jpg",
+          "licenseName": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-28 - Wikimedia Commons API (extmetadata)",
+          "attributionRequired": false,
+          "accessDate": "2026-11-28",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              541
+            ],
+            "commonsOriginalDimensions": [
+              3264,
+              1840
+            ],
+            "localSha256": "44388f0d4adc7834473646c895d076c164b03006d9a88c338a74b0fa199e2c98",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ آمیزی/بزرگ نمایی هنوز مستند تایید نشده؛ در انتظار تایید علمی.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
       }
     },
     {
@@ -646,33 +922,70 @@
       "exam_tips": [
         "لوله پیچ‌خورده پروگزیمال کلیه نمونه‌ی کلاسیک این بافت در امتحان است"
       ],
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/simple-cuboidal-epithelium-photo.jpg",
+          "caption": "اپیتلیوم مکعبی ساده — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/simple-cuboidal-epithelium-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — اپیتلیوم مکعبی ساده",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/simple-cuboidal-epithelium.svg",
           "caption": "نمای میکروسکوپی اپیتلیوم مکعبی ساده — سلول‌های هم‌عرض و هم‌بلند با هسته مرکزی",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
       "image_url": "/images/histology/simple-cuboidal-epithelium.svg",
       "image_caption": "نمای میکروسکوپی اپیتلیوم مکعبی ساده — سلول‌های هم‌عرض و هم‌بلند با هسته مرکزی",
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/simple-cuboidal-epithelium.svg",
-        "alt": "Simple Cuboidal Epithelium — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
+        "url": "/images/histology/simple-cuboidal-epithelium-photo.jpg",
+        "alt": "اپیتلیوم مکعبی ساده — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
         "labels": [],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Cuboidal_Epithelium_(39914417240).jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Berkshire Community College Bioscience Image Library",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Cuboidal_Epithelium_(39914417240).jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Cuboidal_Epithelium_(39914417240).jpg",
+          "licenseName": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-27 — Wikimedia Commons API (extmetadata)",
+          "attributionRequired": false,
+          "accessDate": "2026-11-27",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              541
+            ],
+            "commonsOriginalDimensions": [
+              3264,
+              1840
+            ],
+            "localSha256": "e74e0a819e32c18af15bae232d17809c5873130d4ca3ab6f6eae19f2b367570f",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ‌آمیزی و بزرگ‌نمایی هنوز به‌طور مستند تأیید نشده‌اند؛ در انتظار تأیید علمی متخصص.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
       }
     },
     {
@@ -699,33 +1012,70 @@
       "exam_tips": [
         "حاشیه‌ی براش در روده کوچک = افزایش سطح جذب؛ نکته‌ی کلیدی فیزیولوژیک-بافت‌شناسی"
       ],
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/simple-columnar-epithelium-photo.jpg",
+          "caption": "اپیتلیوم استوانه‌ای ساده — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/simple-columnar-epithelium-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — اپیتلیوم استوانه‌ای ساده",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/simple-columnar-epithelium.svg",
           "caption": "نمای میکروسکوپی اپیتلیوم استوانه‌ای ساده — سلول‌های بلند با سلول‌های جامی موکوسی",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
       "image_url": "/images/histology/simple-columnar-epithelium.svg",
       "image_caption": "نمای میکروسکوپی اپیتلیوم استوانه‌ای ساده — سلول‌های بلند با سلول‌های جامی موکوسی",
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/simple-columnar-epithelium.svg",
-        "alt": "Simple Columnar Epithelium — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
+        "url": "/images/histology/simple-columnar-epithelium-photo.jpg",
+        "alt": "اپیتلیوم استوانه‌ای ساده — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
         "labels": [],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Columnar_Epithelium_(27854452618).jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Berkshire Community College Bioscience Image Library",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Columnar_Epithelium_(27854452618).jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Columnar_Epithelium_(27854452618).jpg",
+          "licenseName": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-27 — Wikimedia Commons API (extmetadata)",
+          "attributionRequired": false,
+          "accessDate": "2026-11-27",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              541
+            ],
+            "commonsOriginalDimensions": [
+              3264,
+              1840
+            ],
+            "localSha256": "0653b61b29aabbd1bbf9ddb7a149a5e0dc55258a1588a4851d343c40bccc894f",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ‌آمیزی و بزرگ‌نمایی هنوز به‌طور مستند تأیید نشده‌اند؛ در انتظار تأیید علمی متخصص.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
       }
     },
     {
@@ -750,33 +1100,70 @@
       "exam_tips": [
         "تک‌لایه بودن واقعی این بافت با وجود ظاهر چندلایه، سؤال کلاسیک امتحانی است"
       ],
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/pseudostratified-columnar-epithelium-photo.jpg",
+          "caption": "اپیتلیوم کاذب مطبق استوانه‌ای — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/pseudostratified-columnar-epithelium-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — اپیتلیوم کاذب مطبق استوانه‌ای",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/pseudostratified-columnar-epithelium.svg",
           "caption": "نمای میکروسکوپی اپیتلیوم کاذب مطبق استوانه‌ای مژک‌دار نای",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
       "image_url": "/images/histology/pseudostratified-columnar-epithelium.svg",
       "image_caption": "نمای میکروسکوپی اپیتلیوم کاذب مطبق استوانه‌ای مژک‌دار نای",
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/pseudostratified-columnar-epithelium.svg",
-        "alt": "Pseudostratified Columnar Epithelium — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
+        "url": "/images/histology/pseudostratified-columnar-epithelium-photo.jpg",
+        "alt": "اپیتلیوم کاذب مطبق استوانه‌ای — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
         "labels": [],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Human_pseudostratified_ciliated_columnar_epithelium_13.png",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Assassin3577",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Human_pseudostratified_ciliated_columnar_epithelium_13.png",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Human_pseudostratified_ciliated_columnar_epithelium_13.png",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-27 — Wikimedia Commons API (extmetadata)",
+          "attributionRequired": true,
+          "accessDate": "2026-11-27",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              888
+            ],
+            "commonsOriginalDimensions": [
+              1400,
+              1295
+            ],
+            "localSha256": "0d7e60d005d74dbdd311fccc6e019a7d3be8322aa0ea9857f3e538fc1d88dcf4",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ‌آمیزی و بزرگ‌نمایی هنوز به‌طور مستند تأیید نشده‌اند؛ در انتظار تأیید علمی متخصص.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
       }
     },
     {
@@ -802,33 +1189,70 @@
       "exam_tips": [
         "ضخامت این اپیتلیوم در مثانه‌ی پر شده (کشیده) کاهش می‌یابد؛ نکته‌ی فیزیولوژیک پرتکرار"
       ],
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/transitional-epithelium-photo.jpg",
+          "caption": "اپیتلیوم انتقالی (یوروتلیوم) — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/transitional-epithelium-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — اپیتلیوم انتقالی (یوروتلیوم)",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/transitional-epithelium.svg",
           "caption": "نمای میکروسکوپی اپیتلیوم انتقالی مثانه — سلول‌های سطحی گنبدی‌شکل",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
       "image_url": "/images/histology/transitional-epithelium.svg",
       "image_caption": "نمای میکروسکوپی اپیتلیوم انتقالی مثانه — سلول‌های سطحی گنبدی‌شکل",
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/transitional-epithelium.svg",
-        "alt": "Transitional Epithelium (Urothelium) — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
+        "url": "/images/histology/transitional-epithelium-photo.jpg",
+        "alt": "اپیتلیوم انتقالی (یوروتلیوم) — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
         "labels": [],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Transitional_(27025223777).jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Berkshire Community College Bioscience Image Library",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Transitional_(27025223777).jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Transitional_(27025223777).jpg",
+          "licenseName": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-27 — Wikimedia Commons API (extmetadata)",
+          "attributionRequired": false,
+          "accessDate": "2026-11-27",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              541
+            ],
+            "commonsOriginalDimensions": [
+              3264,
+              1840
+            ],
+            "localSha256": "b1502e193f629c4e7fae10117921ab6291648c91df3af738f847bbfb6eaa9b5d",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ‌آمیزی و بزرگ‌نمایی هنوز به‌طور مستند تأیید نشده‌اند؛ در انتظار تأیید علمی متخصص.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
       }
     },
     {
@@ -852,33 +1276,70 @@
       "exam_tips": [
         "لایه‌ی کراتین اغلب به پوست اشاره دارد، اما مخاط جونده‌ی دهان (لثه و کام سخت) نیز کراتینیزه است؛ پس کراتین به‌تنهایی محل را قطعی نمی‌کند"
       ],
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/stratified-squamous-keratinized-photo.jpg",
+          "caption": "اپیتلیوم سنگفرشی مطبق کراتینیزه - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/stratified-squamous-keratinized-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — اپیتلیوم سنگفرشی مطبق کراتینیزه",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/stratified-squamous-keratinized.svg",
           "caption": "نمای میکروسکوپی اپیدرم — اپیتلیوم سنگفرشی مطبق کراتینیزه",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
       "image_url": "/images/histology/stratified-squamous-keratinized.svg",
       "image_caption": "نمای میکروسکوپی اپیدرم — اپیتلیوم سنگفرشی مطبق کراتینیزه",
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/stratified-squamous-keratinized.svg",
-        "alt": "Keratinized Stratified Squamous Epithelium — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
+        "url": "/images/histology/stratified-squamous-keratinized-photo.jpg",
+        "alt": "اپیتلیوم سنگفرشی مطبق کراتینیزه - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
         "labels": [],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Thick_Skin_Histological_Section_(epidermis,_dermis_and_hypodermis).jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Iceclanl",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thick_Skin_Histological_Section_(epidermis,_dermis_and_hypodermis).jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Thick_Skin_Histological_Section_(epidermis,_dermis_and_hypodermis).jpg",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-28 - Wikimedia Commons API (extmetadata)",
+          "attributionRequired": true,
+          "accessDate": "2026-11-28",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              1027
+            ],
+            "commonsOriginalDimensions": [
+              1536,
+              1644
+            ],
+            "localSha256": "7bf5370c23680f1aaab47cedcff056a83bec2cd3cecdd3d20631f6348866899c",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ آمیزی/بزرگ نمایی هنوز مستند تایید نشده؛ در انتظار تایید علمی.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
       }
     },
     {
@@ -903,33 +1364,70 @@
       "exam_tips": [
         "محل اصلی واکنش‌های التهابی و ایمنی اولیه به دلیل تنوع سلولی بالا"
       ],
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/loose-areolar-connective-tissue-photo.jpg",
+          "caption": "بافت همبند سست آره‌ئولار - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/loose-areolar-connective-tissue-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — بافت همبند سست آره‌ئولار",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/loose-areolar-connective-tissue.svg",
           "caption": "نمای میکروسکوپی بافت همبند سست آره‌ئولار — رشته‌های پراکنده و سلول‌های متنوع",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
       "image_url": "/images/histology/loose-areolar-connective-tissue.svg",
       "image_caption": "نمای میکروسکوپی بافت همبند سست آره‌ئولار — رشته‌های پراکنده و سلول‌های متنوع",
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/loose-areolar-connective-tissue.svg",
-        "alt": "Loose (Areolar) Connective Tissue — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
+        "url": "/images/histology/loose-areolar-connective-tissue-photo.jpg",
+        "alt": "بافت همبند سست آره‌ئولار - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
         "labels": [],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Loose_Aerolar_(39977986150).jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Berkshire Community College Bioscience Image Library",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Loose_Aerolar_(39977986150).jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Loose_Aerolar_(39977986150).jpg",
+          "licenseName": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-28 - Wikimedia Commons API (extmetadata)",
+          "attributionRequired": false,
+          "accessDate": "2026-11-28",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              541
+            ],
+            "commonsOriginalDimensions": [
+              3264,
+              1840
+            ],
+            "localSha256": "f00edda05f3778085f21ae30d61d390b431146cf2a9bbf19db4150964bfdb74c",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ آمیزی/بزرگ نمایی هنوز مستند تایید نشده؛ در انتظار تایید علمی.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
       }
     },
     {
@@ -955,33 +1453,70 @@
       "exam_tips": [
         "هسته‌ی فشرده در حاشیه‌ی سلول، نشانه‌ی کلیدی افتراق از سایر سلول‌های بزرگ است"
       ],
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/adipose-tissue-photo.jpg",
+          "caption": "بافت چربی — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/adipose-tissue-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — بافت چربی",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/adipose-tissue.svg",
           "caption": "نمای میکروسکوپی بافت چربی — سلول‌های تک‌قطره‌ای با ظاهر شبکه‌ای",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
       "image_url": "/images/histology/adipose-tissue.svg",
       "image_caption": "نمای میکروسکوپی بافت چربی — سلول‌های تک‌قطره‌ای با ظاهر شبکه‌ای",
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/adipose-tissue.svg",
-        "alt": "Adipose Tissue — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
+        "url": "/images/histology/adipose-tissue-photo.jpg",
+        "alt": "بافت چربی — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
         "labels": [],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Adipose_(41066512834).jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Berkshire Community College Bioscience Image Library",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Adipose_(41066512834).jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Adipose_(41066512834).jpg",
+          "licenseName": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-27 — Wikimedia Commons API (extmetadata)",
+          "attributionRequired": false,
+          "accessDate": "2026-11-27",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              541
+            ],
+            "commonsOriginalDimensions": [
+              3264,
+              1840
+            ],
+            "localSha256": "aade5da3eb36b2bd74c4b44dd963c8e8a04b7582565d00bd3a73634c049e0098",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ‌آمیزی و بزرگ‌نمایی هنوز به‌طور مستند تأیید نشده‌اند؛ در انتظار تأیید علمی متخصص.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
       }
     },
     {
@@ -1007,33 +1542,70 @@
       "exam_tips": [
         "انعطاف‌پذیری بالای لاله‌ی گوش، نتیجه‌ی مستقیم رشته‌های الاستیک این غضروف است"
       ],
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/elastic-cartilage-photo.jpg",
+          "caption": "غضروف الاستیک - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/elastic-cartilage-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — غضروف الاستیک",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/elastic-cartilage.svg",
           "caption": "نمای میکروسکوپی غضروف الاستیک — رشته‌های الاستیک فراوان در ماتریکس",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
       "image_url": "/images/histology/elastic-cartilage.svg",
       "image_caption": "نمای میکروسکوپی غضروف الاستیک — رشته‌های الاستیک فراوان در ماتریکس",
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/elastic-cartilage.svg",
-        "alt": "Elastic Cartilage — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
+        "url": "/images/histology/elastic-cartilage-photo.jpg",
+        "alt": "غضروف الاستیک - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
         "labels": [],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Elastic_Cartilage_(41812803082).jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Berkshire Community College Bioscience Image Library",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Elastic_Cartilage_(41812803082).jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Elastic_Cartilage_(41812803082).jpg",
+          "licenseName": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-28 - Wikimedia Commons API (extmetadata)",
+          "attributionRequired": false,
+          "accessDate": "2026-11-28",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              541
+            ],
+            "commonsOriginalDimensions": [
+              3244,
+              1827
+            ],
+            "localSha256": "1a9936b0d5658bc74c3490b65309eaee94a05fbaf7cdd129719be872f13a211b",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ آمیزی/بزرگ نمایی هنوز مستند تایید نشده؛ در انتظار تایید علمی.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
       }
     },
     {
@@ -1059,33 +1631,70 @@
       "exam_tips": [
         "فیبروکارتیلاژ پری‌کندریوم مشخص ندارد؛ توجه: غضروف هیالینِ مفصلی (articular) نیز فاقد پری‌کندریوم است، پس «تنها نوع غضروف فاقد پری‌کندریوم» دقیق نیست"
       ],
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/fibrocartilage-photo.jpg",
+          "caption": "فیبروکارتیلاژ - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/fibrocartilage-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — فیبروکارتیلاژ",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/fibrocartilage.svg",
           "caption": "نمای میکروسکوپی فیبروکارتیلاژ — ردیف‌های کندروسیت بین کلاژن متراکم",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
       "image_url": "/images/histology/fibrocartilage.svg",
       "image_caption": "نمای میکروسکوپی فیبروکارتیلاژ — ردیف‌های کندروسیت بین کلاژن متراکم",
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/fibrocartilage.svg",
-        "alt": "Fibrocartilage — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
+        "url": "/images/histology/fibrocartilage-photo.jpg",
+        "alt": "فیبروکارتیلاژ - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
         "labels": [],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Fibrocartilage_(27988651538).jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Berkshire Community College Bioscience Image Library",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Fibrocartilage_(27988651538).jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Fibrocartilage_(27988651538).jpg",
+          "licenseName": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-28 - Wikimedia Commons API (extmetadata)",
+          "attributionRequired": false,
+          "accessDate": "2026-11-28",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              541
+            ],
+            "commonsOriginalDimensions": [
+              3264,
+              1840
+            ],
+            "localSha256": "6e46fee509a6a62114e67e32b8df8e502a55712acdd1833d5681dcb4e66a0bd3",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ آمیزی/بزرگ نمایی هنوز مستند تایید نشده؛ در انتظار تایید علمی.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
       }
     },
     {
@@ -1109,33 +1718,70 @@
       "exam_tips": [
         "کانال هاورس حاوی عروق خونی و اعصاب است؛ کانال‌های ولکمن آن‌ها را به هم متصل می‌کنند"
       ],
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/compact-bone-photo.jpg",
+          "caption": "استخوان متراکم (کورتیکال) - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/compact-bone-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — استخوان متراکم (کورتیکال)",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/compact-bone.svg",
           "caption": "نمای میکروسکوپی استخوان متراکم — سیستم هاورس با لاملاهای متحدالمرکز",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
       "image_url": "/images/histology/compact-bone.svg",
       "image_caption": "نمای میکروسکوپی استخوان متراکم — سیستم هاورس با لاملاهای متحدالمرکز",
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/compact-bone.svg",
-        "alt": "Compact Bone — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
+        "url": "/images/histology/compact-bone-photo.jpg",
+        "alt": "استخوان متراکم (کورتیکال) - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
         "labels": [],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        "source": "Wikimedia Commons",
+        "license": "CC0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Compact_Bone_(39978304590).jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Berkshire Community College Bioscience Image Library",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Compact_Bone_(39978304590).jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Compact_Bone_(39978304590).jpg",
+          "licenseName": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-28 - Wikimedia Commons API (extmetadata)",
+          "attributionRequired": false,
+          "accessDate": "2026-11-28",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              541
+            ],
+            "commonsOriginalDimensions": [
+              3264,
+              1840
+            ],
+            "localSha256": "1a550b75f328e00d01c655d330b50cc979d21ff0d38864f2335dc85da5441680",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ آمیزی/بزرگ نمایی هنوز مستند تایید نشده؛ در انتظار تایید علمی.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
       }
     },
     {
@@ -1211,38 +1857,83 @@
       "exam_tips": [
         "مرکز ژرمینال فعال = نشانه‌ی پاسخ ایمنی هومورال در حال انجام؛ سؤال پرتکرار ایمونولوژی-بافت‌شناسی"
       ],
-      "stain": "H&E",
+      "stain": null,
       "images": [
+        {
+          "url": "/images/histology/lymph-node-photo.jpg",
+          "caption": "گره لنفی - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        },
         {
           "url": "/images/histology/lymph-node-100x.svg",
           "caption": "نمای کلی با بزرگنمایی کم — گره لنفی",
-          "magnification": "100x"
+          "magnification": "100x",
+          "type": "diagram"
         },
         {
           "url": "/images/histology/lymph-node.svg",
           "caption": "نمای میکروسکوپی گره لنفی — فولیکول لنفی با مرکز ژرمینال",
-          "magnification": "400x"
+          "magnification": "400x",
+          "type": "diagram"
         }
       ],
       "image_url": "/images/histology/lymph-node.svg",
       "image_caption": "نمای میکروسکوپی گره لنفی — فولیکول لنفی با مرکز ژرمینال",
-      "magnification": "400x",
+      "magnification": null,
       "image": {
-        "url": "/images/histology/lymph-node.svg",
-        "alt": "Lymph Node — نمودار شماتیک آموزشی",
-        "type": "diagram",
-        "magnification": "high",
-        "stain": "H&E",
+        "url": "/images/histology/lymph-node-photo.jpg",
+        "alt": "گره لنفی - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
         "labels": [],
-        "source": "MedScope AI — نمودار اصلی و خودساخته",
-        "license": "CC0-1.0 (اثر اصلی و خودساخته)",
-        "attribution": null,
-        "verifiedOpenLicense": true
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Lymph_node_(254_06)_Mammal.jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Doc. RNDr. Josef Reischig, CSc.",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lymph_node_(254_06)_Mammal.jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Lymph_node_(254_06)_Mammal.jpg",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-28 - Wikimedia Commons API (extmetadata)",
+          "attributionRequired": true,
+          "accessDate": "2026-11-28",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              614
+            ],
+            "commonsOriginalDimensions": [
+              3750,
+              2400
+            ],
+            "localSha256": "d51ada15766bcf05be890881d46992bdc44cfd86179d237d10e95f27baab81fb",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ آمیزی/بزرگ نمایی هنوز مستند تایید نشده؛ در انتظار تایید علمی.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
       }
     },
     {
       "id": "renal-corpuscle-tubules",
-      "images": [],
+      "images": [
+        {
+          "url": "/images/histology/renal-corpuscle-tubules-photo.jpg",
+          "caption": "جسمک کلیوی و توبول‌ها - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        }
+      ],
       "title_en": "Renal Corpuscle and Tubules",
       "title_fa": "جسمک کلیوی و توبول‌ها",
       "category": "organ-histology",
@@ -1267,11 +1958,61 @@
       ],
       "references": [
         "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney"
-      ]
+      ],
+      "image": {
+        "url": "/images/histology/renal-corpuscle-tubules-photo.jpg",
+        "alt": "جسمک کلیوی و توبول‌ها - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
+        "labels": [],
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Renal_corpuscle.jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Ed Uthman (Pathologist), website: [2]",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Renal_corpuscle.jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Renal_corpuscle.jpg",
+          "licenseName": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-28 - Wikimedia Commons API (extmetadata)",
+          "attributionRequired": true,
+          "accessDate": "2026-11-28",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              746
+            ],
+            "commonsOriginalDimensions": [
+              1546,
+              1201
+            ],
+            "localSha256": "6c1ddcd60e0d335bbc000d2e0b658be272d9c3289d78cf11ecc676d691f6bbe4",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ آمیزی/بزرگ نمایی هنوز مستند تایید نشده؛ در انتظار تایید علمی.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
+      },
+      "stain": null,
+      "magnification": null
     },
     {
       "id": "hepatic-lobule",
-      "images": [],
+      "images": [
+        {
+          "url": "/images/histology/hepatic-lobule-photo.jpg",
+          "caption": "لوبول کلاسیک کبد — عکس میکروسکوپی واقعی",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        }
+      ],
       "title_en": "Classical Hepatic Lobule",
       "title_fa": "لوبول کلاسیک کبد",
       "category": "organ-histology",
@@ -1296,11 +2037,61 @@
       ],
       "references": [
         "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
-      ]
+      ],
+      "image": {
+        "url": "/images/histology/hepatic-lobule-photo.jpg",
+        "alt": "لوبول کلاسیک کبد — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
+        "labels": [],
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Animal_liver.jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Wikimedia Commons contributor",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Animal_liver.jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Animal_liver.jpg",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-28 — Wikimedia Commons API",
+          "attributionRequired": true,
+          "accessDate": "2026-11-28",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              777,
+              548
+            ],
+            "commonsOriginalDimensions": [
+              777,
+              548
+            ],
+            "localSha256": "3873342650ee85e9d254ed24aa6cf8e83c111c1d5e980ef19fadd491b28dacef",
+            "resample": "Commons 960px server rendition; no manual crop/recolor.",
+            "evidenceNote": "نسبت ابعاد با downscale سازگار است اما به‌تنهایی اثبات قطعی عدم دستکاری نیست."
+          }
+        }
+      },
+      "image_url": null,
+      "stain": null,
+      "magnification": null
     },
     {
       "id": "pulmonary-alveoli",
-      "images": [],
+      "images": [
+        {
+          "url": "/images/histology/pulmonary-alveoli-photo.jpg",
+          "caption": "آلوئول‌های ریه - عکس میکروسکوپی واقعی",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        }
+      ],
       "title_en": "Pulmonary Alveoli",
       "title_fa": "آلوئول‌های ریه",
       "category": "organ-histology",
@@ -1325,11 +2116,60 @@
       ],
       "references": [
         "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
-      ]
+      ],
+      "image": {
+        "url": "/images/histology/pulmonary-alveoli-photo.jpg",
+        "alt": "آلوئول‌های ریه - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
+        "labels": [],
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Normal_lung_(5414785258).jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "Yale Rosen from USA",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Normal_lung_(5414785258).jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Normal_lung_(5414785258).jpg",
+          "licenseName": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-28 - Wikimedia Commons API",
+          "attributionRequired": true,
+          "accessDate": "2026-11-28",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              653
+            ],
+            "commonsOriginalDimensions": [
+              2146,
+              1460
+            ],
+            "localSha256": "040c3f7cfd33bec6e35e1194ff04765c8b226c6e210a7d658afdd1a0a82a6d29",
+            "resample": "Commons 960px server rendition; no crop/recolor.",
+            "evidenceNote": "نسبت ابعاد با downscale سازگار است اما به تنهایی اثبات قطعی عدم دستکاری نیست."
+          }
+        }
+      },
+      "stain": null,
+      "magnification": null
     },
     {
       "id": "small-intestinal-mucosa",
-      "images": [],
+      "images": [
+        {
+          "url": "/images/histology/small-intestinal-mucosa-photo.jpg",
+          "caption": "مخاط رودهٔ باریک — عکس میکروسکوپی واقعی",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        }
+      ],
       "title_en": "Small Intestinal Mucosa",
       "title_fa": "مخاط رودهٔ باریک",
       "category": "organ-histology",
@@ -1353,11 +2193,61 @@
       ],
       "references": [
         "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
-      ]
+      ],
+      "image": {
+        "url": "/images/histology/small-intestinal-mucosa-photo.jpg",
+        "alt": "مخاط رودهٔ باریک — عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ‌آمیزی/بزرگ‌نمایی در انتظار تأیید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
+        "labels": [],
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Duodenal_biopsy,_low_mag.jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "CoRus13",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Duodenal_biopsy,_low_mag.jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Duodenal_biopsy,_low_mag.jpg",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-28 — Wikimedia Commons API",
+          "attributionRequired": true,
+          "accessDate": "2026-11-28",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              640
+            ],
+            "commonsOriginalDimensions": [
+              4272,
+              2848
+            ],
+            "localSha256": "d77d0917f093c6361850fbe1177bd49c7596fa9cdf81b2f9002df581cd875a17",
+            "resample": "Commons 960px server rendition; no manual crop/recolor.",
+            "evidenceNote": "نسبت ابعاد با downscale سازگار است اما به‌تنهایی اثبات قطعی عدم دستکاری نیست."
+          }
+        }
+      },
+      "image_url": null,
+      "stain": null,
+      "magnification": null
     },
     {
       "id": "thick-thin-skin",
-      "images": [],
+      "images": [
+        {
+          "url": "/images/histology/thick-thin-skin-photo.jpg",
+          "caption": "پوست ضخیم و نازک - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+          "type": "real_slide",
+          "stain": null,
+          "magnification": null
+        }
+      ],
       "title_en": "Thick and Thin Skin",
       "title_fa": "پوست ضخیم و نازک",
       "category": "organ-histology",
@@ -1382,7 +2272,49 @@
       ],
       "references": [
         "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
-      ]
+      ],
+      "image": {
+        "url": "/images/histology/thick-thin-skin-photo.jpg",
+        "alt": "پوست ضخیم و نازک - عکس میکروسکوپی واقعی (Wikimedia Commons). جزئیات رنگ آمیزی/بزرگ نمایی در انتظار تایید علمی.",
+        "type": "real_slide",
+        "magnification": null,
+        "stain": null,
+        "labels": [],
+        "source": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "attribution": "https://commons.wikimedia.org/wiki/File:Thick_skin.jpg",
+        "verifiedOpenLicense": true,
+        "scientificValidation": "PENDING_HUMAN_VALIDATION",
+        "quizEligibility": "PENDING_HUMAN_VALIDATION",
+        "rightsCredit": {
+          "creator": "SGnanadeep",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thick_skin.jpg",
+          "fileUrl": "https://commons.wikimedia.org/wiki/File:Thick_skin.jpg",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "status": "LICENSE-VERIFIED (provenance of local rendition: CONDITIONAL)",
+          "licenseVerified": "2026-11-28 - Wikimedia Commons API (extmetadata)",
+          "attributionRequired": true,
+          "accessDate": "2026-11-28",
+          "processing": {
+            "status": "commons-960px-server-rendition",
+            "localDimensions": [
+              960,
+              720
+            ],
+            "commonsOriginalDimensions": [
+              4000,
+              3000
+            ],
+            "localSha256": "ff6e8ae7704d824f5ce38edc0dea03fb65bff4e081f28ba416bf769f3968f977",
+            "resample": "نسخهٔ ۹۶۰ پیکسلیِ تولیدشده توسط سرورِ Wikimedia Commons (کوچک‌سازی). به‌طور مستقل در برابر فایلِ اصل pixel-verify نشده؛ هیچ برش/تغییرِ دستی اعمال نشد.",
+            "notice_fa": "عکس میکروسکوپی واقعی با مجوز باز. رنگ آمیزی/بزرگ نمایی هنوز مستند تایید نشده؛ در انتظار تایید علمی.",
+            "evidenceNote": "نسبت ابعاد با یک downscale ساده سازگار است، اما این به‌تنهایی اثباتِ قطعیِ عدمِ برش/دستکاری نیست."
+          }
+        }
+      },
+      "stain": null,
+      "magnification": null
     }
   ]
 }

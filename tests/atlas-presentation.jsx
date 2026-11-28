@@ -14,12 +14,13 @@ window.verifyAtlasPresentation = () => {
     for (const { item, image } of slides) {
       check(document.querySelector("img").getAttribute("src") === image.url, "Atlas image selection changed");
       const meta = document.querySelector(".histology-atlas__meta")?.textContent || "";
-      if (item.image?.type === "diagram") {
+      const slideType = image.type || item.image?.type;
+      if (slideType === "diagram") {
         check(meta === "نمودار شماتیک", "Schematic label missing");
         check(!/H&E|\d+x/i.test(meta), "Schematic incorrectly described as stained microscopy");
       }
-      if (item.image?.type === "real_slide") {
-        check(meta === [image.stain || item.stain, image.magnification].filter(Boolean).join(" • "), "Real slide metadata lost");
+      if (slideType === "real_slide") {
+        check(meta === [image.stain ?? item.stain, image.magnification].filter(Boolean).join(" • "), "Real slide metadata lost");
       }
       act(() => document.querySelector('[aria-label="تصویر بعدی"]').click());
     }

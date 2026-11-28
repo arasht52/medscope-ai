@@ -1,0 +1,230 @@
+{
+ "phase": "4.5",
+ "generated": "2026-11-28",
+ "note": "ALL topics without a valid real image after the final targeted search. No unrelated/AI image substituted. Moved to BACKLOG — no further unbounded search.",
+ "histology": [
+  {
+   "topic_id": "spongy-bone",
+   "title_en": "Spongy (Trabecular) Bone",
+   "reason": "no clean open-license bone/trabecular micrograph located (final search)"
+  }
+ ],
+ "pathology": [
+  {
+   "topic_id": "caseous-necrosis",
+   "title_en": "Caseous Necrosis",
+   "category": "General Pathology",
+   "reason": "conceptual/overlap with granuloma; TB caseation images sparse under open license in search"
+  },
+  {
+   "topic_id": "glomerulonephritis-poststreptococcal",
+   "title_en": "Post-Streptococcal Glomerulonephritis",
+   "category": "Renal",
+   "reason": "diffuse proliferative GN images sparse; needs curated source"
+  },
+  {
+   "topic_id": "benign-prostatic-hyperplasia",
+   "title_en": "Benign Prostatic Hyperplasia (BPH)",
+   "category": "Male Reproductive System",
+   "reason": "search returned atrophic (not hyperplastic) prostate — rejected as wrong entity; nodular BPH micrograph not located"
+  },
+  {
+   "topic_id": "atypical-mycoplasma-pneumonia",
+   "title_en": "Atypical (Mycoplasma) Pneumonia",
+   "category": "Respiratory",
+   "reason": "only wrong-entity matches (DIP) — rejected; interstitial-pneumonitis micrograph for mycoplasma not located"
+  },
+  {
+   "topic_id": "primary-hyperaldosteronism",
+   "title_en": "Primary Hyperaldosteronism (Conn Syndrome)",
+   "category": "Endocrine",
+   "reason": "aldosterone-producing adenoma histologically identical to other adrenal adenomas; avoided duplicate image"
+  },
+  {
+   "topic_id": "addison-disease",
+   "title_en": "Addison Disease (Primary Chronic Adrenocortical Insufficiency)",
+   "category": "Endocrine",
+   "reason": "adrenal atrophy/adrenalitis micrograph not located open-license"
+  },
+  {
+   "topic_id": "bartholin-cyst-vulvar-inflammation",
+   "title_en": "Bartholin Cyst & Vulvar Inflammatory Conditions",
+   "category": "Female Reproductive System",
+   "reason": "no suitable open-license image located in final targeted search"
+  },
+  {
+   "topic_id": "vaginal-scc-rhabdomyosarcoma",
+   "title_en": "Vaginal Squamous Cell Carcinoma & Embryonal Rhabdomyosarcoma",
+   "category": "Female Reproductive System",
+   "reason": "sarcoma botryoides/vaginal SCC micrograph not located open-license"
+  },
+  {
+   "topic_id": "viral-encephalitis",
+   "title_en": "Viral Encephalitis (HSV, VZV, Rabies)",
+   "category": "Nervous System",
+   "reason": "DETACHED: only CSF cytology available (not brain histopathology); file retained for review"
+  },
+  {
+   "topic_id": "multiple-sclerosis",
+   "title_en": "Multiple Sclerosis (MS)",
+   "category": "Nervous System",
+   "reason": "MS plaque needs LFB/myelin stain; clean open-license demyelination micrograph not located"
+  },
+  {
+   "topic_id": "achalasia-mallory-weiss",
+   "title_en": "Achalasia & Mallory-Weiss Syndrome",
+   "category": "GI",
+   "reason": "achalasia/Mallory-Weiss lack representative micrographs; only wrong-entity (Barrett) matched — rejected"
+  },
+  {
+   "topic_id": "acute-chronic-pancreatitis",
+   "title_en": "Acute & Chronic Pancreatitis",
+   "category": "Hepatobiliary",
+   "reason": "no clean open-license pancreatitis micrograph located"
+  },
+  {
+   "topic_id": "mody-lada-other-diabetes",
+   "title_en": "Other Specific Types of Diabetes (MODY, LADA, Gestational, Secondary)",
+   "category": "Endocrine",
+   "reason": "conceptual/overview — single representative micrograph not applicable"
+  },
+  {
+   "topic_id": "pituitary-adenoma-nonfunctioning",
+   "title_en": "Non-functioning Pituitary Adenoma & Mass Effect",
+   "category": "Endocrine",
+   "reason": "histologically overlaps functioning adenoma; avoided duplicate; dedicated null-cell image not located"
+  },
+  {
+   "topic_id": "hypopituitarism-sheehan-syndrome",
+   "title_en": "Hypopituitarism & Sheehan Syndrome",
+   "category": "Endocrine",
+   "reason": "no suitable open-license image located in final targeted search"
+  },
+  {
+   "topic_id": "necrosis-patterns-other",
+   "title_en": "Other Necrosis Patterns (Coagulative, Liquefactive, Fat)",
+   "category": "General Pathology",
+   "reason": "conceptual composite (coagulative/liquefactive/fat) — no single representative micrograph"
+  },
+  {
+   "topic_id": "apoptosis-cell-death",
+   "title_en": "Apoptosis (Programmed Cell Death)",
+   "category": "General Pathology",
+   "reason": "conceptual; apoptotic bodies hard to isolate as a labeled open-license micrograph"
+  },
+  {
+   "topic_id": "vasculitis-classification-overview",
+   "title_en": "Vasculitis Classification by Vessel Size",
+   "category": "General Pathology",
+   "reason": "classification overview — no single representative image"
+  },
+  {
+   "topic_id": "tumor-metastasis-cascade",
+   "title_en": "Tumor Metastatic Cascade",
+   "category": "General Pathology",
+   "reason": "conceptual cascade — schematic territory, not a micrograph"
+  },
+  {
+   "topic_id": "splenomegaly-spleen-pathology",
+   "title_en": "Splenomegaly & Spleen Pathology",
+   "category": "Hematologic & Lymphoid",
+   "reason": "broad topic; no clean entity-specific open-license micrograph located"
+  },
+  {
+   "topic_id": "osteoporosis",
+   "title_en": "Osteoporosis",
+   "category": "Musculoskeletal",
+   "reason": "no suitable open-license image located in final targeted search"
+  },
+  {
+   "topic_id": "paget-disease-bone",
+   "title_en": "Paget Disease of Bone",
+   "category": "Musculoskeletal",
+   "reason": "mosaic bone micrograph not located open-license"
+  },
+  {
+   "topic_id": "duchenne-becker-muscular-dystrophy",
+   "title_en": "Duchenne & Becker Muscular Dystrophy",
+   "category": "Musculoskeletal",
+   "reason": "DETACHED: only Calpainopathy (wrong dystrophy) available; no open-license Duchenne/dystrophin image found; file retained for review"
+  },
+  {
+   "topic_id": "gout",
+   "title_en": "Gout",
+   "category": "Musculoskeletal",
+   "reason": "tophus/urate crystal micrograph not located open-license in search"
+  },
+  {
+   "topic_id": "fracture-healing",
+   "title_en": "Fracture Healing",
+   "category": "Musculoskeletal",
+   "reason": "callus/woven-bone micrograph not located open-license"
+  },
+  {
+   "topic_id": "skeletal-dysplasias",
+   "title_en": "Skeletal Dysplasias (Achondroplasia, Osteogenesis Imperfecta)",
+   "category": "Musculoskeletal",
+   "reason": "no suitable open-license image located in final targeted search"
+  },
+  {
+   "topic_id": "osteopetrosis",
+   "title_en": "Osteopetrosis",
+   "category": "Musculoskeletal",
+   "reason": "osteopetrotic bone micrograph not located open-license"
+  },
+  {
+   "topic_id": "cleidocranial-dysplasia",
+   "title_en": "Cleidocranial Dysplasia",
+   "category": "Musculoskeletal",
+   "reason": "no suitable open-license image located in final targeted search"
+  },
+  {
+   "topic_id": "osteomalacia-rickets",
+   "title_en": "Osteomalacia and Rickets",
+   "category": "Musculoskeletal",
+   "reason": "growth-plate/osteoid micrograph not located open-license"
+  },
+  {
+   "topic_id": "hepatic-adenoma",
+   "title_en": "Hepatic (Hepatocellular) Adenoma",
+   "category": "Hepatobiliary",
+   "reason": "hepatocellular adenoma micrograph not located open-license"
+  },
+  {
+   "topic_id": "minimal-change-disease",
+   "title_en": "Minimal Change Disease (MCD)",
+   "category": "Renal",
+   "reason": "MCD is normal on light microscopy; requires EM (podocyte effacement) not located open-license"
+  },
+  {
+   "topic_id": "iga-nephropathy",
+   "title_en": "IgA Nephropathy",
+   "category": "Renal",
+   "reason": "diagnosis needs immunofluorescence (IgA) not located open-license in search"
+  },
+  {
+   "topic_id": "hypertrophic-cardiomyopathy",
+   "title_en": "Hypertrophic Cardiomyopathy (HCM)",
+   "category": "Cardiovascular",
+   "reason": "myocyte disarray micrograph not located open-license in search"
+  },
+  {
+   "topic_id": "epidural-hematoma",
+   "title_en": "Epidural Hematoma",
+   "category": "Nervous System",
+   "reason": "predominantly radiologic/gross entity; clean open-license autopsy specimen not located"
+  },
+  {
+   "topic_id": "subdural-hematoma",
+   "title_en": "Subdural Hematoma",
+   "category": "Nervous System",
+   "reason": "predominantly radiologic/gross entity; clean open-license autopsy specimen not located"
+  },
+  {
+   "topic_id": "subarachnoid-hemorrhage",
+   "title_en": "Subarachnoid Hemorrhage (SAH)",
+   "category": "Nervous System",
+   "reason": "predominantly radiologic/gross entity; clean open-license autopsy specimen not located"
+  }
+ ]
+}

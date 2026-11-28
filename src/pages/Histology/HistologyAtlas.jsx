@@ -13,8 +13,11 @@ const SLIDES = histologyData.items.flatMap((item) =>
     itemId: item.id,
     title_fa: item.title_fa,
     title_en: item.title_en,
-    stain: item.stain,
-    imageType: item.image?.type,
+    // Per-slide type/stain win; fall back to the item's primary image only when
+    // the slide entry does not describe itself. This keeps schematic slides of a
+    // real-photo topic labelled as schematics (never as H&E microscopy).
+    slideType: img.type || item.image?.type,
+    slideStain: img.stain ?? item.stain,
     ...img,
   }))
 );
@@ -25,9 +28,9 @@ export default function HistologyAtlas() {
   const touchStartX = useRef(null);
 
   const slide = SLIDES[index];
-  const metaLine = slide.imageType === "real_slide"
-    ? [slide.stain, slide.magnification].filter(Boolean).join(" • ")
-    : IMAGE_TYPE_LABELS_FA[slide.imageType] || "";
+  const metaLine = slide.slideType === "real_slide"
+    ? [slide.slideStain, slide.magnification].filter(Boolean).join(" • ")
+    : IMAGE_TYPE_LABELS_FA[slide.slideType] || "";
 
   function goTo(i) {
     setIndex(((i % SLIDES.length) + SLIDES.length) % SLIDES.length);

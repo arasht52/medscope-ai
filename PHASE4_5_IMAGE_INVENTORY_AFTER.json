@@ -1,0 +1,21 @@
+{
+ "phase": "4.5",
+ "generated": "2026-11-28",
+ "state": "FINAL (after remediation)",
+ "histology": {
+  "total": 25,
+  "real_photo": 24,
+  "remaining": 1
+ },
+ "pathology": {
+  "total": 162,
+  "real_photo": 126,
+  "remaining": 36
+ },
+ "coverage": {
+  "nominal": 150,
+  "unverified_scientific_pending": 120,
+  "publishable_now": 30,
+  "quiz_eligible": 24
+ }
+}

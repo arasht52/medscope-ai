@@ -13,6 +13,14 @@ export const supplementaryHistologyDiagrams = Object.freeze({
 
 export function shouldShowQuizImage(question, image, hasAnswered) {
   if (!isImageUsable(normalizeImage(image))) return false;
+  // Phase 4.5: newly sourced real images stay study-only (Atlas/topic page)
+  // and never enter any quiz until a human expert signs off on them.
+  if (
+    image.quizEligibility === "PENDING_HUMAN_VALIDATION" ||
+    image.scientificValidation === "PENDING_HUMAN_VALIDATION"
+  ) {
+    return false;
+  }
   if (image.type !== "diagram" || hasAnswered) return true;
   return supplementaryHistologyDiagrams[question.id] === true &&
     question.topicId === "peripheral-nerve" &&

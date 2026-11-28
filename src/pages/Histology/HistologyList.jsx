@@ -74,7 +74,7 @@ export default function HistologyList({ onSelectItem, onBack, onOpenAtlas }) {
                     titleFa={item.title_fa}
                     titleEn={item.title_en}
                     tagLabel={getCategoryLabel(item.category)}
-                    imageUrl={item.image_url}
+                    imageUrl={item.image?.url || item.image_url}
                     onClick={() => onSelectItem(item.id)}
                   />
                 </li>

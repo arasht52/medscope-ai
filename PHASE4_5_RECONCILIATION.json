@@ -1,0 +1,23 @@
+{
+ "generated": "2026-11-28",
+ "histology": {
+  "topics_total": 25,
+  "with_real_image": 24,
+  "pending": 24,
+  "publishable_now": 0,
+  "without_image": 1
+ },
+ "pathology": {
+  "topics_total": 162,
+  "with_real_image": 126,
+  "pending_unverified": 96,
+  "publishable_now": 30,
+  "quiz_eligible": 24,
+  "without_image": 36
+ },
+ "coverage": {
+  "nominal_total": 150,
+  "unverified_scientific_total": 120,
+  "publishable_total": 30
+ }
+}

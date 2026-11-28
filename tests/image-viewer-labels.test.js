@@ -13,7 +13,9 @@ test("ImageViewer distinguishes schematics from real stained microscopy without 
       import histology from "./src/data/histology.json";
       import pathology from "./src/data/pathology.json";
       const root = createRoot(document.getElementById("root"));
-      const diagram = histology.items.find(x => x.id === "simple-squamous-epithelium").image;
+      // Inline schematic fixture (independent of which data items are diagram-primary,
+      // since Phase 4.5 promotes topics to real photos over time).
+      const diagram = { url: "/images/histology/elastic-cartilage.svg", alt: "نمودار شماتیک غضروف الاستیک", type: "diagram", magnification: "high", stain: "H&E", labels: [], source: "MedScope AI — نمودار اصلی و خودساخته", license: "CC0-1.0", attribution: null, verifiedOpenLicense: true };
       const slide = pathology.items.find(x => x.id === "meningioma").image;
       const before = JSON.stringify([diagram, slide]);
       window.labelEvidence = {};

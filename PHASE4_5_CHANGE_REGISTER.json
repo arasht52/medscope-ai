@@ -1,0 +1,70 @@
+{
+ "phase": "4.5",
+ "generated": "2026-11-28",
+ "baseline_head": "546176474baf0560cb17e5d7da4f96fc31c2ed4d",
+ "committed": "local only (no push/deploy)",
+ "data_changes": [
+  {
+   "file": "src/data/histology.json",
+   "action": "24 topics wired to real PENDING micrographs (images[] typed, top-level stain/mag nulled, honest provenance)"
+  },
+  {
+   "file": "src/data/pathology.json",
+   "action": "96 topics wired to real PENDING images (9 parked activated + 87 sourced); 4 replaced + 2 detached after scientific-mismatch review"
+  }
+ ],
+ "code_changes": [
+  {
+   "file": "src/pages/Quiz/components/quizImagePresentation.js",
+   "action": "gate PENDING images out of every quiz"
+  },
+  {
+   "file": "src/pages/Histology/HistologyAtlas.jsx",
+   "action": "per-slide type/stain labeling (schematic never shown as H&E)"
+  },
+  {
+   "file": "src/pages/Histology/HistologyList.jsx",
+   "action": "list card prefers real image"
+  },
+  {
+   "file": "src/pages/Game/gameDeck.js",
+   "action": "histology Memory Game uses schematic; PENDING photos excluded"
+  },
+  {
+   "file": "vite.config.js",
+   "action": "data-driven unified PENDING production exclusion (histology+pathology) + orphaned-file backstop"
+  },
+  {
+   "file": "tests/atlas-presentation.jsx",
+   "action": "updated for per-slide labeling"
+  },
+  {
+   "file": "tests/image-viewer-labels.test.js",
+   "action": "inline diagram fixture (data-independent)"
+  },
+  {
+   "file": "tests/mvp-defects.jsx",
+   "action": "updated histology memory pool contract + no-pending-leak assertion"
+  }
+ ],
+ "new_image_files": {
+  "pathology_real_jpg": 89,
+  "histology_photo_jpg": 24,
+  "note": "all PENDING, production-excluded; 2 pathology files retained as detached (duchenne-becker, viral-encephalitis)"
+ },
+ "scientific_remediation": {
+  "replaced": [
+   "polycystic-kidney-disease",
+   "brain-abscess",
+   "fibroadenoma-breast",
+   "invasive-breast-carcinoma"
+  ],
+  "detached": [
+   "duchenne-becker-muscular-dystrophy",
+   "viral-encephalitis"
+  ],
+  "clarified": [
+   "cryptorchidism"
+  ]
+ }
+}

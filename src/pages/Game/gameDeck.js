@@ -123,8 +123,19 @@ function deckFromPharmacology(drugs, pairCount) {
 export function buildDeck(subjectId, pairCount = PAIR_COUNT) {
   let cards = [];
   if (subjectId === "histology") {
-    cards = deckFromImageItems(histologyData.items.filter((item) =>
-      isImageUsable(item.image) && item.image_url === item.image.url), pairCount);
+    // Pair the validated self-made SCHEMATIC with the term. Newly added real
+    // photos stay PENDING_HUMAN_VALIDATION and never enter the game; the
+    // schematic lives on as a typed entry in images[] (or still is the primary
+    // image for not-yet-converted topics).
+    const schematicItems = histologyData.items
+      .map((item) => {
+        const diagram = (item.images || []).find((im) => im.type === "diagram" && im.url);
+        const legacy = item.image?.type === "diagram" && isImageUsable(item.image) ? item.image.url : null;
+        const url = diagram?.url || legacy;
+        return url ? { ...item, image_url: url } : null;
+      })
+      .filter(Boolean);
+    cards = deckFromImageItems(schematicItems, pairCount);
   } else if (subjectId === "pathology") {
     cards = deckFromImageItems(
       pathologyData.items.filter((item) => isApprovedQuizImage(item.image, approvedPathologyQuizImages))
