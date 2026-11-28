@@ -1,7 +1,28 @@
 # Phase 4.5 — گزارش نهایی (Real Medical Image Completion & Closeout)
 
 تاریخ: 2026-11-28 | مجری: Claude (Opus 4.8) | شاخه: `content/real-images-pilot`
-Baseline HEAD: `546176474…` (دست‌نخورده) | **بدون commit / push / deploy**
+Baseline HEAD: `546176474…` | **کامیتِ محلی انجام شد — بدون push / deploy**
+
+## Closeout — کامیت و کنترلِ یکپارچگی
+**کامیتِ محتواییِ Phase 4.5:** `a02d2791fcf5d00860b7d5071193771d45127736`
+پیام: `feat(content): expand real medical image coverage with validation safeguards`
+۱۳۳ فایل (۱۰ کد/داده + ۱۱۳ تصویرِ جدید + ۱۰ خروجی). فایل‌های نامرتبط/شخصی (`.claude/launch.json`، گزارش‌های فازهای قبل) **عمداً وارد نشدند**. هیچ فایل/تصویری حذف نشد.
+
+| کنترل | نتیجه |
+| --- | --- |
+| Histology / Pharmacology / Pathology / Total | ۲۵ / ۱۰۲ / ۱۶۲ / **۲۸۹** |
+| Text MCQs | **۳۸۳** |
+| Topics with real images | **۱۵۰** |
+| Pending scientific validation | **۱۲۰** |
+| Production-eligible images | **۳۰** |
+| Pathology quiz-eligible | **۲۴** · Histology Image Quiz: **disabled** |
+| Image backlog | **۳۷** |
+| Tests | **۲۷/۲۷** · Production build **PASS** |
+| شناسه/کلیدِ پاسخ/سوابق یادگیری/سیاست‌های ایمنی | **حفظ‌شده** |
+
+**وضعیت نهایی: PHASE 4.5 CLOSED — READY FOR PHASE 5 (HUMAN EXPERT VALIDATION).** ۳۷ موضوعِ Backlog معوق ماند؛ بدونِ منبع‌یابی/ممیزیِ خودکارِ بیشتر.
+
+---
 
 ---
 
