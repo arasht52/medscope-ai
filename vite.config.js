@@ -57,6 +57,10 @@ function filteredPublicAssets() {
         filter: (source) => {
           const path = relative(config.publicDir, source).replaceAll("\\", "/");
           const rel = `/${path}`;
+          // Review build only (REVIEW_BUILD=1): include EVERY public asset, so a
+          // private expert-review deploy shows the PENDING images too. Never set
+          // for a real production deploy — the gates below are the default.
+          if (process.env.REVIEW_BUILD === "1") return true;
           // Primary rule: data-driven PENDING exclusion (Histology + Pathology).
           if (pendingImageUrls.has(rel)) return false;
           // Backstop (not the sole criterion): orphaned study-photo files — e.g. an
