@@ -1090,6 +1090,102 @@
     "stored_key": "d"
    },
    "cognitive_level_self_report": "RECALL/COMPREHENSION; human review required"
+  },
+  {
+   "question_id": "pa-s02-cellular-adaptation-1",
+   "topic_id": "cellular-adaptation",
+   "module": "pathology",
+   "author": "AI-authored (Phase 5.2 foundational concept)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "COMPREHENSION; human review required"
+  },
+  {
+   "question_id": "pa-s02-cell-injury-reversible-irreversible-1",
+   "topic_id": "cell-injury-reversible-irreversible",
+   "module": "pathology",
+   "author": "AI-authored (Phase 5.2 foundational concept)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "COMPREHENSION; human review required"
+  },
+  {
+   "question_id": "pa-s02-acute-inflammation-1",
+   "topic_id": "acute-inflammation",
+   "module": "pathology",
+   "author": "AI-authored (Phase 5.2 foundational concept)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "COMPREHENSION; human review required"
+  },
+  {
+   "question_id": "pa-s02-chronic-inflammation-1",
+   "topic_id": "chronic-inflammation",
+   "module": "pathology",
+   "author": "AI-authored (Phase 5.2 foundational concept)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "COMPREHENSION; human review required"
+  },
+  {
+   "question_id": "pa-s02-tissue-repair-wound-healing-1",
+   "topic_id": "tissue-repair-wound-healing",
+   "module": "pathology",
+   "author": "AI-authored (Phase 5.2 foundational concept)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "d"
+   },
+   "cognitive_level_self_report": "COMPREHENSION; human review required"
+  },
+  {
+   "question_id": "pa-s02-neoplasia-basics-1",
+   "topic_id": "neoplasia-basics",
+   "module": "pathology",
+   "author": "AI-authored (Phase 5.2 foundational concept)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "d"
+   },
+   "cognitive_level_self_report": "COMPREHENSION; human review required"
   }
  ]
 }

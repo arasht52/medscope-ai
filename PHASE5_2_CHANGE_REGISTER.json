@@ -977,6 +977,17 @@
    "educational_rationale": "Reflect authorized expansion; academic-quiz made count-agnostic",
    "evidence_level": "n/a",
    "validation_status": "regression fix"
+  },
+  {
+   "record_id": "GP-BATCH",
+   "module": "pathology",
+   "file": "src/data/pathology.json + pathologyQuestions.json",
+   "field": "6 new General Pathology concept topics + 6 questions",
+   "previous_content": "162 pathology topics / 293 pathology questions",
+   "new_content": "168 / 299 (cellular-adaptation, cell-injury-reversible-irreversible, acute-inflammation, chronic-inflammation, tissue-repair-wound-healing, neoplasia-basics)",
+   "educational_rationale": "Fill genuinely-missing foundational General Pathology concepts (underpin systemic topics)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION"
   }
  ]
 }

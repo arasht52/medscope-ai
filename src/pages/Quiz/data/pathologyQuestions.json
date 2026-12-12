@@ -8793,5 +8793,185 @@
     "correctOptionId": "a",
     "explanation_fa": "تومور قهوه‌ای (به‌همراه استئوپروز و استئایتیس فیبروزا سیستیکا) از تظاهرات اسکلتی هیپرپاراتیروئیدیسم است، ناشی از فعالیت بالای استئوکلاست.",
     "challenge": true
+  },
+  {
+    "id": "pa-s02-cellular-adaptation-1",
+    "topicId": "cellular-adaptation",
+    "category": "General Pathology",
+    "question_fa": "تبدیل اپیتلیوم ستونی مری به اپیتلیوم سنگفرشی یا برعکس در پاسخ به محرک مزمن، کدام نوع سازگاری است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "هایپرتروفی",
+        "text_en": "Hypertrophy"
+      },
+      {
+        "id": "b",
+        "text_fa": "آتروفی",
+        "text_en": "Atrophy"
+      },
+      {
+        "id": "c",
+        "text_fa": "متاپلازی",
+        "text_en": "Metaplasia"
+      },
+      {
+        "id": "d",
+        "text_fa": "دیسپلازی",
+        "text_en": "Dysplasia"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "متاپلازی جایگزینی یک نوع سلول بالغ با نوع دیگرِ مقاوم‌تر در پاسخ به محرک مزمن است (مثل مری بارت)؛ تداوم محرک می‌تواند زمینه‌ساز دیسپلازی شود."
+  },
+  {
+    "id": "pa-s02-cell-injury-reversible-irreversible-1",
+    "topicId": "cell-injury-reversible-irreversible",
+    "category": "General Pathology",
+    "question_fa": "کدام یافته نشانهٔ گذار به آسیب سلولی برگشت‌ناپذیر است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "افزایش گذرای حجم میتوکندری",
+        "text_en": "Transient mitochondrial swelling"
+      },
+      {
+        "id": "b",
+        "text_fa": "تورم سلولی خفیف",
+        "text_en": "Mild cellular swelling"
+      },
+      {
+        "id": "c",
+        "text_fa": "تغییرات هسته‌ای مانند کاریورکسیس و کاریولیز",
+        "text_en": "Nuclear changes such as karyorrhexis and karyolysis"
+      },
+      {
+        "id": "d",
+        "text_fa": "تجمع چربی برگشت‌پذیر",
+        "text_en": "Reversible fatty change"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "پیکنوز، کاریورکسیس و کاریولیز هسته همراه با آسیب شدید غشا، نشانهٔ برگشت‌ناپذیری‌اند؛ تورم سلولی و تغییر چربی هنوز برگشت‌پذیرند."
+  },
+  {
+    "id": "pa-s02-acute-inflammation-1",
+    "topicId": "acute-inflammation",
+    "category": "General Pathology",
+    "question_fa": "سلول شاخص و غالب در التهاب حاد کدام است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "لنفوسیت",
+        "text_en": "Lymphocyte"
+      },
+      {
+        "id": "b",
+        "text_fa": "نوتروفیل",
+        "text_en": "Neutrophil"
+      },
+      {
+        "id": "c",
+        "text_fa": "پلاسماسل",
+        "text_en": "Plasma cell"
+      },
+      {
+        "id": "d",
+        "text_fa": "ماکروفاژ",
+        "text_en": "Macrophage"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "التهاب حاد با ارتشاح نوتروفیلی، گشادشدن عروق و افزایش نفوذپذیری (ادم اگزوداتیو) مشخص می‌شود؛ ماکروفاژ و لنفوسیت شاخص التهاب مزمن‌اند."
+  },
+  {
+    "id": "pa-s02-chronic-inflammation-1",
+    "topicId": "chronic-inflammation",
+    "category": "General Pathology",
+    "question_fa": "حضور فراوان کدام سلول‌ها بیشترین دلالت را بر مزمن‌بودن التهاب دارد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "نوتروفیل‌ها",
+        "text_en": "Neutrophils"
+      },
+      {
+        "id": "b",
+        "text_fa": "ماکروفاژ و پلاسماسل",
+        "text_en": "Macrophages and plasma cells"
+      },
+      {
+        "id": "c",
+        "text_fa": "گلبول‌های قرمز",
+        "text_en": "Red blood cells"
+      },
+      {
+        "id": "d",
+        "text_fa": "پلاکت‌ها",
+        "text_en": "Platelets"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "التهاب مزمن با ارتشاح مونونوکلئر (ماکروفاژ، لنفوسیت، پلاسماسل)، فیبروز و آنژیوژنز همراه است؛ نوتروفیل مشخصهٔ التهاب حاد است."
+  },
+  {
+    "id": "pa-s02-tissue-repair-wound-healing-1",
+    "topicId": "tissue-repair-wound-healing",
+    "category": "General Pathology",
+    "question_fa": "بافت گرانولاسیون عمدتاً از کدام اجزا تشکیل شده است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "کلاژن بالغ کم‌عروق",
+        "text_en": "Mature avascular collagen"
+      },
+      {
+        "id": "b",
+        "text_fa": "نوتروفیل‌های مرده و دبری",
+        "text_en": "Dead neutrophils and debris"
+      },
+      {
+        "id": "c",
+        "text_fa": "سلول‌های سرطانی",
+        "text_en": "Malignant cells"
+      },
+      {
+        "id": "d",
+        "text_fa": "فیبروبلاست‌ها و عروق خونی نوساز",
+        "text_en": "Fibroblasts and new blood vessels"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation_fa": "بافت گرانولاسیون شامل فیبروبلاست‌ها، عروق جدید (آنژیوژنز) و ارتشاح التهابی است و با بلوغ به اسکار کلاژنیِ کم‌عروق تبدیل می‌شود."
+  },
+  {
+    "id": "pa-s02-neoplasia-basics-1",
+    "topicId": "neoplasia-basics",
+    "category": "General Pathology",
+    "question_fa": "قطعی‌ترین نشانه برای تعیین بدخیمی یک نئوپلاسم کدام است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "کپسول‌دار بودن",
+        "text_en": "Being encapsulated"
+      },
+      {
+        "id": "b",
+        "text_fa": "شباهت کامل به بافت مبدأ",
+        "text_en": "Close resemblance to tissue of origin"
+      },
+      {
+        "id": "c",
+        "text_fa": "رشد آهسته",
+        "text_en": "Slow growth"
+      },
+      {
+        "id": "d",
+        "text_fa": "متاستاز",
+        "text_en": "Metastasis"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation_fa": "متاستاز قطعی‌ترین شاهد بدخیمی است. خوش‌خیم‌ها معمولاً کپسول‌دار، آهسته و تمایزیافته‌اند؛ بدخیم‌ها آناپلازی، تهاجم و توان متاستاز دارند."
   }
 ]

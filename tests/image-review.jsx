@@ -103,6 +103,6 @@ window.runImageReviewTests = () => {
     logEvent({ type: "quiz", module: "pathology", itemId: "p-img-1", correct: false });
     render(<ProgressPage />);
     check(!document.body.textContent.includes("p-img-1"), "Progress exposed unresolved Review identifier");
-    return "PASS: 30 canonical image topics, 451 text mappings, immutable questions, saved schedules, unknown/recoverable legacy records, Review navigation/grading and no raw IDs";
+    return "PASS: 30 canonical image topics, 457 text mappings, immutable questions, saved schedules, unknown/recoverable legacy records, Review navigation/grading and no raw IDs";
   } finally { act(() => root.unmount()); }
 };

@@ -3,13 +3,14 @@
  "generated": "2026-11-29",
  "summary": {
   "new_drug_topics": 6,
-  "new_bank_questions": 68,
+  "new_bank_questions": 74,
   "new_categories": [
    "Autonomic",
    "Antiviral",
    "Antifungal",
    "Antimycobacterial"
-  ]
+  ],
+  "new_pathology_concept_topics": 6
  },
  "new_topics": [
   {
@@ -95,6 +96,90 @@
    "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
    "validation_status": "PENDING_HUMAN_VALIDATION",
    "remaining_limitations": "Not directly source-verified; needs expert validation"
+  },
+  {
+   "record_id": "PA-NEW-cellular-adaptation",
+   "module": "pathology",
+   "topic_id": "cellular-adaptation",
+   "file": "src/data/pathology.json",
+   "field": "new General Pathology concept topic",
+   "previous_content": null,
+   "new_content": "Cellular Adaptation",
+   "educational_rationale": "Fills a genuinely-missing foundational General Pathology concept (underpins systemic topics; Phase 5.1/5.2 gap)",
+   "evidence_source": "Robbins & Cotran (framework)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "remaining_limitations": "Text-only (image placeholder, PENDING); not directly source-verified; needs expert validation"
+  },
+  {
+   "record_id": "PA-NEW-cell-injury-reversible-irreversible",
+   "module": "pathology",
+   "topic_id": "cell-injury-reversible-irreversible",
+   "file": "src/data/pathology.json",
+   "field": "new General Pathology concept topic",
+   "previous_content": null,
+   "new_content": "Reversible & Irreversible Cell Injury",
+   "educational_rationale": "Fills a genuinely-missing foundational General Pathology concept (underpins systemic topics; Phase 5.1/5.2 gap)",
+   "evidence_source": "Robbins & Cotran (framework)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "remaining_limitations": "Text-only (image placeholder, PENDING); not directly source-verified; needs expert validation"
+  },
+  {
+   "record_id": "PA-NEW-acute-inflammation",
+   "module": "pathology",
+   "topic_id": "acute-inflammation",
+   "file": "src/data/pathology.json",
+   "field": "new General Pathology concept topic",
+   "previous_content": null,
+   "new_content": "Acute Inflammation",
+   "educational_rationale": "Fills a genuinely-missing foundational General Pathology concept (underpins systemic topics; Phase 5.1/5.2 gap)",
+   "evidence_source": "Robbins & Cotran (framework)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "remaining_limitations": "Text-only (image placeholder, PENDING); not directly source-verified; needs expert validation"
+  },
+  {
+   "record_id": "PA-NEW-chronic-inflammation",
+   "module": "pathology",
+   "topic_id": "chronic-inflammation",
+   "file": "src/data/pathology.json",
+   "field": "new General Pathology concept topic",
+   "previous_content": null,
+   "new_content": "Chronic Inflammation",
+   "educational_rationale": "Fills a genuinely-missing foundational General Pathology concept (underpins systemic topics; Phase 5.1/5.2 gap)",
+   "evidence_source": "Robbins & Cotran (framework)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "remaining_limitations": "Text-only (image placeholder, PENDING); not directly source-verified; needs expert validation"
+  },
+  {
+   "record_id": "PA-NEW-tissue-repair-wound-healing",
+   "module": "pathology",
+   "topic_id": "tissue-repair-wound-healing",
+   "file": "src/data/pathology.json",
+   "field": "new General Pathology concept topic",
+   "previous_content": null,
+   "new_content": "Tissue Repair & Wound Healing",
+   "educational_rationale": "Fills a genuinely-missing foundational General Pathology concept (underpins systemic topics; Phase 5.1/5.2 gap)",
+   "evidence_source": "Robbins & Cotran (framework)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "remaining_limitations": "Text-only (image placeholder, PENDING); not directly source-verified; needs expert validation"
+  },
+  {
+   "record_id": "PA-NEW-neoplasia-basics",
+   "module": "pathology",
+   "topic_id": "neoplasia-basics",
+   "file": "src/data/pathology.json",
+   "field": "new General Pathology concept topic",
+   "previous_content": null,
+   "new_content": "Neoplasia — Basic Principles",
+   "educational_rationale": "Fills a genuinely-missing foundational General Pathology concept (underpins systemic topics; Phase 5.1/5.2 gap)",
+   "evidence_source": "Robbins & Cotran (framework)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "remaining_limitations": "Text-only (image placeholder, PENDING); not directly source-verified; needs expert validation"
   }
  ],
  "new_questions": [

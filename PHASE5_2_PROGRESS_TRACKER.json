@@ -5,7 +5,7 @@
  "sections": {
   "baseline": "DONE",
   "concept_gap_reconciliation": "DONE",
-  "foundational_expansion": "PARTIAL (pharma class reps added; PK/PD & general-pathology foundational topics deferred)",
+  "foundational_expansion": "PARTIAL+ (pharma class reps + 6 General Pathology foundational concept topics added; PK/PD standalone still deferred)",
   "targeted_curriculum": "PARTIAL (pharma classes; histology/pathology new topics deferred)",
   "existing_topic_enrichment": "DEFERRED (216 candidates classified, not rewritten)",
   "assessment_coverage_correction": "DONE (62 questions; 0 uncovered)",
@@ -23,11 +23,11 @@
   ],
   "total_topics": [
    289,
-   295
+   301
   ],
   "total_questions": [
    383,
-   451
+   457
   ],
   "pharma_without_question": [
    55,
@@ -36,6 +36,10 @@
   "histology_without_question": [
    7,
    0
+  ],
+  "pathology_topics": [
+   162,
+   168
   ]
  }
 }
