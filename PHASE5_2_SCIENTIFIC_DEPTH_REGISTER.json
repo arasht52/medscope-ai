@@ -1,0 +1,2501 @@
+{
+ "phase": "5.2",
+ "generated": "2026-11-29",
+ "note": "216 topics flagged by the Phase 5.1 structural proxy are REVIEW CANDIDATES, not confirmed deficiencies. Actual learning-objective evaluation and content enrichment are DEFERRED (not performed this batch) and require human expert review.",
+ "evidence_level": "CURRICULUM MAPPING VERIFIED (structure) + REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+ "records": [
+  {
+   "topic_id": "simple-squamous-epithelium",
+   "module": "histology",
+   "proxy_completeness": 0.89,
+   "missing_fields": [
+    "stain"
+   ],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "stratified-squamous-epithelium",
+   "module": "histology",
+   "proxy_completeness": 0.67,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "hyaline-cartilage",
+   "module": "histology",
+   "proxy_completeness": 0.67,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "dense-regular-connective-tissue",
+   "module": "histology",
+   "proxy_completeness": 0.67,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "skeletal-muscle",
+   "module": "histology",
+   "proxy_completeness": 0.67,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "cardiac-muscle",
+   "module": "histology",
+   "proxy_completeness": 0.67,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "smooth-muscle",
+   "module": "histology",
+   "proxy_completeness": 0.67,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "peripheral-nerve",
+   "module": "histology",
+   "proxy_completeness": 0.67,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "simple-cuboidal-epithelium",
+   "module": "histology",
+   "proxy_completeness": 0.67,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "simple-columnar-epithelium",
+   "module": "histology",
+   "proxy_completeness": 0.67,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "pseudostratified-columnar-epithelium",
+   "module": "histology",
+   "proxy_completeness": 0.67,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "transitional-epithelium",
+   "module": "histology",
+   "proxy_completeness": 0.67,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "stratified-squamous-keratinized",
+   "module": "histology",
+   "proxy_completeness": 0.67,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "loose-areolar-connective-tissue",
+   "module": "histology",
+   "proxy_completeness": 0.67,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "adipose-tissue",
+   "module": "histology",
+   "proxy_completeness": 0.67,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "elastic-cartilage",
+   "module": "histology",
+   "proxy_completeness": 0.67,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "fibrocartilage",
+   "module": "histology",
+   "proxy_completeness": 0.67,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "compact-bone",
+   "module": "histology",
+   "proxy_completeness": 0.67,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "spongy-bone",
+   "module": "histology",
+   "proxy_completeness": 0.78,
+   "missing_fields": [
+    "tissue_overview",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "lymph-node",
+   "module": "histology",
+   "proxy_completeness": 0.67,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "renal-corpuscle-tubules",
+   "module": "histology",
+   "proxy_completeness": 0.78,
+   "missing_fields": [
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "hepatic-lobule",
+   "module": "histology",
+   "proxy_completeness": 0.78,
+   "missing_fields": [
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "pulmonary-alveoli",
+   "module": "histology",
+   "proxy_completeness": 0.78,
+   "missing_fields": [
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "small-intestinal-mucosa",
+   "module": "histology",
+   "proxy_completeness": 0.78,
+   "missing_fields": [
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "thick-thin-skin",
+   "module": "histology",
+   "proxy_completeness": 0.78,
+   "missing_fields": [
+    "stain",
+    "identification_strategy"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "amoxicillin",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "azithromycin",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "ciprofloxacin",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "doxycycline",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "vancomycin",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "metronidazole",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "ceftriaxone",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "gentamicin",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "atorvastatin",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "lisinopril",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "amlodipine",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "metoprolol",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "furosemide",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "losartan",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "digoxin",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "phenytoin",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "levodopa-carbidopa",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "diazepam",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "sumatriptan",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "gabapentin",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "donepezil",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "fluoxetine",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "sertraline",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "haloperidol",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "lithium",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "risperidone",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "ibuprofen",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "acetaminophen",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "morphine",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "aspirin",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "celecoxib",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "metformin",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "insulin-regular",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "levothyroxine",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "glipizide",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "hydrocortisone",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "prednisone",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "albuterol",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "ipratropium",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "montelukast",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "theophylline",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "omeprazole",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "famotidine",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "loperamide",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "ondansetron",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "metoclopramide",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "warfarin",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "heparin",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "clopidogrel",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "methotrexate",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "hydrochlorothiazide",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "spironolactone",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "acetazolamide",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "mannitol",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "alprazolam",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "zolpidem",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "buspirone",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "flumazenil",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "bisacodyl",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "lactulose",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "sulfasalazine",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "clozapine",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "chlorpromazine",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "dexamethasone",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "fludrocortisone",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "alendronate",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "denosumab",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "calcitriol",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "ethinyl-estradiol-levonorgestrel",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "tamoxifen",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "testosterone-cypionate",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "leuprolide",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "desmopressin",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "octreotide",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "methimazole",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "empagliflozin",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "semaglutide",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "sitagliptin",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "valproate",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "carbamazepine",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "lamotrigine",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "selegiline",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "amantadine",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "fentanyl",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "methadone",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "naloxone",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "tramadol",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "amitriptyline",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "venlafaxine",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "bupropion",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "mirtazapine",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "propofol",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "ketamine",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "lidocaine",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "albendazole",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "ivermectin",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "praziquantel",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "apixaban",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "rifampin",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "budesonide-inhaled",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "cyclophosphamide",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "epinephrine",
+   "module": "pharmacology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "caseous-necrosis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "granuloma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "dysplasia-cis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "atherosclerosis",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "myocardial-infarction",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "rheumatic-heart-disease",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "lobar-pneumonia",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "pulmonary-tuberculosis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "bronchogenic-carcinoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "peptic-ulcer-disease",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "cirrhosis-of-liver",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "hepatocellular-carcinoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "acute-tubular-necrosis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "glomerulonephritis-poststreptococcal",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "renal-cell-carcinoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "graves-disease",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "papillary-thyroid-carcinoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "iron-deficiency-anemia",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "hodgkin-lymphoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "chronic-myeloid-leukemia",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "osteosarcoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "rheumatoid-arthritis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "fibroadenoma-breast",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "type-2-diabetes-mellitus",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "deep-vein-thrombosis",
+   "module": "pathology",
+   "proxy_completeness": 0.91,
+   "missing_fields": [
+    "differential_diagnosis"
+   ],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "asthma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "benign-prostatic-hyperplasia",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "bronchopneumonia",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "atypical-mycoplasma-pneumonia",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "idiopathic-pulmonary-fibrosis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "pneumoconiosis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "pulmonary-carcinoid-tumor",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "cushing-syndrome",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "primary-hyperaldosteronism",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "addison-disease",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "pheochromocytoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "bartholin-cyst-vulvar-inflammation",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "lichen-sclerosus-vulva",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "condyloma-vin-classic",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "differentiated-vin-vulvar-scc",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "vaginal-scc-rhabdomyosarcoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "cervical-hpv-cin-carcinoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "cryptorchidism",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "testicular-torsion",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "epididymo-orchitis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "seminoma-embryonal-carcinoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "yolk-sac-tumor-choriocarcinoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "sex-cord-tumors-testis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "astrocytoma-glioblastoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "meningioma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "medulloblastoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "bacterial-fungal-meningitis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "viral-encephalitis",
+   "module": "pathology",
+   "proxy_completeness": 0.73,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis",
+    "image"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "alzheimer-disease",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "parkinson-disease",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "multiple-sclerosis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "peripheral-nerve-sheath-tumors",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "ischemic-stroke",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "myocarditis-pericarditis",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "gastritis-acute-chronic",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "gastric-carcinoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "reflux-esophagitis-barrett",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "esophageal-carcinoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "achalasia-mallory-weiss",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "ibd-crohn-ulcerative-colitis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "celiac-disease",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "c-difficile-colitis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "colorectal-adenocarcinoma-polyps",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "oral-mucosal-lesions",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "salivary-gland-tumors",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "ischemic-bowel-disease",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "chronic-viral-hepatitis-cirrhosis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "hemochromatosis-wilson-disease",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "alpha1-antitrypsin-deficiency",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "cholestatic-liver-disease-pbc-psc",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "cholelithiasis-cholecystitis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "acute-chronic-pancreatitis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "pancreatic-ductal-adenocarcinoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "type-1-diabetes-mellitus",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "mody-lada-other-diabetes",
+   "module": "pathology",
+   "proxy_completeness": 0.64,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis",
+    "complications"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "pituitary-adenoma-functioning",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "pituitary-adenoma-nonfunctioning",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "hypopituitarism-sheehan-syndrome",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "hashimoto-thyroiditis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "toxic-nodular-goiter-toxic-adenoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "follicular-thyroid-carcinoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "medullary-anaplastic-thyroid-carcinoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "gallbladder-carcinoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "polycystic-kidney-disease",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "tubulointerstitial-nephritis-pyelonephritis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "nephrosclerosis-renal-artery-stenosis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "angiomyolipoma-renal",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "bladder-urothelial-carcinoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "wilms-tumor",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "necrosis-patterns-other",
+   "module": "pathology",
+   "proxy_completeness": 0.64,
+   "missing_fields": [
+    "definition",
+    "clinical_features",
+    "differential_diagnosis",
+    "complications"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "apoptosis-cell-death",
+   "module": "pathology",
+   "proxy_completeness": 0.64,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis",
+    "complications"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "amyloidosis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "vasculitis-classification-overview",
+   "module": "pathology",
+   "proxy_completeness": 0.73,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "tumor-metastasis-cascade",
+   "module": "pathology",
+   "proxy_completeness": 0.73,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis",
+    "complications"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "vascular-tumors",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "non-hodgkin-lymphoma-overview",
+   "module": "pathology",
+   "proxy_completeness": 0.73,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis",
+    "complications"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "multiple-myeloma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "acute-leukemia-aml-all",
+   "module": "pathology",
+   "proxy_completeness": 0.73,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "chronic-lymphocytic-leukemia",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "thymoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "splenomegaly-spleen-pathology",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "diffuse-large-b-cell-lymphoma",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "follicular-lymphoma",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "burkitt-lymphoma",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "mantle-cell-lymphoma",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "hairy-cell-leukemia",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "malt-marginal-zone-lymphoma",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "chondrosarcoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "ewing-sarcoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "osteochondroma-chondroma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "osteoporosis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "paget-disease-bone",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "dermatomyositis-polymyositis",
+   "module": "pathology",
+   "proxy_completeness": 0.73,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "duchenne-becker-muscular-dystrophy",
+   "module": "pathology",
+   "proxy_completeness": 0.73,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis",
+    "image"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "osteoarthritis",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "gout",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "osteonecrosis",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "fracture-healing",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "skeletal-dysplasias",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "osteopetrosis",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "cleidocranial-dysplasia",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "osteomalacia-rickets",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "copd-emphysema-chronic-bronchitis",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "pneumothorax-mesothelioma-pleural",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "pulmonary-embolism-hypertension",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "laryngeal-carcinoma-vocal-cord-lesions",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "lung-abscess",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "sinonasal-nasopharyngeal-disease",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "cholangiocarcinoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "hepatic-adenoma",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "focal-nodular-hyperplasia",
+   "module": "pathology",
+   "proxy_completeness": 0.82,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "minimal-change-disease",
+   "module": "pathology",
+   "proxy_completeness": 0.73,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "focal-segmental-glomerulosclerosis",
+   "module": "pathology",
+   "proxy_completeness": 0.73,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "membranous-nephropathy",
+   "module": "pathology",
+   "proxy_completeness": 0.73,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "iga-nephropathy",
+   "module": "pathology",
+   "proxy_completeness": 0.73,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "rapidly-progressive-glomerulonephritis",
+   "module": "pathology",
+   "proxy_completeness": 0.73,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis"
+   ],
+   "classification": "TARGETED ENRICHMENT REQUIRED (candidate — structural proxy; enrichment DEFERRED to next batch; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "congenital-renal-anomalies",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "dilated-cardiomyopathy",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "hypertrophic-cardiomyopathy",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "restrictive-cardiomyopathy",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "epidural-hematoma",
+   "module": "pathology",
+   "proxy_completeness": 0.91,
+   "missing_fields": [
+    "microscopic_features"
+   ],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "subdural-hematoma",
+   "module": "pathology",
+   "proxy_completeness": 0.91,
+   "missing_fields": [
+    "microscopic_features"
+   ],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "subarachnoid-hemorrhage",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "intracerebral-hemorrhage",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "oligodendroglioma",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "ependymoma",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "cns-lymphoma-brain-metastasis",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "brain-abscess",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "gestational-trophoblastic-disease",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "primary-hyperparathyroidism",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "prostatic-adenocarcinoma",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "prostatitis",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "endometrial-hyperplasia-carcinoma",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "invasive-breast-carcinoma",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "uterine-leiomyoma-leiomyosarcoma",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "endometriosis-adenomyosis",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  },
+  {
+   "topic_id": "calcific-aortic-stenosis-mitral-valve-prolapse",
+   "module": "pathology",
+   "proxy_completeness": 1.0,
+   "missing_fields": [],
+   "classification": "SUFFICIENT — NO CHANGE REQUIRED (structural proxy; HUMAN EXPERT REVIEW REQUIRED)"
+  }
+ ]
+}

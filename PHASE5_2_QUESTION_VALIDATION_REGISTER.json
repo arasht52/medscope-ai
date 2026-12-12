@@ -1,0 +1,1095 @@
+{
+ "phase": "5.2",
+ "generated": "2026-11-29",
+ "note": "All new questions AI-authored, PENDING_HUMAN_VALIDATION. Options shuffled so stored correct-key is distributed (no position bias). No existing question modified.",
+ "records": [
+  {
+   "question_id": "ph-s02-azithromycin-1",
+   "topic_id": "azithromycin",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "a"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-doxycycline-1",
+   "topic_id": "doxycycline",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "a"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-ceftriaxone-1",
+   "topic_id": "ceftriaxone",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "d"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-gentamicin-1",
+   "topic_id": "gentamicin",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "a"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-atorvastatin-1",
+   "topic_id": "atorvastatin",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-amlodipine-1",
+   "topic_id": "amlodipine",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-losartan-1",
+   "topic_id": "losartan",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "d"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-sumatriptan-1",
+   "topic_id": "sumatriptan",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-gabapentin-1",
+   "topic_id": "gabapentin",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "a"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-donepezil-1",
+   "topic_id": "donepezil",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "a"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-sertraline-1",
+   "topic_id": "sertraline",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-risperidone-1",
+   "topic_id": "risperidone",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "d"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-ibuprofen-1",
+   "topic_id": "ibuprofen",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-celecoxib-1",
+   "topic_id": "celecoxib",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-metformin-1",
+   "topic_id": "metformin",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "a"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-insulin-regular-1",
+   "topic_id": "insulin-regular",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "d"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-glipizide-1",
+   "topic_id": "glipizide",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-prednisone-1",
+   "topic_id": "prednisone",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-famotidine-1",
+   "topic_id": "famotidine",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "a"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-hydrochlorothiazide-1",
+   "topic_id": "hydrochlorothiazide",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-spironolactone-1",
+   "topic_id": "spironolactone",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-acetazolamide-1",
+   "topic_id": "acetazolamide",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-mannitol-1",
+   "topic_id": "mannitol",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "d"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-alprazolam-1",
+   "topic_id": "alprazolam",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "a"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-zolpidem-1",
+   "topic_id": "zolpidem",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-buspirone-1",
+   "topic_id": "buspirone",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-flumazenil-1",
+   "topic_id": "flumazenil",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "a"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-bisacodyl-1",
+   "topic_id": "bisacodyl",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-lactulose-1",
+   "topic_id": "lactulose",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-sulfasalazine-1",
+   "topic_id": "sulfasalazine",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-chlorpromazine-1",
+   "topic_id": "chlorpromazine",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-dexamethasone-1",
+   "topic_id": "dexamethasone",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "d"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-fludrocortisone-1",
+   "topic_id": "fludrocortisone",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-alendronate-1",
+   "topic_id": "alendronate",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-denosumab-1",
+   "topic_id": "denosumab",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "a"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-calcitriol-1",
+   "topic_id": "calcitriol",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-ethinyl-estradiol-levonorgestrel-1",
+   "topic_id": "ethinyl-estradiol-levonorgestrel",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-tamoxifen-1",
+   "topic_id": "tamoxifen",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "a"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-testosterone-cypionate-1",
+   "topic_id": "testosterone-cypionate",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-leuprolide-1",
+   "topic_id": "leuprolide",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-desmopressin-1",
+   "topic_id": "desmopressin",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-octreotide-1",
+   "topic_id": "octreotide",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-semaglutide-1",
+   "topic_id": "semaglutide",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "d"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-sitagliptin-1",
+   "topic_id": "sitagliptin",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-carbamazepine-1",
+   "topic_id": "carbamazepine",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "d"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-lamotrigine-1",
+   "topic_id": "lamotrigine",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-selegiline-1",
+   "topic_id": "selegiline",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-amantadine-1",
+   "topic_id": "amantadine",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-fentanyl-1",
+   "topic_id": "fentanyl",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "a"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-methadone-1",
+   "topic_id": "methadone",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "d"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-tramadol-1",
+   "topic_id": "tramadol",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-amitriptyline-1",
+   "topic_id": "amitriptyline",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "a"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-venlafaxine-1",
+   "topic_id": "venlafaxine",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "d"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-bupropion-1",
+   "topic_id": "bupropion",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-mirtazapine-1",
+   "topic_id": "mirtazapine",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "h-s02-simple-cuboidal-epithelium-1",
+   "topic_id": "simple-cuboidal-epithelium",
+   "module": "histology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "h-s02-simple-columnar-epithelium-1",
+   "topic_id": "simple-columnar-epithelium",
+   "module": "histology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "h-s02-loose-areolar-connective-tissue-1",
+   "topic_id": "loose-areolar-connective-tissue",
+   "module": "histology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "d"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "h-s02-elastic-cartilage-1",
+   "topic_id": "elastic-cartilage",
+   "module": "histology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "b"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "h-s02-fibrocartilage-1",
+   "topic_id": "fibrocartilage",
+   "module": "histology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "a"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "h-s02-spongy-bone-1",
+   "topic_id": "spongy-bone",
+   "module": "histology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "h-s02-lymph-node-1",
+   "topic_id": "lymph-node",
+   "module": "histology",
+   "author": "AI-authored (Phase 5.2)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "d"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION (mechanism/feature); human review required"
+  },
+  {
+   "question_id": "ph-s02-atropine-1",
+   "topic_id": "atropine",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2 new-topic)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION; human review required"
+  },
+  {
+   "question_id": "ph-s02-phenylephrine-1",
+   "topic_id": "phenylephrine",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2 new-topic)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "d"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION; human review required"
+  },
+  {
+   "question_id": "ph-s02-acyclovir-1",
+   "topic_id": "acyclovir",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2 new-topic)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "d"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION; human review required"
+  },
+  {
+   "question_id": "ph-s02-fluconazole-1",
+   "topic_id": "fluconazole",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2 new-topic)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "a"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION; human review required"
+  },
+  {
+   "question_id": "ph-s02-isoniazid-1",
+   "topic_id": "isoniazid",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2 new-topic)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "c"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION; human review required"
+  },
+  {
+   "question_id": "ph-s02-cisplatin-1",
+   "topic_id": "cisplatin",
+   "module": "pharmacology",
+   "author": "AI-authored (Phase 5.2 new-topic)",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+   "validation_status": "PENDING_HUMAN_VALIDATION",
+   "quality": {
+    "four_options": true,
+    "single_best_answer": true,
+    "has_explanation": true,
+    "bilingual_options": true,
+    "stored_key": "d"
+   },
+   "cognitive_level_self_report": "RECALL/COMPREHENSION; human review required"
+  }
+ ]
+}

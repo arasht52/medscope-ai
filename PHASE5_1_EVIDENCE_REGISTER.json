@@ -1,0 +1,69 @@
+{
+ "phase": "5.1",
+ "generated": "2026-11-29",
+ "evidence_levels_used": [
+  "DIRECT SOURCE VERIFIED",
+  "CURRICULUM MAPPING VERIFIED",
+  "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+  "EVIDENCE INSUFFICIENT",
+  "HUMAN EXPERT REVIEW REQUIRED"
+ ],
+ "disclosure": "AI model agreement is NOT independent scientific validation. No reference text was directly accessed in this phase; no page numbers, chapters, or approvals are fabricated. Reference books are cited by name as a framework only.",
+ "references": [
+  {
+   "domain": "Histology",
+   "works": [
+    "Junqueira's Basic Histology",
+    "Ross & Pawlina — Histology: A Text and Atlas"
+   ],
+   "version": "not specified",
+   "chapter_section": "not accessed",
+   "access_level": "NOT DIRECTLY ACCESSED (reference knowledge)"
+  },
+  {
+   "domain": "Pharmacology",
+   "works": [
+    "Katzung Basic & Clinical Pharmacology",
+    "Goodman & Gilman"
+   ],
+   "version": "not specified",
+   "chapter_section": "not accessed",
+   "access_level": "NOT DIRECTLY ACCESSED (reference knowledge)"
+  },
+  {
+   "domain": "Pathology",
+   "works": [
+    "Robbins & Cotran Pathologic Basis of Disease",
+    "Robbins Basic Pathology"
+   ],
+   "version": "not specified",
+   "chapter_section": "not accessed",
+   "access_level": "NOT DIRECTLY ACCESSED (reference knowledge)"
+  },
+  {
+   "domain": "Medical Education",
+   "works": [
+    "Revised Bloom's Taxonomy",
+    "NBME Item-Writing Guide",
+    "Integrated medical curriculum principles",
+    "Undergraduate medical curriculum frameworks"
+   ],
+   "version": "not specified",
+   "chapter_section": "framework concepts only",
+   "access_level": "NOT DIRECTLY ACCESSED (reference knowledge)"
+  }
+ ],
+ "finding_evidence_map": {
+  "topic/question/image inventory counts": "DIRECT SOURCE VERIFIED (computed from repository data)",
+  "field-completeness depth proxy": "CURRICULUM MAPPING VERIFIED (structural) — proxy, not textbook comparison",
+  "assessment coverage (questions per topic, topics without questions)": "DIRECT SOURCE VERIFIED (computed)",
+  "Bloom-level classification": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED (keyword heuristic; HUMAN EXPERT REVIEW REQUIRED)",
+  "curriculum gaps / missing domains": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED; HUMAN EXPERT REVIEW REQUIRED",
+  "educational-value gaps": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED; HUMAN EXPERT REVIEW REQUIRED"
+ },
+ "priority_counts": {
+  "P0": 1,
+  "P1": 10,
+  "P2": 11
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "phase": "5.2",
+ "generated": "2026-11-29",
+ "status": "PARTIALLY COMPLETE",
+ "sections": {
+  "baseline": "DONE",
+  "concept_gap_reconciliation": "DONE",
+  "foundational_expansion": "PARTIAL (pharma class reps added; PK/PD & general-pathology foundational topics deferred)",
+  "targeted_curriculum": "PARTIAL (pharma classes; histology/pathology new topics deferred)",
+  "existing_topic_enrichment": "DEFERRED (216 candidates classified, not rewritten)",
+  "assessment_coverage_correction": "DONE (62 questions; 0 uncovered)",
+  "assessment_depth": "PARTIAL",
+  "educational_comparisons": "DOCUMENTED (register; UI-limited items noted)",
+  "images_for_new_topics": "N/A this batch",
+  "evidence_reconciliation": "DONE",
+  "technical_QA": "DONE",
+  "final_reporting": "DONE"
+ },
+ "counts_before_after": {
+  "pharma_drugs": [
+   102,
+   108
+  ],
+  "total_topics": [
+   289,
+   295
+  ],
+  "total_questions": [
+   383,
+   451
+  ],
+  "pharma_without_question": [
+   55,
+   0
+  ],
+  "histology_without_question": [
+   7,
+   0
+  ]
+ }
+}

@@ -50,8 +50,8 @@ function quizLink(bank) {
 }
 
 window.sharedStudyTest = (async () => {
-  check(histology.items.length === 25 && pharmacology.drugs.length === 102 && pathology.items.length === 162, "Topic inventory changed");
-  check(histologyQuestions.length + pharmacologyQuestions.length + pathologyQuestions.length === 383, "Question inventory changed");
+  check(histology.items.length === 25 && pharmacology.drugs.length === 108 && pathology.items.length === 162, "Topic inventory changed");
+  check(histologyQuestions.length + pharmacologyQuestions.length + pathologyQuestions.length === 451, "Question inventory changed");
   const activeCases = [["/", "/"], ["/subjects", "/subjects"], ["/histology/example", "/subjects"], ["/pharmacology/example", "/subjects"], ["/pathology/example", "/subjects"], ["/quiz", "/quiz"], ["/game", "/game"], ["/settings", "/settings"], ["/favorites", "/settings"], ["/progress", "/settings"]];
   for (const [path, expected] of activeCases) {
     render(<BottomNav />, path);

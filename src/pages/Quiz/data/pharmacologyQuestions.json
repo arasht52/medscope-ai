@@ -1798,5 +1798,1835 @@
     ],
     "correctOptionId": "c",
     "explanation_fa": "β1 در قلب به اثرات افزایش ضربان و قدرت انقباض کمک می‌کند. α1 و β2 اهداف متمایزند."
+  },
+  {
+    "id": "ph-s02-azithromycin-1",
+    "topicId": "azithromycin",
+    "category": "Antibiotics",
+    "question_fa": "مکانیسم اصلی اثر آزیترومایسین کدام است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "مهار زیرواحد ۵۰S ریبوزوم و توقف سنتز پروتئین",
+        "text_en": "Inhibition of the 50S ribosomal subunit"
+      },
+      {
+        "id": "b",
+        "text_fa": "مهار سنتز فولات",
+        "text_en": "Folate synthesis inhibition"
+      },
+      {
+        "id": "c",
+        "text_fa": "مهار DNA-gyrase",
+        "text_en": "DNA-gyrase inhibition"
+      },
+      {
+        "id": "d",
+        "text_fa": "مهار دیوارهٔ سلولی از طریق PBP",
+        "text_en": "Cell-wall synthesis inhibition via PBPs"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation_fa": "ماکرولیدها مانند Azithromycin با اتصال به زیرواحد ۵۰S ریبوزوم، مرحلهٔ translocation را مهار و سنتز پروتئین باکتری را متوقف می‌کنند (باکتریواستاتیک)."
+  },
+  {
+    "id": "ph-s02-doxycycline-1",
+    "topicId": "doxycycline",
+    "category": "Antibiotics",
+    "question_fa": "کدام ویژگی داکسی‌سایکلین را از سایر تتراسایکلین‌ها متمایز می‌کند؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "دفع عمدتاً صفراوی و قابل‌استفاده در نارسایی کلیه",
+        "text_en": "Mainly non-renal elimination; usable in renal impairment"
+      },
+      {
+        "id": "b",
+        "text_fa": "دفع عمدتاً کلیوی و منع مصرف در نارسایی کلیه",
+        "text_en": "Mainly renal clearance; avoid in renal failure"
+      },
+      {
+        "id": "c",
+        "text_fa": "فعالیت فقط علیه گرم‌مثبت‌ها",
+        "text_en": "Gram-positive only coverage"
+      },
+      {
+        "id": "d",
+        "text_fa": "مهار دیوارهٔ سلولی",
+        "text_en": "Cell-wall inhibition"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation_fa": "Doxycycline عمدتاً از مسیر غیرکلیوی (مدفوعی/صفراوی) دفع می‌شود و برخلاف تتراسایکلین‌های قدیمی در نارسایی کلیه نسبتاً ایمن‌تر است. مهار سنتز پروتئین از طریق ۳۰S است."
+  },
+  {
+    "id": "ph-s02-ceftriaxone-1",
+    "topicId": "ceftriaxone",
+    "category": "Antibiotics",
+    "question_fa": "سفتریاکسون عمدتاً از طریق مهار کدام هدف اثر می‌کند؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "RNA-پلیمراز وابسته به DNA",
+        "text_en": "DNA-dependent RNA polymerase"
+      },
+      {
+        "id": "b",
+        "text_fa": "زیرواحد ۳۰S ریبوزوم",
+        "text_en": "30S ribosomal subunit"
+      },
+      {
+        "id": "c",
+        "text_fa": "توپوایزومراز IV",
+        "text_en": "Topoisomerase IV"
+      },
+      {
+        "id": "d",
+        "text_fa": "پروتئین‌های متصل‌شونده به پنی‌سیلین (PBP) و سنتز دیوارهٔ سلولی",
+        "text_en": "Penicillin-binding proteins / cell-wall synthesis"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation_fa": "سفالوسپورین‌ها (نسل سوم) مانند Ceftriaxone با مهار PBPها سنتز پپتیدوگلیکان دیوارهٔ سلولی را مختل می‌کنند؛ نفوذ خوب به CSF دارد."
+  },
+  {
+    "id": "ph-s02-gentamicin-1",
+    "topicId": "gentamicin",
+    "category": "Antibiotics",
+    "question_fa": "مهم‌ترین سمیّت وابسته به دوزِ جنتامایسین کدام است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "سمیّت کلیوی و گوشی (nephro/ototoxicity)",
+        "text_en": "Nephrotoxicity and ototoxicity"
+      },
+      {
+        "id": "b",
+        "text_fa": "سرکوب مغز استخوان",
+        "text_en": "Bone-marrow suppression"
+      },
+      {
+        "id": "c",
+        "text_fa": "سمیّت کبدی",
+        "text_en": "Hepatotoxicity"
+      },
+      {
+        "id": "d",
+        "text_fa": "فیبروز ریوی",
+        "text_en": "Pulmonary fibrosis"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation_fa": "آمینوگلیکوزیدها مانند Gentamicin با مهار ۳۰S اثر باکتری‌کُش دارند؛ عوارض کلیدی وابسته به دوز شامل nephrotoxicity و ototoxicity است و پایشِ سطح دارو لازم است."
+  },
+  {
+    "id": "ph-s02-atorvastatin-1",
+    "topicId": "atorvastatin",
+    "category": "Cardiovascular",
+    "question_fa": "شایع‌ترین عارضهٔ مرتبط با آتورواستاتین که نیازمند توجه است کدام است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "هایپرکالمی",
+        "text_en": "Hyperkalemia"
+      },
+      {
+        "id": "b",
+        "text_fa": "میوپاتی/افزایش CK",
+        "text_en": "Myopathy / raised CK"
+      },
+      {
+        "id": "c",
+        "text_fa": "نقرس",
+        "text_en": "Gout"
+      },
+      {
+        "id": "d",
+        "text_fa": "کم‌کاری تیروئید",
+        "text_en": "Hypothyroidism"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "استاتین‌ها با مهار HMG-CoA reductase سنتز کلسترول را کاهش می‌دهند؛ عارضهٔ شاخص myopathy (به‌ندرت rhabdomyolysis) و افزایش آنزیم‌های کبدی است."
+  },
+  {
+    "id": "ph-s02-amlodipine-1",
+    "topicId": "amlodipine",
+    "category": "Cardiovascular",
+    "question_fa": "آملودیپین به‌عنوان یک دی‌هیدروپیریدین عمدتاً بر چه چیزی اثر می‌گذارد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "افزایش دفع سدیم کلیوی",
+        "text_en": "Natriuresis"
+      },
+      {
+        "id": "b",
+        "text_fa": "گشادسازی عروق شریانی محیطی",
+        "text_en": "Peripheral arterial vasodilation"
+      },
+      {
+        "id": "c",
+        "text_fa": "کاهش ضربان قلب از طریق گره AV",
+        "text_en": "AV-nodal slowing"
+      },
+      {
+        "id": "d",
+        "text_fa": "افزایش انقباض‌پذیری میوکارد",
+        "text_en": "Increased myocardial contractility"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "دی‌هیدروپیریدین‌ها مانند Amlodipine عمدتاً کانال‌های کلسیمی عروقی را مهار و وازودیلاسیون شریانی ایجاد می‌کنند؛ عارضهٔ شایع ادم محیطی است."
+  },
+  {
+    "id": "ph-s02-losartan-1",
+    "topicId": "losartan",
+    "category": "Cardiovascular",
+    "question_fa": "لوزارتان از طریق کدام مکانیسم فشار خون را کاهش می‌دهد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "آنتاگونیسم گیرندهٔ بتا",
+        "text_en": "Beta-receptor antagonism"
+      },
+      {
+        "id": "b",
+        "text_fa": "مهار آنزیم مبدل آنژیوتانسین (ACE)",
+        "text_en": "ACE inhibition"
+      },
+      {
+        "id": "c",
+        "text_fa": "مهار رنین",
+        "text_en": "Direct renin inhibition"
+      },
+      {
+        "id": "d",
+        "text_fa": "آنتاگونیسم گیرندهٔ آنژیوتانسین II نوع AT1",
+        "text_en": "Angiotensin II AT1-receptor antagonism"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation_fa": "ARBها مانند Losartan گیرندهٔ AT1 را مسدود می‌کنند؛ برخلاف ACE inhibitorها معمولاً سرفهٔ خشک ایجاد نمی‌کنند اما خطر هایپرکالمی و منع مصرف در بارداری مشترک است."
+  },
+  {
+    "id": "ph-s02-sumatriptan-1",
+    "topicId": "sumatriptan",
+    "category": "CNS",
+    "question_fa": "سوماتریپتان در درمان حملهٔ میگرن از طریق کدام مکانیسم اثر می‌کند؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "مهار COX",
+        "text_en": "COX inhibition"
+      },
+      {
+        "id": "b",
+        "text_fa": "آگونیسم گیرندهٔ 5-HT1B/1D و انقباض عروق",
+        "text_en": "5-HT1B/1D agonism with vasoconstriction"
+      },
+      {
+        "id": "c",
+        "text_fa": "آنتاگونیسم گیرندهٔ NMDA",
+        "text_en": "NMDA antagonism"
+      },
+      {
+        "id": "d",
+        "text_fa": "آنتاگونیسم دوپامین",
+        "text_en": "Dopamine antagonism"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "تریپتان‌ها آگونیست 5-HT1B/1D‌اند و با انقباض عروق داخل‌جمجمه‌ای و مهار آزادسازی پپتیدهای وازواکتیو اثر می‌کنند؛ در بیماری عروق کرونر با احتیاط."
+  },
+  {
+    "id": "ph-s02-gabapentin-1",
+    "topicId": "gabapentin",
+    "category": "CNS",
+    "question_fa": "گاباپنتین عمدتاً از طریق اتصال به چه چیزی اثر می‌گذارد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "زیرواحد α2δ کانال کلسیمی ولتاژی",
+        "text_en": "α2δ subunit of voltage-gated Ca²⁺ channels"
+      },
+      {
+        "id": "b",
+        "text_fa": "گیرندهٔ GABA-A",
+        "text_en": "GABA-A receptor"
+      },
+      {
+        "id": "c",
+        "text_fa": "گیرندهٔ NMDA",
+        "text_en": "NMDA receptor"
+      },
+      {
+        "id": "d",
+        "text_fa": "کانال سدیمی",
+        "text_en": "Sodium channel"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation_fa": "با وجود نام، Gabapentin مستقیماً روی گیرندهٔ GABA اثر نمی‌گذارد؛ به زیرواحد α2δ کانال کلسیمی متصل و آزادسازی نوروترانسمیترهای تحریکی را کاهش می‌دهد (در درد نوروپاتیک/تشنج)."
+  },
+  {
+    "id": "ph-s02-donepezil-1",
+    "topicId": "donepezil",
+    "category": "CNS",
+    "question_fa": "دونپزیل در آلزایمر از طریق کدام مکانیسم اثر می‌کند؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "مهار استیل‌کولین‌استراز و افزایش استیل‌کولین",
+        "text_en": "Acetylcholinesterase inhibition raising ACh"
+      },
+      {
+        "id": "b",
+        "text_fa": "آنتاگونیسم NMDA",
+        "text_en": "NMDA antagonism"
+      },
+      {
+        "id": "c",
+        "text_fa": "آگونیسم دوپامین",
+        "text_en": "Dopamine agonism"
+      },
+      {
+        "id": "d",
+        "text_fa": "مهار MAO-B",
+        "text_en": "MAO-B inhibition"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation_fa": "Donepezil با مهار استیل‌کولین‌استراز، سطح استیل‌کولین مرکزی را افزایش می‌دهد؛ عوارض کولینرژیک (تهوع، اسهال، برادی‌کاردی) شایع‌اند."
+  },
+  {
+    "id": "ph-s02-sertraline-1",
+    "topicId": "sertraline",
+    "category": "Psychiatry",
+    "question_fa": "سرترالین در کدام دسته قرار می‌گیرد و مکانیسم آن چیست؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "مهار بازجذب نوراپی‌نفرین-دوپامین",
+        "text_en": "Norepinephrine-dopamine reuptake inhibition"
+      },
+      {
+        "id": "b",
+        "text_fa": "مهار بازجذب انتخابی سروتونین (SSRI)",
+        "text_en": "Selective serotonin reuptake inhibition (SSRI)"
+      },
+      {
+        "id": "c",
+        "text_fa": "مهار مونوآمین‌اکسیداز",
+        "text_en": "Monoamine oxidase inhibition"
+      },
+      {
+        "id": "d",
+        "text_fa": "آنتاگونیست گیرندهٔ دوپامین",
+        "text_en": "Dopamine receptor antagonism"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "Sertraline یک SSRI است و بازجذب سروتونین را مهار می‌کند؛ ترکیب با MAOI به‌دلیل سندرم سروتونین منع مصرف دارد."
+  },
+  {
+    "id": "ph-s02-risperidone-1",
+    "topicId": "risperidone",
+    "category": "Psychiatry",
+    "question_fa": "ریسپریدون به‌عنوان آنتی‌سایکوتیک آتیپیک عمدتاً کدام گیرنده‌ها را مسدود می‌کند؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "فقط گیرندهٔ موسکارینی",
+        "text_en": "Muscarinic only"
+      },
+      {
+        "id": "b",
+        "text_fa": "گیرندهٔ GABA-A",
+        "text_en": "GABA-A"
+      },
+      {
+        "id": "c",
+        "text_fa": "گیرندهٔ بتا-آدرنرژیک",
+        "text_en": "Beta-adrenergic"
+      },
+      {
+        "id": "d",
+        "text_fa": "گیرنده‌های D2 و 5-HT2A",
+        "text_en": "D2 and 5-HT2A receptors"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation_fa": "آتیپیک‌ها مانند Risperidone هر دو گیرندهٔ D2 و 5-HT2A را مسدود می‌کنند؛ Risperidone در دوز بالا مستعد افزایش پرولاکتین و علائم اکستراپیرامیدال است."
+  },
+  {
+    "id": "ph-s02-ibuprofen-1",
+    "topicId": "ibuprofen",
+    "category": "Analgesics & NSAIDs",
+    "question_fa": "مکانیسم ضددردی/ضدالتهابی ایبوپروفن کدام است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "مهار برگشت‌ناپذیر COX",
+        "text_en": "Irreversible COX inhibition"
+      },
+      {
+        "id": "b",
+        "text_fa": "مهار برگشت‌پذیر و غیرانتخابی COX-1 و COX-2",
+        "text_en": "Reversible non-selective COX-1/COX-2 inhibition"
+      },
+      {
+        "id": "c",
+        "text_fa": "مهار انتخابی COX-2",
+        "text_en": "Selective COX-2 inhibition"
+      },
+      {
+        "id": "d",
+        "text_fa": "آگونیسم گیرندهٔ اوپیوئیدی",
+        "text_en": "Opioid receptor agonism"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "NSAIDهای غیرانتخابی مانند Ibuprofen COX-1 و COX-2 را به‌صورت برگشت‌پذیر مهار می‌کنند؛ عوارض گوارشی و کلیوی مرتبط با مهار پروستاگلاندین‌هاست."
+  },
+  {
+    "id": "ph-s02-celecoxib-1",
+    "topicId": "celecoxib",
+    "category": "Analgesics & NSAIDs",
+    "question_fa": "مزیت نسبی سلکوکسیب نسبت به NSAIDهای غیرانتخابی چیست؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "بدون هیچ خطر قلبی-عروقی",
+        "text_en": "No cardiovascular risk"
+      },
+      {
+        "id": "b",
+        "text_fa": "کاهش عوارض گوارشی به‌دلیل حفظ نسبی COX-1",
+        "text_en": "Fewer GI effects due to relative COX-1 sparing"
+      },
+      {
+        "id": "c",
+        "text_fa": "اثر ضدپلاکتی قوی",
+        "text_en": "Strong antiplatelet effect"
+      },
+      {
+        "id": "d",
+        "text_fa": "بدون اثر کلیوی",
+        "text_en": "No renal effect"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "Celecoxib با مهار انتخابی COX-2، COX-1 معده را نسبتاً حفظ و عوارض گوارشی را کم می‌کند؛ اما خطر قلبی-عروقی و کلیوی همچنان وجود دارد و اثر ضدپلاکتی ندارد."
+  },
+  {
+    "id": "ph-s02-metformin-1",
+    "topicId": "metformin",
+    "category": "Endocrine",
+    "question_fa": "کدام گزاره دربارهٔ متفورمین درست است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "به‌تنهایی معمولاً هیپوگلیسمی ایجاد نمی‌کند",
+        "text_en": "Rarely causes hypoglycemia as monotherapy"
+      },
+      {
+        "id": "b",
+        "text_fa": "باعث افزایش وزن می‌شود",
+        "text_en": "Causes weight gain"
+      },
+      {
+        "id": "c",
+        "text_fa": "در نارسایی کلیوی ارجح است",
+        "text_en": "Preferred in renal failure"
+      },
+      {
+        "id": "d",
+        "text_fa": "با تحریک ترشح انسولین اثر می‌کند",
+        "text_en": "Works by stimulating insulin secretion"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation_fa": "Metformin (بیگوانید) با کاهش تولید گلوکز کبدی و افزایش حساسیت به انسولین اثر می‌کند؛ به‌تنهایی هیپوگلیسمی ایجاد نمی‌کند، اما خطر نادر lactic acidosis در نارسایی کلیه دارد."
+  },
+  {
+    "id": "ph-s02-insulin-regular-1",
+    "topicId": "insulin-regular",
+    "category": "Endocrine",
+    "question_fa": "مهم‌ترین عارضهٔ حاد انسولین رگولار کدام است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "هایپرکالمی",
+        "text_en": "Hyperkalemia"
+      },
+      {
+        "id": "b",
+        "text_fa": "کتواسیدوز",
+        "text_en": "Ketoacidosis"
+      },
+      {
+        "id": "c",
+        "text_fa": "نقرس",
+        "text_en": "Gout"
+      },
+      {
+        "id": "d",
+        "text_fa": "هیپوگلیسمی",
+        "text_en": "Hypoglycemia"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation_fa": "انسولین با انتقال گلوکز به داخل سلول قند خون را کاهش می‌دهد؛ عارضهٔ حاد اصلی hypoglycemia است و همچنین با انتقال پتاسیم به داخل سلول می‌تواند هیپوکالمی ایجاد کند."
+  },
+  {
+    "id": "ph-s02-glipizide-1",
+    "topicId": "glipizide",
+    "category": "Endocrine",
+    "question_fa": "گلیپیزید (سولفونیل‌اوره) از طریق کدام مکانیسم قند را کاهش می‌دهد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "آگونیسم GLP-1",
+        "text_en": "GLP-1 agonism"
+      },
+      {
+        "id": "b",
+        "text_fa": "تحریک ترشح انسولین با بستن کانال K-ATP سلول بتا",
+        "text_en": "Stimulating insulin release by closing β-cell K-ATP channels"
+      },
+      {
+        "id": "c",
+        "text_fa": "مهار SGLT2",
+        "text_en": "SGLT2 inhibition"
+      },
+      {
+        "id": "d",
+        "text_fa": "کاهش تولید گلوکز کبدی",
+        "text_en": "Decreasing hepatic glucose output"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "سولفونیل‌اوره‌ها با بستن کانال K-ATP سلول بتا دپلاریزاسیون و ترشح انسولین را افزایش می‌دهند؛ برخلاف Metformin می‌توانند hypoglycemia و افزایش وزن ایجاد کنند."
+  },
+  {
+    "id": "ph-s02-prednisone-1",
+    "topicId": "prednisone",
+    "category": "Endocrine",
+    "question_fa": "کدام عارضه با مصرف طولانی‌مدت پردنیزون انتظار می‌رود؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "کاهش وزن",
+        "text_en": "Weight loss"
+      },
+      {
+        "id": "b",
+        "text_fa": "هایپرکالمی",
+        "text_en": "Hyperkalemia"
+      },
+      {
+        "id": "c",
+        "text_fa": "سرکوب محور HPA و استئوپوروز",
+        "text_en": "HPA-axis suppression and osteoporosis"
+      },
+      {
+        "id": "d",
+        "text_fa": "هیپوگلیسمی",
+        "text_en": "Hypoglycemia"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "گلوکوکورتیکوئیدها مانند Prednisone در مصرف طولانی باعث سرکوب محور HPA، هایپرگلیسمی، استئوپوروز، افزایش وزن و استعداد عفونت می‌شوند؛ قطع ناگهانی خطرناک است."
+  },
+  {
+    "id": "ph-s02-famotidine-1",
+    "topicId": "famotidine",
+    "category": "GI",
+    "question_fa": "فاموتیدین اسید معده را از طریق کدام مکانیسم کاهش می‌دهد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "آنتاگونیسم گیرندهٔ H2 سلول جداری",
+        "text_en": "H2-receptor antagonism on parietal cells"
+      },
+      {
+        "id": "b",
+        "text_fa": "خنثی‌سازی مستقیم اسید",
+        "text_en": "Direct acid neutralization"
+      },
+      {
+        "id": "c",
+        "text_fa": "مهار برگشت‌ناپذیر پمپ پروتون",
+        "text_en": "Irreversible proton-pump inhibition"
+      },
+      {
+        "id": "d",
+        "text_fa": "پوشش‌دهی مخاط",
+        "text_en": "Mucosal coating"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation_fa": "Famotidine با مهار گیرندهٔ H2 ترشح اسید تحریک‌شده با هیستامین را کاهش می‌دهد؛ اثر آن ضعیف‌تر و کوتاه‌تر از PPIهاست."
+  },
+  {
+    "id": "ph-s02-hydrochlorothiazide-1",
+    "topicId": "hydrochlorothiazide",
+    "category": "Cardiovascular",
+    "question_fa": "هیدروکلروتیازید در کدام بخش نفرون اثر می‌کند؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "لولهٔ جمع‌کننده",
+        "text_en": "Collecting duct"
+      },
+      {
+        "id": "b",
+        "text_fa": "لولهٔ پیچیدهٔ دیستال (مهار هم‌انتقال Na-Cl)",
+        "text_en": "Distal convoluted tubule (Na-Cl cotransporter)"
+      },
+      {
+        "id": "c",
+        "text_fa": "لولهٔ پیچیدهٔ پروگزیمال",
+        "text_en": "Proximal tubule"
+      },
+      {
+        "id": "d",
+        "text_fa": "شاخهٔ صعودی ضخیم هنله",
+        "text_en": "Thick ascending limb"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "تیازیدها هم‌انتقال‌دهندهٔ Na-Cl را در DCT مهار می‌کنند؛ عوارض شامل هیپوکالمی، هیپوناترمی، هایپرکلسمی، هایپراوریسمی و هایپرگلیسمی است."
+  },
+  {
+    "id": "ph-s02-spironolactone-1",
+    "topicId": "spironolactone",
+    "category": "Cardiovascular",
+    "question_fa": "کدام عارضه با اسپیرونولاکتون انتظار می‌رود؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "هیپوکالمی",
+        "text_en": "Hypokalemia"
+      },
+      {
+        "id": "b",
+        "text_fa": "آلکالوز شدید",
+        "text_en": "Severe alkalosis"
+      },
+      {
+        "id": "c",
+        "text_fa": "هایپرکالمی و ژنیکوماستی",
+        "text_en": "Hyperkalemia and gynecomastia"
+      },
+      {
+        "id": "d",
+        "text_fa": "هایپرناترمی",
+        "text_en": "Hypernatremia"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "Spironolactone آنتاگونیست آلدوسترون در لولهٔ جمع‌کننده است و پتاسیم را حفظ می‌کند (hyperkalemia)؛ اثرات آنتی‌آندروژنی باعث ژنیکوماستی می‌شود."
+  },
+  {
+    "id": "ph-s02-acetazolamide-1",
+    "topicId": "acetazolamide",
+    "category": "Cardiovascular",
+    "question_fa": "استازولامید از طریق مهار کدام آنزیم اثر می‌کند؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "Na-K-2Cl cotransporter",
+        "text_en": "Na-K-2Cl cotransporter"
+      },
+      {
+        "id": "b",
+        "text_fa": "ACE",
+        "text_en": "Angiotensin-converting enzyme"
+      },
+      {
+        "id": "c",
+        "text_fa": "کربنیک‌انیدراز",
+        "text_en": "Carbonic anhydrase"
+      },
+      {
+        "id": "d",
+        "text_fa": "آلدوسترون‌سنتاز",
+        "text_en": "Aldosterone synthase"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "Acetazolamide با مهار کربنیک‌انیدراز دفع بی‌کربنات را افزایش می‌دهد (اسیدوز متابولیک)؛ کاربرد در گلوکوم، بیماری ارتفاع و آلکالوز."
+  },
+  {
+    "id": "ph-s02-mannitol-1",
+    "topicId": "mannitol",
+    "category": "Cardiovascular",
+    "question_fa": "مانیتول به‌عنوان دیورتیک اسمزی عمدتاً در کدام مورد استفاده می‌شود؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "درمان نقرس",
+        "text_en": "Treating gout"
+      },
+      {
+        "id": "b",
+        "text_fa": "درمان هایپرکالمی",
+        "text_en": "Treating hyperkalemia"
+      },
+      {
+        "id": "c",
+        "text_fa": "کاهش قند خون",
+        "text_en": "Lowering blood glucose"
+      },
+      {
+        "id": "d",
+        "text_fa": "کاهش فشار داخل جمجمه/داخل چشم",
+        "text_en": "Reducing intracranial/intraocular pressure"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation_fa": "Mannitol با افزایش اسمولالیته پلاسما آب را از بافت‌ها (مغز/چشم) می‌کشد و دیورز اسمزی ایجاد می‌کند؛ در نارسایی قلبی با احتیاط (افزایش حجم داخل عروقی)."
+  },
+  {
+    "id": "ph-s02-alprazolam-1",
+    "topicId": "alprazolam",
+    "category": "CNS",
+    "question_fa": "آلپرازولام به‌عنوان بنزودیازپین کوتاه‌اثر چه ویژگی مهمی دارد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "خطر بالای وابستگی و علائم ترک",
+        "text_en": "High dependence and withdrawal risk"
+      },
+      {
+        "id": "b",
+        "text_fa": "بدون خطر تحمل",
+        "text_en": "No tolerance"
+      },
+      {
+        "id": "c",
+        "text_fa": "آنتاگونیست GABA",
+        "text_en": "GABA antagonist"
+      },
+      {
+        "id": "d",
+        "text_fa": "بدون اثر تسکینی",
+        "text_en": "No sedative effect"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation_fa": "Alprazolam با تقویت اثر GABA بر گیرندهٔ GABA-A اثر می‌کند؛ کوتاه‌اثر بودن آن خطر وابستگی و علائم ترک را افزایش می‌دهد."
+  },
+  {
+    "id": "ph-s02-zolpidem-1",
+    "topicId": "zolpidem",
+    "category": "CNS",
+    "question_fa": "زولپیدم (Z-drug) در مقایسه با بنزودیازپین‌ها چه تفاوتی دارد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "آنتاگونیست گیرندهٔ بنزودیازپین",
+        "text_en": "Benzodiazepine antagonist"
+      },
+      {
+        "id": "b",
+        "text_fa": "انتخابی‌تر بر زیرواحد GABA-A با اثر عمدتاً خواب‌آور",
+        "text_en": "More selective GABA-A action, mainly hypnotic"
+      },
+      {
+        "id": "c",
+        "text_fa": "اثر ضدتشنجی قوی",
+        "text_en": "Strong anticonvulsant effect"
+      },
+      {
+        "id": "d",
+        "text_fa": "شل‌کنندهٔ عضلانی قوی",
+        "text_en": "Strong muscle relaxant"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "Zolpidem انتخابی‌تر عمل می‌کند و عمدتاً اثر خواب‌آور دارد با اثرات ضدتشنج/شل‌کنندگی کمتر؛ با Flumazenil قابل برگشت است."
+  },
+  {
+    "id": "ph-s02-buspirone-1",
+    "topicId": "buspirone",
+    "category": "CNS",
+    "question_fa": "مزیت بوسپیرون در درمان اضطراب چیست؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "خطر بالای دپرسیون تنفسی",
+        "text_en": "High respiratory-depression risk"
+      },
+      {
+        "id": "b",
+        "text_fa": "اثر از طریق GABA",
+        "text_en": "Acts via GABA"
+      },
+      {
+        "id": "c",
+        "text_fa": "فقدان تسکین شدید و وابستگی کم",
+        "text_en": "Minimal sedation and low dependence"
+      },
+      {
+        "id": "d",
+        "text_fa": "شروع اثر فوری",
+        "text_en": "Immediate onset"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "Buspirone آگونیست نسبی 5-HT1A است؛ شروع اثر کند دارد اما تسکین، وابستگی و دپرسیون تنفسی کمتری نسبت به بنزودیازپین‌ها ایجاد می‌کند."
+  },
+  {
+    "id": "ph-s02-flumazenil-1",
+    "topicId": "flumazenil",
+    "category": "CNS",
+    "question_fa": "فلومازنیل در کدام موقعیت استفاده می‌شود؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "برگشت اثر بیش‌ازحد بنزودیازپین (آنتاگونیست)",
+        "text_en": "Reversing benzodiazepine overdose (antagonist)"
+      },
+      {
+        "id": "b",
+        "text_fa": "برگشت اوپیوئید",
+        "text_en": "Reversing opioid overdose"
+      },
+      {
+        "id": "c",
+        "text_fa": "القای بیهوشی",
+        "text_en": "Inducing anesthesia"
+      },
+      {
+        "id": "d",
+        "text_fa": "درمان تشنج",
+        "text_en": "Treating seizures"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation_fa": "Flumazenil آنتاگونیست رقابتی گیرندهٔ بنزودیازپین است؛ در بیماران وابسته می‌تواند تشنج ایجاد کند، لذا با احتیاط به‌کار می‌رود."
+  },
+  {
+    "id": "ph-s02-bisacodyl-1",
+    "topicId": "bisacodyl",
+    "category": "GI",
+    "question_fa": "بیزاکودیل در کدام دسته از ملین‌ها قرار می‌گیرد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "ملین اسمزی",
+        "text_en": "Osmotic laxative"
+      },
+      {
+        "id": "b",
+        "text_fa": "نرم‌کنندهٔ مدفوع",
+        "text_en": "Stool softener"
+      },
+      {
+        "id": "c",
+        "text_fa": "ملین محرک",
+        "text_en": "Stimulant laxative"
+      },
+      {
+        "id": "d",
+        "text_fa": "ملین حجم‌دهنده",
+        "text_en": "Bulk-forming laxative"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "Bisacodyl با تحریک شبکهٔ عصبی روده و افزایش حرکات دودی و ترشح، به‌عنوان ملین محرک عمل می‌کند؛ مصرف طولانی توصیه نمی‌شود."
+  },
+  {
+    "id": "ph-s02-lactulose-1",
+    "topicId": "lactulose",
+    "category": "GI",
+    "question_fa": "لاکتولوز علاوه بر یبوست در کدام مورد کاربرد دارد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "کاهش قند خون",
+        "text_en": "Lowering glucose"
+      },
+      {
+        "id": "b",
+        "text_fa": "انسفالوپاتی کبدی (کاهش جذب آمونیاک)",
+        "text_en": "Hepatic encephalopathy (reducing ammonia absorption)"
+      },
+      {
+        "id": "c",
+        "text_fa": "درمان اسهال",
+        "text_en": "Treating diarrhea"
+      },
+      {
+        "id": "d",
+        "text_fa": "درمان رفلاکس",
+        "text_en": "Treating reflux"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "Lactulose ملین اسمزی است؛ در روده به اسیدهای آلی تبدیل، pH را کاهش و با تله‌اندازی آمونیاک (NH4+) در درمان انسفالوپاتی کبدی کمک می‌کند."
+  },
+  {
+    "id": "ph-s02-sulfasalazine-1",
+    "topicId": "sulfasalazine",
+    "category": "GI",
+    "question_fa": "سولفاسالازین عمدتاً در کدام بیماری کاربرد دارد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "عفونت ادراری حاد",
+        "text_en": "Acute UTI"
+      },
+      {
+        "id": "b",
+        "text_fa": "بیماری التهابی روده (IBD)",
+        "text_en": "Inflammatory bowel disease"
+      },
+      {
+        "id": "c",
+        "text_fa": "دیابت",
+        "text_en": "Diabetes"
+      },
+      {
+        "id": "d",
+        "text_fa": "میگرن",
+        "text_en": "Migraine"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "Sulfasalazine پیش‌داروی 5-ASA است که در کولون آزاد و اثر ضدالتهابی موضعی دارد؛ در IBD (به‌ویژه کولیت اولسراتیو) و برخی آرتریت‌ها استفاده می‌شود."
+  },
+  {
+    "id": "ph-s02-chlorpromazine-1",
+    "topicId": "chlorpromazine",
+    "category": "Psychiatry",
+    "question_fa": "کلرپرومازین به‌عنوان آنتی‌سایکوتیک تیپیک کم‌پتانسی چه مشخصه‌ای دارد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "بدون اثر بر پرولاکتین",
+        "text_en": "No prolactin effect"
+      },
+      {
+        "id": "b",
+        "text_fa": "عوارض آنتی‌کولینرژیک/تسکینی بیشتر و EPS کمتر",
+        "text_en": "More anticholinergic/sedative, less EPS"
+      },
+      {
+        "id": "c",
+        "text_fa": "آگونیست D2",
+        "text_en": "D2 agonist"
+      },
+      {
+        "id": "d",
+        "text_fa": "EPS شدید و تسکین کم",
+        "text_en": "Severe EPS, little sedation"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "آنتی‌سایکوتیک‌های کم‌پتانسی مانند Chlorpromazine عوارض آنتی‌کولینرژیک، تسکینی و افت فشار بیشتری دارند و EPS کمتری نسبت به داروهای پرپتانسی؛ هایپرپرولاکتینمی مشترک است."
+  },
+  {
+    "id": "ph-s02-dexamethasone-1",
+    "topicId": "dexamethasone",
+    "category": "Endocrine",
+    "question_fa": "دگزامتازون در مقایسه با هیدروکورتیزون چه ویژگی دارد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "اثر مینرالوکورتیکوئیدی غالب",
+        "text_en": "Predominant mineralocorticoid effect"
+      },
+      {
+        "id": "b",
+        "text_fa": "فاقد اثر ضدالتهابی",
+        "text_en": "No anti-inflammatory effect"
+      },
+      {
+        "id": "c",
+        "text_fa": "اثر کوتاه",
+        "text_en": "Short duration"
+      },
+      {
+        "id": "d",
+        "text_fa": "اثر گلوکوکورتیکوئیدی قوی و اثر مینرالوکورتیکوئیدی ناچیز",
+        "text_en": "Potent glucocorticoid, minimal mineralocorticoid effect"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation_fa": "Dexamethasone گلوکوکورتیکوئید طولانی‌اثر و بسیار قوی با اثر مینرالوکورتیکوئیدی ناچیز است؛ لذا احتباس سدیم/آب کمتری ایجاد می‌کند."
+  },
+  {
+    "id": "ph-s02-fludrocortisone-1",
+    "topicId": "fludrocortisone",
+    "category": "Endocrine",
+    "question_fa": "فلودروکورتیزون عمدتاً به‌دلیل کدام اثر استفاده می‌شود؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "اثر گلوکوکورتیکوئیدی خالص",
+        "text_en": "Pure glucocorticoid"
+      },
+      {
+        "id": "b",
+        "text_fa": "اثر ضددرد",
+        "text_en": "Analgesic effect"
+      },
+      {
+        "id": "c",
+        "text_fa": "اثر مینرالوکورتیکوئیدی قوی (احتباس سدیم)",
+        "text_en": "Strong mineralocorticoid (sodium retention)"
+      },
+      {
+        "id": "d",
+        "text_fa": "کاهش پتاسیم‌خون ناچیز",
+        "text_en": "Negligible potassium effect"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "Fludrocortisone اثر مینرالوکورتیکوئیدی قوی دارد و در نارسایی آدرنال (مثلاً بیماری آدیسون) برای جایگزینی آلدوسترون و حفظ سدیم/حجم استفاده می‌شود."
+  },
+  {
+    "id": "ph-s02-alendronate-1",
+    "topicId": "alendronate",
+    "category": "Endocrine",
+    "question_fa": "مهم‌ترین نکتهٔ مصرف آلندرونات برای کاهش عارضه چیست؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "مصرف همراه با غذا",
+        "text_en": "Take with food"
+      },
+      {
+        "id": "b",
+        "text_fa": "تزریق وریدی روزانه",
+        "text_en": "Daily IV injection"
+      },
+      {
+        "id": "c",
+        "text_fa": "مصرف ناشتا با آب فراوان و ماندن در حالت عمودی",
+        "text_en": "Take fasting with water, remain upright"
+      },
+      {
+        "id": "d",
+        "text_fa": "مصرف شبانه در حالت خوابیده",
+        "text_en": "Take at night lying down"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "بیس‌فسفونات‌ها مانند Alendronate با مهار استئوکلاست‌ها بازجذب استخوان را کاهش می‌دهند؛ برای پیشگیری از ازوفاژیت باید ناشتا با آب و در حالت عمودی مصرف شوند."
+  },
+  {
+    "id": "ph-s02-denosumab-1",
+    "topicId": "denosumab",
+    "category": "Endocrine",
+    "question_fa": "دنوزوماب از طریق مهار کدام مسیر بازجذب استخوان را کاهش می‌دهد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "مهار RANKL و توقف فعال‌سازی استئوکلاست",
+        "text_en": "RANKL inhibition, blocking osteoclast activation"
+      },
+      {
+        "id": "b",
+        "text_fa": "مهار PTH",
+        "text_en": "PTH inhibition"
+      },
+      {
+        "id": "c",
+        "text_fa": "مهار کربنیک‌انیدراز",
+        "text_en": "Carbonic anhydrase inhibition"
+      },
+      {
+        "id": "d",
+        "text_fa": "آگونیسم گیرندهٔ ویتامین D",
+        "text_en": "Vitamin D receptor agonism"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation_fa": "Denosumab آنتی‌بادی مونوکلونال علیه RANKL است و با مهار تمایز/فعالیت استئوکلاست‌ها بازجذب استخوان را کاهش می‌دهد؛ خطر هیپوکلسمی و استئونکروز فک."
+  },
+  {
+    "id": "ph-s02-calcitriol-1",
+    "topicId": "calcitriol",
+    "category": "Endocrine",
+    "question_fa": "کلسی‌تریول کدام نقش فیزیولوژیک را تقویت می‌کند؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "تحریک استئوکلاست‌ها به‌تنهایی",
+        "text_en": "Stimulating osteoclasts alone"
+      },
+      {
+        "id": "b",
+        "text_fa": "افزایش دفع کلیوی کلسیم",
+        "text_en": "Increasing renal calcium excretion"
+      },
+      {
+        "id": "c",
+        "text_fa": "افزایش جذب روده‌ای کلسیم و فسفات",
+        "text_en": "Increasing intestinal calcium and phosphate absorption"
+      },
+      {
+        "id": "d",
+        "text_fa": "مهار جذب کلسیم",
+        "text_en": "Inhibiting calcium absorption"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "Calcitriol فرم فعال ویتامین D (۱،۲۵-دی‌هیدروکسی) است و جذب روده‌ای کلسیم و فسفات را افزایش می‌دهد؛ در بیماری کلیوی و هیپوپاراتیروئیدیسم کاربرد دارد."
+  },
+  {
+    "id": "ph-s02-ethinyl-estradiol-levonorgestrel-1",
+    "topicId": "ethinyl-estradiol-levonorgestrel",
+    "category": "Endocrine",
+    "question_fa": "قرص ترکیبی ضدبارداری عمدتاً از طریق کدام مکانیسم از بارداری جلوگیری می‌کند؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "القای قاعدگی زودرس",
+        "text_en": "Inducing early menses"
+      },
+      {
+        "id": "b",
+        "text_fa": "تحریک تخمک‌گذاری",
+        "text_en": "Stimulating ovulation"
+      },
+      {
+        "id": "c",
+        "text_fa": "مهار موج LH/FSH و جلوگیری از تخمک‌گذاری",
+        "text_en": "Suppressing LH/FSH surge, inhibiting ovulation"
+      },
+      {
+        "id": "d",
+        "text_fa": "افزایش حرکت اسپرم",
+        "text_en": "Enhancing sperm motility"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "استروژن/پروژستین ترکیبی با مهار بازخوردی ترشح گنادوتروپین‌ها از تخمک‌گذاری جلوگیری می‌کند؛ خطر ترومبوآمبولی (به‌ویژه در سیگاری‌های بالای ۳۵ سال)."
+  },
+  {
+    "id": "ph-s02-tamoxifen-1",
+    "topicId": "tamoxifen",
+    "category": "Endocrine",
+    "question_fa": "تاموکسیفن به‌عنوان SERM چه اثر بافت‌ویژه‌ای دارد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "آنتاگونیست استروژن در پستان اما آگونیست نسبی در آندومتر",
+        "text_en": "Estrogen antagonist in breast, partial agonist in endometrium"
+      },
+      {
+        "id": "b",
+        "text_fa": "آنتاگونیست در همهٔ بافت‌ها",
+        "text_en": "Antagonist in all tissues"
+      },
+      {
+        "id": "c",
+        "text_fa": "مهار آروماتاز",
+        "text_en": "Aromatase inhibition"
+      },
+      {
+        "id": "d",
+        "text_fa": "آگونیست کامل استروژن",
+        "text_en": "Full estrogen agonist"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation_fa": "Tamoxifen در بافت پستان آنتاگونیست (درمان سرطان ER-مثبت) اما در آندومتر آگونیست نسبی است و خطر هیپرپلازی/کارسینوم آندومتر و ترومبوز را افزایش می‌دهد."
+  },
+  {
+    "id": "ph-s02-testosterone-cypionate-1",
+    "topicId": "testosterone-cypionate",
+    "category": "Endocrine",
+    "question_fa": "کدام عارضه با تستوسترون اگزوژن طولانی‌مدت انتظار می‌رود؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "افزایش اسپرماتوژنز",
+        "text_en": "Increased spermatogenesis"
+      },
+      {
+        "id": "b",
+        "text_fa": "کاهش هماتوکریت",
+        "text_en": "Decreased hematocrit"
+      },
+      {
+        "id": "c",
+        "text_fa": "سرکوب محور HPG و کاهش اسپرماتوژنز",
+        "text_en": "HPG-axis suppression and reduced spermatogenesis"
+      },
+      {
+        "id": "d",
+        "text_fa": "افزایش LH/FSH",
+        "text_en": "Raised LH/FSH"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "تستوسترون اگزوژن با بازخورد منفی ترشح LH/FSH و اسپرماتوژنز را سرکوب می‌کند؛ عوارض شامل پلی‌سایتمی، آکنه و تغییرات خلقی است."
+  },
+  {
+    "id": "ph-s02-leuprolide-1",
+    "topicId": "leuprolide",
+    "category": "Endocrine",
+    "question_fa": "چرا لوپرولاید در تحریک مداوم اثر مهاری دارد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "مهار ۵-آلفا-ردوکتاز",
+        "text_en": "5-alpha-reductase inhibition"
+      },
+      {
+        "id": "b",
+        "text_fa": "تحریک پیوسته گیرندهٔ GnRH باعث down-regulation و مهار ترشح گنادوتروپین می‌شود",
+        "text_en": "Continuous GnRH-receptor stimulation down-regulates gonadotropin release"
+      },
+      {
+        "id": "c",
+        "text_fa": "مهار آروماتاز",
+        "text_en": "Aromatase inhibition"
+      },
+      {
+        "id": "d",
+        "text_fa": "آنتاگونیست مستقیم GnRH",
+        "text_en": "Direct GnRH antagonist"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "Leuprolide آگونیست GnRH است؛ تجویز پیوسته (برخلاف پالسی) باعث حساسیت‌زدایی گیرنده و کاهش LH/FSH و در نتیجه کاهش هورمون‌های جنسی می‌شود (ابتدا flare گذرا)."
+  },
+  {
+    "id": "ph-s02-desmopressin-1",
+    "topicId": "desmopressin",
+    "category": "Endocrine",
+    "question_fa": "دسموپرسین آنالوگ کدام هورمون است و کجا کاربرد دارد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "آنالوگ آلدوسترون",
+        "text_en": "Aldosterone analog"
+      },
+      {
+        "id": "b",
+        "text_fa": "آنالوگ کورتیزول",
+        "text_en": "Cortisol analog"
+      },
+      {
+        "id": "c",
+        "text_fa": "آنالوگ ADH؛ در دیابت بی‌مزه مرکزی و برخی اختلالات انعقادی",
+        "text_en": "ADH analog; central diabetes insipidus and some bleeding disorders"
+      },
+      {
+        "id": "d",
+        "text_fa": "آنالوگ انسولین",
+        "text_en": "Insulin analog"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "Desmopressin آنالوگ وازوپرسین با اثر عمدتاً V2 است؛ در دیابت بی‌مزهٔ مرکزی، شب‌ادراری و بیماری فون‌ویلبراند/هموفیلی A خفیف (آزادسازی فاکتور VIII) کاربرد دارد."
+  },
+  {
+    "id": "ph-s02-octreotide-1",
+    "topicId": "octreotide",
+    "category": "Endocrine",
+    "question_fa": "اکتریوتاید آنالوگ کدام هورمون است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "گلوکاگون",
+        "text_en": "Glucagon"
+      },
+      {
+        "id": "b",
+        "text_fa": "انسولین",
+        "text_en": "Insulin"
+      },
+      {
+        "id": "c",
+        "text_fa": "سوماتوستاتین",
+        "text_en": "Somatostatin"
+      },
+      {
+        "id": "d",
+        "text_fa": "هورمون رشد",
+        "text_en": "Growth hormone"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "Octreotide آنالوگ سوماتوستاتین است و ترشح GH، گلوکاگون، انسولین و هورمون‌های گوارشی را مهار می‌کند؛ در آکرومگالی، تومورهای نورواندوکرین و خونریزی واریس کاربرد دارد."
+  },
+  {
+    "id": "ph-s02-semaglutide-1",
+    "topicId": "semaglutide",
+    "category": "Endocrine",
+    "question_fa": "سماگلوتاید در کدام دسته قرار می‌گیرد و چه اثری دارد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "سولفونیل‌اوره",
+        "text_en": "Sulfonylurea"
+      },
+      {
+        "id": "b",
+        "text_fa": "بیگوانید",
+        "text_en": "Biguanide"
+      },
+      {
+        "id": "c",
+        "text_fa": "مهارکنندهٔ SGLT2",
+        "text_en": "SGLT2 inhibitor"
+      },
+      {
+        "id": "d",
+        "text_fa": "آگونیست گیرندهٔ GLP-1؛ کاهش قند و وزن",
+        "text_en": "GLP-1 receptor agonist; lowers glucose and weight"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation_fa": "Semaglutide آگونیست GLP-1 است؛ ترشح وابسته به گلوکوز انسولین را افزایش، گلوکاگون را کاهش و تخلیهٔ معده را کند می‌کند (کاهش وزن)؛ عوارض گوارشی شایع."
+  },
+  {
+    "id": "ph-s02-sitagliptin-1",
+    "topicId": "sitagliptin",
+    "category": "Endocrine",
+    "question_fa": "سیتاگلیپتین از طریق کدام مکانیسم قند را کاهش می‌دهد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "تحریک مستقیم سلول بتا با بستن K-ATP",
+        "text_en": "Direct K-ATP closure"
+      },
+      {
+        "id": "b",
+        "text_fa": "مهار DPP-4 و افزایش اینکرتین‌های درون‌زاد",
+        "text_en": "DPP-4 inhibition raising endogenous incretins"
+      },
+      {
+        "id": "c",
+        "text_fa": "مهار SGLT2",
+        "text_en": "SGLT2 inhibition"
+      },
+      {
+        "id": "d",
+        "text_fa": "آگونیسم مستقیم GLP-1",
+        "text_en": "Direct GLP-1 agonism"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "Sitagliptin آنزیم DPP-4 را مهار و تجزیهٔ GLP-1/GIP درون‌زاد را کاهش می‌دهد؛ اثر وابسته به گلوکوز دارد و معمولاً خنثی از نظر وزن است."
+  },
+  {
+    "id": "ph-s02-carbamazepine-1",
+    "topicId": "carbamazepine",
+    "category": "CNS",
+    "question_fa": "کدام عارضهٔ مهم با کاربامازپین مرتبط است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "فاقد تداخل دارویی",
+        "text_en": "No drug interactions"
+      },
+      {
+        "id": "b",
+        "text_fa": "هایپرکالمی",
+        "text_en": "Hyperkalemia"
+      },
+      {
+        "id": "c",
+        "text_fa": "مهار آنزیم‌های کبدی",
+        "text_en": "Hepatic enzyme inhibition"
+      },
+      {
+        "id": "d",
+        "text_fa": "القای آنزیم‌های کبدی و هیپوناترمی/آگرانولوسیتوز",
+        "text_en": "Hepatic enzyme induction; hyponatremia/agranulocytosis"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation_fa": "Carbamazepine کانال سدیمی را مهار و آنزیم‌های کبدی (CYP) را القا می‌کند (تداخلات فراوان)؛ عوارض شامل هیپوناترمی (SIADH)، دیسکرازی خونی و واکنش‌های پوستی (به‌ویژه با HLA-B*1502)."
+  },
+  {
+    "id": "ph-s02-lamotrigine-1",
+    "topicId": "lamotrigine",
+    "category": "CNS",
+    "question_fa": "مهم‌ترین عارضهٔ جدی لاموتریژین که نیازمند تیتراسیون آهسته است کدام است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "آگرانولوسیتوز",
+        "text_en": "Agranulocytosis"
+      },
+      {
+        "id": "b",
+        "text_fa": "بثورات پوستی شدید (سندرم استیونز-جانسون)",
+        "text_en": "Severe rash (Stevens-Johnson syndrome)"
+      },
+      {
+        "id": "c",
+        "text_fa": "نفروتوکسیسیته",
+        "text_en": "Nephrotoxicity"
+      },
+      {
+        "id": "d",
+        "text_fa": "فیبروز کبدی",
+        "text_en": "Hepatic fibrosis"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "Lamotrigine کانال سدیمی را مهار می‌کند؛ خطر بثورات پوستی جدی (SJS/TEN) با تیتراسیون سریع افزایش می‌یابد، لذا دوز باید به‌آرامی افزایش یابد."
+  },
+  {
+    "id": "ph-s02-selegiline-1",
+    "topicId": "selegiline",
+    "category": "CNS",
+    "question_fa": "سلژیلین در پارکینسون از طریق کدام مکانیسم کمک می‌کند؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "آگونیسم مستقیم دوپامین",
+        "text_en": "Direct dopamine agonism"
+      },
+      {
+        "id": "b",
+        "text_fa": "آنتی‌کولینرژیک مرکزی",
+        "text_en": "Central anticholinergic"
+      },
+      {
+        "id": "c",
+        "text_fa": "مهار انتخابی MAO-B و افزایش دوپامین",
+        "text_en": "Selective MAO-B inhibition raising dopamine"
+      },
+      {
+        "id": "d",
+        "text_fa": "مهار COMT",
+        "text_en": "COMT inhibition"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "Selegiline با مهار انتخابی MAO-B تجزیهٔ دوپامین را کاهش می‌دهد؛ در دوز بالا انتخاب‌پذیری کاهش و خطر تداخل تیرامینی/سروتونرژیک افزایش می‌یابد."
+  },
+  {
+    "id": "ph-s02-amantadine-1",
+    "topicId": "amantadine",
+    "category": "CNS",
+    "question_fa": "آمانتادین علاوه بر پارکینسون چه کاربرد تاریخی دیگری داشته است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "درمان مالاریا",
+        "text_en": "Malaria treatment"
+      },
+      {
+        "id": "b",
+        "text_fa": "پیشگیری/درمان آنفلوانزای A (مهار پروتئین M2)",
+        "text_en": "Influenza A (M2-protein inhibition)"
+      },
+      {
+        "id": "c",
+        "text_fa": "درمان HIV",
+        "text_en": "HIV treatment"
+      },
+      {
+        "id": "d",
+        "text_fa": "درمان سل",
+        "text_en": "Tuberculosis treatment"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "Amantadine آزادسازی دوپامین را افزایش و NMDA را مهار می‌کند (پارکینسون/دیسکینزی)؛ سابقاً به‌عنوان ضدویروس آنفلوانزای A (مهار کانال M2) استفاده می‌شد اما مقاومت شایع شده است."
+  },
+  {
+    "id": "ph-s02-fentanyl-1",
+    "topicId": "fentanyl",
+    "category": "Analgesics & NSAIDs",
+    "question_fa": "فنتانیل در مقایسه با مورفین چه ویژگی مهمی دارد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "قدرت بسیار بیشتر و خطر بالای دپرسیون تنفسی",
+        "text_en": "Much higher potency and high respiratory-depression risk"
+      },
+      {
+        "id": "b",
+        "text_fa": "قدرت بسیار کمتر",
+        "text_en": "Much lower potency"
+      },
+      {
+        "id": "c",
+        "text_fa": "فاقد اثر بر گیرندهٔ مو",
+        "text_en": "No mu-receptor effect"
+      },
+      {
+        "id": "d",
+        "text_fa": "آنتاگونیست اوپیوئیدی",
+        "text_en": "Opioid antagonist"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation_fa": "Fentanyl آگونیست قوی گیرندهٔ مو با قدرت بسیار بالاتر از مورفین است؛ خطر دپرسیون تنفسی کشنده بالا و با Naloxone قابل برگشت است."
+  },
+  {
+    "id": "ph-s02-methadone-1",
+    "topicId": "methadone",
+    "category": "Analgesics & NSAIDs",
+    "question_fa": "متادون به چه دلیل در درمان نگه‌دارندهٔ اعتیاد به اوپیوئید استفاده می‌شود؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "آنتاگونیست کامل اوپیوئید",
+        "text_en": "Full opioid antagonist"
+      },
+      {
+        "id": "b",
+        "text_fa": "فاقد خطر دپرسیون تنفسی",
+        "text_en": "No respiratory-depression risk"
+      },
+      {
+        "id": "c",
+        "text_fa": "بدون اثر بر QT",
+        "text_en": "No QT effect"
+      },
+      {
+        "id": "d",
+        "text_fa": "آگونیست طولانی‌اثر که علائم ترک و ولع را کنترل می‌کند",
+        "text_en": "Long-acting agonist controlling withdrawal/craving"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation_fa": "Methadone آگونیست طولانی‌اثر گیرندهٔ مو (و آنتاگونیست NMDA) است؛ در درمان نگه‌دارنده علائم ترک را کنترل می‌کند اما خطر طولانی‌شدن QT و دپرسیون تنفسی دارد."
+  },
+  {
+    "id": "ph-s02-tramadol-1",
+    "topicId": "tramadol",
+    "category": "Analgesics & NSAIDs",
+    "question_fa": "کدام گزاره دربارهٔ ترامادول درست است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "فاقد خطر سندرم سروتونین",
+        "text_en": "No serotonin-syndrome risk"
+      },
+      {
+        "id": "b",
+        "text_fa": "آگونیست ضعیف اوپیوئیدی همراه با مهار بازجذب سروتونین/نوراپی‌نفرین و کاهش آستانهٔ تشنج",
+        "text_en": "Weak opioid agonist plus serotonin/NE reuptake inhibition; lowers seizure threshold"
+      },
+      {
+        "id": "c",
+        "text_fa": "آنتاگونیست قوی اوپیوئید",
+        "text_en": "Strong opioid antagonist"
+      },
+      {
+        "id": "d",
+        "text_fa": "بدون اثر مرکزی",
+        "text_en": "No central effect"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "Tramadol آگونیست ضعیف مو و مهارکنندهٔ بازجذب سروتونین/نوراپی‌نفرین است؛ خطر سندرم سروتونین (به‌ویژه با SSRI/SNRI) و کاهش آستانهٔ تشنج دارد."
+  },
+  {
+    "id": "ph-s02-amitriptyline-1",
+    "topicId": "amitriptyline",
+    "category": "Psychiatry",
+    "question_fa": "مهم‌ترین خطر مسمومیت با آمی‌تریپتیلین (TCA) کدام است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "سمیّت قلبی (آریتمی، گشادشدن QRS) و اثرات آنتی‌کولینرژیک",
+        "text_en": "Cardiotoxicity (QRS widening) and anticholinergic effects"
+      },
+      {
+        "id": "b",
+        "text_fa": "فیبروز ریوی",
+        "text_en": "Pulmonary fibrosis"
+      },
+      {
+        "id": "c",
+        "text_fa": "نفروتوکسیسیته",
+        "text_en": "Nephrotoxicity"
+      },
+      {
+        "id": "d",
+        "text_fa": "هایپرکالمی",
+        "text_en": "Hyperkalemia"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation_fa": "TCAها مانند Amitriptyline بازجذب سروتونین/نوراپی‌نفرین را مهار می‌کنند؛ در مسمومیت، گشادشدن QRS و آریتمی خطرناک (درمان با بی‌کربنات سدیم) و اثرات آنتی‌کولینرژیک بارز است."
+  },
+  {
+    "id": "ph-s02-venlafaxine-1",
+    "topicId": "venlafaxine",
+    "category": "Psychiatry",
+    "question_fa": "ونلافاکسین در دوز بالا چه اثری ممکن است ایجاد کند؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "کاهش شدید قند خون",
+        "text_en": "Severe hypoglycemia"
+      },
+      {
+        "id": "b",
+        "text_fa": "برادی‌کاردی شدید",
+        "text_en": "Severe bradycardia"
+      },
+      {
+        "id": "c",
+        "text_fa": "هایپرکالمی",
+        "text_en": "Hyperkalemia"
+      },
+      {
+        "id": "d",
+        "text_fa": "افزایش فشار خون (اثر نورآدرنرژیک بیشتر)",
+        "text_en": "Raised blood pressure (greater noradrenergic effect)"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation_fa": "Venlafaxine یک SNRI است؛ در دوزهای بالاتر مهار بازجذب نوراپی‌نفرین بارزتر و ممکن است فشار خون را افزایش دهد؛ قطع ناگهانی علائم ترک دارد."
+  },
+  {
+    "id": "ph-s02-bupropion-1",
+    "topicId": "bupropion",
+    "category": "Psychiatry",
+    "question_fa": "کدام ویژگی بوپروپیون را از SSRIها متمایز می‌کند؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "اثر از طریق سروتونین",
+        "text_en": "Acts via serotonin"
+      },
+      {
+        "id": "b",
+        "text_fa": "فاقد اختلال عملکرد جنسی اما کاهش آستانهٔ تشنج",
+        "text_en": "Lacks sexual dysfunction but lowers seizure threshold"
+      },
+      {
+        "id": "c",
+        "text_fa": "خطر بالای سندرم سروتونین",
+        "text_en": "High serotonin-syndrome risk"
+      },
+      {
+        "id": "d",
+        "text_fa": "افزایش وزن قابل‌توجه",
+        "text_en": "Marked weight gain"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "Bupropion مهارکنندهٔ بازجذب نوراپی‌نفرین-دوپامین (NDRI) است؛ اختلال عملکرد جنسی و افزایش وزن کمتری دارد و در ترک سیگار کمک می‌کند، اما آستانهٔ تشنج را کاهش می‌دهد (منع در اختلالات خوردن/تشنج)."
+  },
+  {
+    "id": "ph-s02-mirtazapine-1",
+    "topicId": "mirtazapine",
+    "category": "Psychiatry",
+    "question_fa": "کدام عارضهٔ شایع میرتازاپین گاهی به‌عنوان اثر درمانی مطلوب است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "کاهش وزن",
+        "text_en": "Weight loss"
+      },
+      {
+        "id": "b",
+        "text_fa": "اسهال",
+        "text_en": "Diarrhea"
+      },
+      {
+        "id": "c",
+        "text_fa": "افزایش اشتها/وزن و خواب‌آوری",
+        "text_en": "Increased appetite/weight and sedation"
+      },
+      {
+        "id": "d",
+        "text_fa": "بی‌خوابی شدید",
+        "text_en": "Severe insomnia"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "Mirtazapine آنتاگونیست α2 و گیرنده‌های 5-HT2/3 و H1 است؛ خواب‌آوری و افزایش اشتها/وزن از عوارض شایع‌اند که در بیماران دچار بی‌خوابی یا کاهش وزن می‌تواند مطلوب باشد."
+  },
+  {
+    "id": "ph-s02-atropine-1",
+    "topicId": "atropine",
+    "category": "Autonomic",
+    "question_fa": "آتروپین از طریق کدام مکانیسم اثر پاراسمپاتولیتیک دارد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "مهار استیل‌کولین‌استراز",
+        "text_en": "Acetylcholinesterase inhibition"
+      },
+      {
+        "id": "b",
+        "text_fa": "آنتاگونیسم گیرندهٔ نیکوتینی",
+        "text_en": "Nicotinic-receptor antagonism"
+      },
+      {
+        "id": "c",
+        "text_fa": "آنتاگونیسم رقابتی گیرنده‌های موسکارینی",
+        "text_en": "Competitive muscarinic-receptor antagonism"
+      },
+      {
+        "id": "d",
+        "text_fa": "آگونیسم β-آدرنرژیک",
+        "text_en": "Beta-adrenergic agonism"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "آتروپین آنتاگونیست رقابتی گیرنده‌های موسکارینی است و اثر پاراسمپاتیک را مهار می‌کند؛ در برادی‌کاردی و مسمومیت کولینرژیک کاربرد دارد."
+  },
+  {
+    "id": "ph-s02-phenylephrine-1",
+    "topicId": "phenylephrine",
+    "category": "Autonomic",
+    "question_fa": "فنیل‌افرین به‌عنوان آگونیست انتخابی کدام گیرنده عمل می‌کند؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "گیرندهٔ دوپامینی",
+        "text_en": "Dopaminergic receptor"
+      },
+      {
+        "id": "b",
+        "text_fa": "گیرندهٔ موسکارینی",
+        "text_en": "Muscarinic receptor"
+      },
+      {
+        "id": "c",
+        "text_fa": "گیرندهٔ β2-آدرنرژیک",
+        "text_en": "Beta-2 adrenergic receptor"
+      },
+      {
+        "id": "d",
+        "text_fa": "گیرندهٔ α1-آدرنرژیک",
+        "text_en": "Alpha-1 adrenergic receptor"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation_fa": "فنیل‌افرین آگونیست انتخابی α1 است و با انقباض عروق فشار خون را بالا می‌برد؛ ممکن است برادی‌کاردی رفلکسی ایجاد کند."
+  },
+  {
+    "id": "ph-s02-acyclovir-1",
+    "topicId": "acyclovir",
+    "category": "Antiviral",
+    "question_fa": "چرا آسیکلوویر برای سلول‌های آلوده به هرپس انتخابی عمل می‌کند؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "مهار ریبوزوم باکتری",
+        "text_en": "Bacterial ribosome inhibition"
+      },
+      {
+        "id": "b",
+        "text_fa": "مهار پروتئاز ویروسی",
+        "text_en": "Viral protease inhibition"
+      },
+      {
+        "id": "c",
+        "text_fa": "مهار نورآمینیداز ویروسی",
+        "text_en": "Viral neuraminidase inhibition"
+      },
+      {
+        "id": "d",
+        "text_fa": "فعال‌سازی اولیه توسط تیمیدین‌کیناز ویروسی",
+        "text_en": "Initial activation by viral thymidine kinase"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation_fa": "آسیکلوویر توسط تیمیدین‌کیناز ویروسی فسفریله و فعال می‌شود؛ شکل تری‌فسفات، DNA-پلیمراز ویروسی را مهار می‌کند؛ لذا انتخابی برای سلول‌های آلوده است."
+  },
+  {
+    "id": "ph-s02-fluconazole-1",
+    "topicId": "fluconazole",
+    "category": "Antifungal",
+    "question_fa": "فلوکونازول با مهار کدام هدف، سنتز ارگوسترول قارچ را مختل می‌کند؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "آنزیم ۱۴-α-دمتیلاز وابسته به P450",
+        "text_en": "14-α-demethylase (P450-dependent)"
+      },
+      {
+        "id": "b",
+        "text_fa": "DNA-ژیراز",
+        "text_en": "DNA-gyrase"
+      },
+      {
+        "id": "c",
+        "text_fa": "دیوارهٔ سلولی باکتری",
+        "text_en": "Bacterial cell wall"
+      },
+      {
+        "id": "d",
+        "text_fa": "پمپ پروتون",
+        "text_en": "Proton pump"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation_fa": "آزول‌ها مانند فلوکونازول آنزیم ۱۴-α-دمتیلاز را مهار و سنتز ارگوسترول غشای قارچ را مختل می‌کنند؛ فلوکونازول نفوذ CSF خوبی دارد."
+  },
+  {
+    "id": "ph-s02-isoniazid-1",
+    "topicId": "isoniazid",
+    "category": "Antimycobacterial",
+    "question_fa": "برای پیشگیری از نوروپاتی محیطی ناشی از ایزونیازید چه چیزی تجویز می‌شود؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "فولیک اسید",
+        "text_en": "Folic acid"
+      },
+      {
+        "id": "b",
+        "text_fa": "ویتامین K",
+        "text_en": "Vitamin K"
+      },
+      {
+        "id": "c",
+        "text_fa": "پیریدوکسین (ویتامین B6)",
+        "text_en": "Pyridoxine (vitamin B6)"
+      },
+      {
+        "id": "d",
+        "text_fa": "ویتامین D",
+        "text_en": "Vitamin D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "ایزونیازید با تداخل در متابولیسم پیریدوکسین می‌تواند نوروپاتی محیطی ایجاد کند؛ تجویز ویتامین B6 از آن پیشگیری می‌کند. هپاتوتوکسیسیته نیز باید پایش شود."
+  },
+  {
+    "id": "ph-s02-cisplatin-1",
+    "topicId": "cisplatin",
+    "category": "Immunosuppressant/Antineoplastic",
+    "question_fa": "مهم‌ترین سمیّت محدودکنندهٔ دوز سیس‌پلاتین کدام است؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "هپاتوتوکسیسیته",
+        "text_en": "Hepatotoxicity"
+      },
+      {
+        "id": "b",
+        "text_fa": "کاردیومیوپاتی",
+        "text_en": "Cardiomyopathy"
+      },
+      {
+        "id": "c",
+        "text_fa": "فیبروز ریوی",
+        "text_en": "Pulmonary fibrosis"
+      },
+      {
+        "id": "d",
+        "text_fa": "نفروتوکسیسیته",
+        "text_en": "Nephrotoxicity"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation_fa": "سیس‌پلاتین با ایجاد cross-link در DNA اثر ضدتوموری دارد؛ نفروتوکسیسیته سمیّت محدودکنندهٔ دوز است (هیدراتاسیون تهاجمی لازم است) و اتوتوکسیسیته نیز شایع است."
   }
 ]

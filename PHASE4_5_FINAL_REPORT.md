@@ -72,7 +72,7 @@ Baseline HEAD: `546176474…` | **کامیتِ محلی انجام شد — بد
 `npm test` ۲۷/۲۷ · `npm run build` exit 0 · `git diff --check` پاک · dev+production preview · Atlas/Study/Lists/Memory/Quiz (تحتِ‌پوششِ تست) · attribution + متادیتا (رندر تأیید شد) · موبایل ۳۷۵px بدونِ سرریز · شناسه/کلیدها بدون تغییر.
 
 ## محدودیت‌ها (رعایت‌شده)
-بدونِ AI/ساختگی/نامرتبط · بدونِ گواهیِ علمیِ بی‌پشتوانه · فایل‌ها دست‌نخورده، واترمارک‌ها حفظ · بدونِ feature/redesign/معماری · **بدونِ commit/push/deploy**.
+بدونِ AI/ساختگی/نامرتبط · بدونِ گواهیِ علمیِ بی‌پشتوانه · فایل‌ها دست‌نخورده، واترمارک‌ها حفظ · بدونِ feature/redesign/معماری · **کامیتِ محلیِ مجاز انجام شد (`a02d279`)؛ بدونِ push/deploy**.
 
 ## Backlog (بدون تکرارِ نامحدودِ جستجو)
 ۳۷ موضوع بدونِ تصویرِ معتبر در `PHASE4_5_NOT_FOUND_REGISTER.json`: مفهومی/overview (apoptosis، classification، cascade، necrosis-patterns، MODY)؛ نیازمندِ EM/IF/رنگِ خاص (MCD، IgA، MS، gout، paget، osteomalacia، osteopetrosis، fracture-healing)؛ گراس/اتوپسیِ نیافته (هماتوم‌های مغزی)؛ و چند موردِ دیگر. نیازمندِ منبع‌یابیِ دستیِ متخصص.

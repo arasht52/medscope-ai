@@ -1,0 +1,88 @@
+{
+ "phase": "5.2",
+ "generated": "2026-11-29",
+ "note": "Concept-level gap reconciliation (Phase 5.2.1). Records distinguish ADDRESSED vs DEFERRED.",
+ "concepts": [
+  {
+   "concept_id": "PX-AUTO",
+   "module": "pharmacology",
+   "concept": "Autonomic pharmacology (muscarinic antagonist/agonist, alpha-1 agonist)",
+   "status": "PARTIALLY ADDRESSED",
+   "action": "Added atropine, phenylephrine (representative). Full ANS block (cholinergics, beta-blockers context, ganglionic) remains.",
+   "priority": "P1",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED"
+  },
+  {
+   "concept_id": "PX-AV",
+   "module": "pharmacology",
+   "concept": "Antivirals",
+   "status": "PARTIALLY ADDRESSED",
+   "action": "Added acyclovir (anti-herpes). Influenza/HIV/HBV-HCV agents remain deferred.",
+   "priority": "P2",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED"
+  },
+  {
+   "concept_id": "PX-AF",
+   "module": "pharmacology",
+   "concept": "Antifungals",
+   "status": "PARTIALLY ADDRESSED",
+   "action": "Added fluconazole (azole). Polyene/echinocandin remain deferred.",
+   "priority": "P2",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED"
+  },
+  {
+   "concept_id": "PX-TB",
+   "module": "pharmacology",
+   "concept": "Antimycobacterials",
+   "status": "PARTIALLY ADDRESSED",
+   "action": "Added isoniazid (rifampin already existed). Ethambutol/pyrazinamide deferred.",
+   "priority": "P2",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED"
+  },
+  {
+   "concept_id": "PX-ONC",
+   "module": "pharmacology",
+   "concept": "Antineoplastics",
+   "status": "PARTIALLY ADDRESSED",
+   "action": "Added cisplatin (platinum). Broader chemo classes (antimetabolites beyond MTX, taxanes, anthracyclines, targeted) deferred.",
+   "priority": "P1",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED"
+  },
+  {
+   "concept_id": "PX-PKPD",
+   "module": "pharmacology",
+   "concept": "Foundational PK/PD (ADME, Vd, clearance, half-life, therapeutic index, receptor pharmacology)",
+   "status": "NOT YET ADDED AS TOPIC",
+   "action": "No standalone foundational-concept topics created this batch; recommend dedicated foundational topics or enrichment.",
+   "priority": "P0/P1",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED"
+  },
+  {
+   "concept_id": "GP-CONCEPTS",
+   "module": "pathology",
+   "concept": "General Pathology foundational concepts (cell injury, inflammation types, hemodynamics, neoplasia, carcinogenesis, molecular mechanisms)",
+   "status": "NOT YET ADDED",
+   "action": "Verification + foundational expansion deferred to next batch (requires careful authoring).",
+   "priority": "P0/P1",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED"
+  },
+  {
+   "concept_id": "HX-NEW",
+   "module": "histology",
+   "concept": "CNS, endocrine, lymphoid/blood, GI-segment, vessel histology",
+   "status": "NOT YET ADDED",
+   "action": "New histology topics require image sourcing + full fields; deferred to next batch.",
+   "priority": "P2",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED"
+  },
+  {
+   "concept_id": "ASSESS",
+   "module": "all",
+   "concept": "Assessment coverage for uncovered topics",
+   "status": "RESOLVED",
+   "action": "62 questions added for 55 pharmacology + 7 histology uncovered topics; every topic now has >=1 bank question.",
+   "priority": "P0",
+   "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED"
+  }
+ ]
+}

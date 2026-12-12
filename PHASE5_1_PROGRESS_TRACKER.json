@@ -1,0 +1,42 @@
+{
+ "phase": "5.1",
+ "generated": "2026-11-29",
+ "baseline_head": "4a1af04",
+ "status": "ASSESSMENT COMPLETE — deliverables generated",
+ "sections": {
+  "baseline": "DONE",
+  "doc_fixes(sec3)": "DONE",
+  "taskA_curriculum": "DONE",
+  "taskB_depth": "DONE",
+  "taskC_assessment": "DONE",
+  "taskD_edu_gaps": "DONE",
+  "taskE_prioritization": "DONE",
+  "evidence_register": "DONE",
+  "executive_report": "DONE"
+ },
+ "priority_counts": {
+  "P0": 1,
+  "P1": 10,
+  "P2": 11
+ },
+ "key_metrics": {
+  "topics": 289,
+  "questions": 383,
+  "pharma_drugs_without_question": 55,
+  "histology_topics_without_question": 7,
+  "depth_needs_expansion_proxy": {
+   "histology": {
+    "SUFFICIENT FOR MVP": 1,
+    "NEEDS TARGETED EXPANSION": 24
+   },
+   "pharmacology": {
+    "SUFFICIENT FOR MVP": 28,
+    "NEEDS TARGETED EXPANSION": 74
+   },
+   "pathology": {
+    "NEEDS TARGETED EXPANSION": 118,
+    "SUFFICIENT FOR MVP": 44
+   }
+  }
+ }
+}

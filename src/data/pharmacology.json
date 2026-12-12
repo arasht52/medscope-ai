@@ -11,7 +11,11 @@
     "Psychiatry",
     "Respiratory",
     "Anesthetics",
-    "Antiparasitic"
+    "Antiparasitic",
+    "Autonomic",
+    "Antiviral",
+    "Antifungal",
+    "Antimycobacterial"
   ],
   "drugs": [
     {
@@ -2876,6 +2880,187 @@
       "references": [
         "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b7a4364-668d-4eb2-a20c-04adc35aabe4"
       ]
+    },
+    {
+      "id": "atropine",
+      "generic_name": "Atropine",
+      "brand_names": [
+        "AtroPen"
+      ],
+      "category": "Autonomic",
+      "drug_class": "Antimuscarinic (Muscarinic Receptor Antagonist)",
+      "mechanism": "آنتاگونیست رقابتی گیرنده‌های موسکارینی (M1-M3)؛ اثر پاراسمپاتولیتیک با مهار استیل‌کولین در گیرنده‌های موسکارینی. فارماکوکینتیک: شروع اثر سریع، عبور از سد خونی-مغزی (اثرات مرکزی در دوز بالا).",
+      "indications": [
+        "برادی‌کاردی علامت‌دار",
+        "مسمومیت با ارگانوفسفره/عوامل کولینرژیک",
+        "کاهش ترشحات پیش از بیهوشی",
+        "مایدریاز تشخیصی (موضعی)"
+      ],
+      "adverse_effects": [
+        "خشکی دهان",
+        "تاری دید و مایدریاز",
+        "احتباس ادراری",
+        "یبوست",
+        "تاکی‌کاردی",
+        "گرمی و قرمزی پوست، هذیان در دوز بالا (سندرم آنتی‌کولینرژیک)"
+      ],
+      "contraindications": [
+        "گلوکوم زاویه‌بسته",
+        "انسداد مجاری ادراری/هایپرتروفی پروستات علامت‌دار",
+        "انسداد گوارشی"
+      ],
+      "interactions": [
+        "تشدید اثر با سایر داروهای آنتی‌کولینرژیک (آنتی‌هیستامین، TCA، برخی آنتی‌سایکوتیک‌ها)"
+      ],
+      "exam_tips": "تمایز کلاس: آنتاگونیست موسکارینی (نه نیکوتینی)؛ پادزهر مسمومیت کولینرژیک. «قرمز مثل چغندر، داغ، خشک، گشاد، دیوانه» نشانهٔ سمیت آنتی‌کولینرژیک است.",
+      "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+      "validation_status": "PENDING_HUMAN_VALIDATION"
+    },
+    {
+      "id": "phenylephrine",
+      "generic_name": "Phenylephrine",
+      "brand_names": [
+        "Neo-Synephrine"
+      ],
+      "category": "Autonomic",
+      "drug_class": "Selective Alpha-1 Adrenergic Agonist",
+      "mechanism": "آگونیست انتخابی گیرندهٔ α1-آدرنرژیک؛ انقباض عروق و افزایش مقاومت محیطی و فشار خون. فارماکودینامیک: افزایش فشار خون می‌تواند برادی‌کاردی رفلکسی ایجاد کند.",
+      "indications": [
+        "افت فشار (به‌ویژه همراه با تاکی‌کاردی)",
+        "احتقان بینی (موضعی/خوراکی)",
+        "مایدریاز بدون سیکلوپلژی (موضعی)"
+      ],
+      "adverse_effects": [
+        "افزایش فشار خون",
+        "برادی‌کاردی رفلکسی",
+        "سردرد",
+        "کاهش جریان خون محیطی/اندام"
+      ],
+      "contraindications": [
+        "فشار خون شدید کنترل‌نشده",
+        "بیماری شدید عروق محیطی"
+      ],
+      "interactions": [
+        "تشدید اثر فشاری با MAOIها و داروهای سمپاتومیمتیک"
+      ],
+      "exam_tips": "تمایز از اپی‌نفرین: فنیل‌افرین فقط α1 است (بدون اثر β)؛ برادی‌کاردی رفلکسی مشخصهٔ آگونیست خالص α1 است.",
+      "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+      "validation_status": "PENDING_HUMAN_VALIDATION"
+    },
+    {
+      "id": "acyclovir",
+      "generic_name": "Acyclovir",
+      "brand_names": [
+        "Zovirax"
+      ],
+      "category": "Antiviral",
+      "drug_class": "Guanosine Nucleoside Analog (Anti-herpesvirus)",
+      "mechanism": "پیش‌دارویی که توسط تیمیدین‌کیناز ویروسی (HSV/VZV) فسفریله و فعال می‌شود؛ شکل تری‌فسفات، DNA-پلیمراز ویروسی را مهار و زنجیرهٔ DNA را خاتمه می‌دهد. فارماکوکینتیک: دفع عمدتاً کلیوی؛ هیدراتاسیون کافی لازم است.",
+      "indications": [
+        "عفونت‌های هرپس سیمپلکس (پوست/مخاط/انسفالیت)",
+        "آبله‌مرغان و زونا (واریسلا-زوستر)"
+      ],
+      "adverse_effects": [
+        "سمیّت کلیوی (کریستالوری) در تزریق سریع/کم‌آبی",
+        "تهوع",
+        "نوروتوکسیسیته در نارسایی کلیه"
+      ],
+      "contraindications": [
+        "حساسیت مفرط؛ احتیاط در نارسایی کلیوی (تنظیم دوز)"
+      ],
+      "interactions": [
+        "افزایش خطر نفروتوکسیسیته با سایر داروهای کلیه‌آزار"
+      ],
+      "exam_tips": "کلید: فعال‌سازی وابسته به تیمیدین‌کیناز ویروسی ⇒ انتخابی برای سلول‌های آلوده؛ مقاومت اغلب از نقص TK ناشی می‌شود.",
+      "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+      "validation_status": "PENDING_HUMAN_VALIDATION"
+    },
+    {
+      "id": "fluconazole",
+      "generic_name": "Fluconazole",
+      "brand_names": [
+        "Diflucan"
+      ],
+      "category": "Antifungal",
+      "drug_class": "Triazole Antifungal",
+      "mechanism": "مهار آنزیم قارچی ۱۴-α-دمتیلاز (وابسته به سیتوکروم P450) و اختلال در سنتز ارگوسترول غشای قارچ. فارماکوکینتیک: فراهمی زیستی خوراکی بالا، نفوذ خوب به CSF، دفع کلیوی.",
+      "indications": [
+        "کاندیدیازیس مخاطی/ادراری",
+        "مننژیت کریپتوکوکی (نگه‌دارنده)",
+        "پیشگیری در بیماران دچار نقص ایمنی"
+      ],
+      "adverse_effects": [
+        "افزایش آنزیم‌های کبدی",
+        "تهوع",
+        "طولانی‌شدن QT",
+        "مهار CYP (تداخلات)"
+      ],
+      "contraindications": [
+        "حساسیت به آزول‌ها؛ احتیاط در بیماری کبدی و داروهای طولانی‌کنندهٔ QT"
+      ],
+      "interactions": [
+        "مهار CYP2C9/3A4 ⇒ افزایش سطح وارفارین، فنی‌توئین، برخی استاتین‌ها"
+      ],
+      "exam_tips": "تمایز آزول‌ها: فلوکونازول نفوذ CSF خوب دارد (کریپتوکوکوز)؛ آمفوتریسین B پلی‌ئن است نه آزول.",
+      "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+      "validation_status": "PENDING_HUMAN_VALIDATION"
+    },
+    {
+      "id": "isoniazid",
+      "generic_name": "Isoniazid",
+      "brand_names": [
+        "INH"
+      ],
+      "category": "Antimycobacterial",
+      "drug_class": "Antitubercular (Mycolic Acid Synthesis Inhibitor)",
+      "mechanism": "پیش‌دارویی که توسط آنزیم کاتالاز-پراکسیداز قارچی (KatG) فعال و سنتز اسید مایکولیک دیوارهٔ مایکوباکتریوم را مهار می‌کند. فارماکوکینتیک: متابولیسم کبدی با استیلاسیون (استیلاتورهای سریع/کند).",
+      "indications": [
+        "درمان و پیشگیری سل (اغلب در رژیم ترکیبی)"
+      ],
+      "adverse_effects": [
+        "هپاتوتوکسیسیته",
+        "نوروپاتی محیطی (کمبود ویتامین B6)",
+        "سندرم شبه‌لوپوس"
+      ],
+      "contraindications": [
+        "بیماری کبدی فعال؛ احتیاط در مصرف الکل"
+      ],
+      "interactions": [
+        "مهار برخی CYP ⇒ افزایش سطح فنی‌توئین؛ تشدید هپاتوتوکسیسیته با ریفامپین"
+      ],
+      "exam_tips": "کلید: پیریدوکسین (B6) برای پیشگیری از نوروپاتی؛ پایش آنزیم کبدی. تک‌دارو فقط در پروفیلاکسی نهفته، نه سل فعال.",
+      "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+      "validation_status": "PENDING_HUMAN_VALIDATION"
+    },
+    {
+      "id": "cisplatin",
+      "generic_name": "Cisplatin",
+      "brand_names": [
+        "Platinol"
+      ],
+      "category": "Immunosuppressant/Antineoplastic",
+      "drug_class": "Platinum-based Alkylating-like Antineoplastic",
+      "mechanism": "اتصال به DNA و ایجاد پیوندهای عرضی (cross-links) درون‌رشته‌ای/بین‌رشته‌ای که همانندسازی و رونویسی را مختل و آپوپتوز را القا می‌کند (مستقل از فاز چرخهٔ سلولی). فارماکوکینتیک: دفع کلیوی؛ هیدراتاسیون تهاجمی لازم است.",
+      "indications": [
+        "تومورهای بیضه، تخمدان، مثانه، ریه و سر و گردن (اغلب در رژیم ترکیبی)"
+      ],
+      "adverse_effects": [
+        "نفروتوکسیسیته (وابسته به دوز)",
+        "اتوتوکسیسیته و وزوز گوش",
+        "تهوع/استفراغ شدید",
+        "نوروپاتی محیطی",
+        "مهار مغز استخوان"
+      ],
+      "contraindications": [
+        "نارسایی کلیوی از پیش موجود",
+        "اختلال شنوایی شدید؛ بارداری"
+      ],
+      "interactions": [
+        "تشدید نفرو/اتوتوکسیسیته با آمینوگلیکوزیدها و داروهای کلیه‌آزار"
+      ],
+      "exam_tips": "کلید: هیدراتاسیون + آمی‌فوستین برای کاهش نفروتوکسیسیته؛ اتوتوکسیسیته و نفروتوکسیسیته مشخصهٔ پلاتین‌هاست.",
+      "evidence_level": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+      "validation_status": "PENDING_HUMAN_VALIDATION"
     }
   ]
 }

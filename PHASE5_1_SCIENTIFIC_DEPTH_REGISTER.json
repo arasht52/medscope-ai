@@ -1,0 +1,3961 @@
+{
+ "phase": "5.1",
+ "generated": "2026-11-29",
+ "method": "Structural field-completeness proxy (objective) + reference-knowledge judgment. NOT a direct textbook comparison. Proxy may understate depth where a topic uses alternate rich fields.",
+ "evidence_level": "CURRICULUM MAPPING VERIFIED (structure) + REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+ "human_review": "HUMAN EXPERT REVIEW REQUIRED",
+ "records": [
+  {
+   "id": "simple-squamous-epithelium",
+   "title_en": "Simple Squamous Epithelium",
+   "module": "histology",
+   "category": "epithelial",
+   "fields_present": 8,
+   "fields_expected": 9,
+   "completeness": 0.89,
+   "richness_chars": 773,
+   "missing_fields": [
+    "stain"
+   ],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "stratified-squamous-epithelium",
+   "title_en": "Stratified Squamous Epithelium",
+   "module": "histology",
+   "category": "epithelial",
+   "fields_present": 6,
+   "fields_expected": 9,
+   "completeness": 0.67,
+   "richness_chars": 516,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "hyaline-cartilage",
+   "title_en": "Hyaline Cartilage",
+   "module": "histology",
+   "category": "connective",
+   "fields_present": 6,
+   "fields_expected": 9,
+   "completeness": 0.67,
+   "richness_chars": 553,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "dense-regular-connective-tissue",
+   "title_en": "Dense Regular Connective Tissue",
+   "module": "histology",
+   "category": "connective",
+   "fields_present": 6,
+   "fields_expected": 9,
+   "completeness": 0.67,
+   "richness_chars": 278,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "skeletal-muscle",
+   "title_en": "Skeletal Muscle",
+   "module": "histology",
+   "category": "muscle",
+   "fields_present": 6,
+   "fields_expected": 9,
+   "completeness": 0.67,
+   "richness_chars": 347,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "cardiac-muscle",
+   "title_en": "Cardiac Muscle",
+   "module": "histology",
+   "category": "muscle",
+   "fields_present": 6,
+   "fields_expected": 9,
+   "completeness": 0.67,
+   "richness_chars": 365,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "smooth-muscle",
+   "title_en": "Smooth Muscle",
+   "module": "histology",
+   "category": "muscle",
+   "fields_present": 6,
+   "fields_expected": 9,
+   "completeness": 0.67,
+   "richness_chars": 314,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "peripheral-nerve",
+   "title_en": "Peripheral Nerve",
+   "module": "histology",
+   "category": "nervous",
+   "fields_present": 6,
+   "fields_expected": 9,
+   "completeness": 0.67,
+   "richness_chars": 469,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "simple-cuboidal-epithelium",
+   "title_en": "Simple Cuboidal Epithelium",
+   "module": "histology",
+   "category": "epithelial",
+   "fields_present": 6,
+   "fields_expected": 9,
+   "completeness": 0.67,
+   "richness_chars": 329,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "simple-columnar-epithelium",
+   "title_en": "Simple Columnar Epithelium",
+   "module": "histology",
+   "category": "epithelial",
+   "fields_present": 6,
+   "fields_expected": 9,
+   "completeness": 0.67,
+   "richness_chars": 412,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "pseudostratified-columnar-epithelium",
+   "title_en": "Pseudostratified Columnar Epithelium",
+   "module": "histology",
+   "category": "epithelial",
+   "fields_present": 6,
+   "fields_expected": 9,
+   "completeness": 0.67,
+   "richness_chars": 371,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "transitional-epithelium",
+   "title_en": "Transitional Epithelium (Urothelium)",
+   "module": "histology",
+   "category": "epithelial",
+   "fields_present": 6,
+   "fields_expected": 9,
+   "completeness": 0.67,
+   "richness_chars": 379,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "stratified-squamous-keratinized",
+   "title_en": "Keratinized Stratified Squamous Epithelium",
+   "module": "histology",
+   "category": "epithelial",
+   "fields_present": 6,
+   "fields_expected": 9,
+   "completeness": 0.67,
+   "richness_chars": 389,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "loose-areolar-connective-tissue",
+   "title_en": "Loose (Areolar) Connective Tissue",
+   "module": "histology",
+   "category": "connective",
+   "fields_present": 6,
+   "fields_expected": 9,
+   "completeness": 0.67,
+   "richness_chars": 401,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "adipose-tissue",
+   "title_en": "Adipose Tissue",
+   "module": "histology",
+   "category": "connective",
+   "fields_present": 6,
+   "fields_expected": 9,
+   "completeness": 0.67,
+   "richness_chars": 459,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "elastic-cartilage",
+   "title_en": "Elastic Cartilage",
+   "module": "histology",
+   "category": "connective",
+   "fields_present": 6,
+   "fields_expected": 9,
+   "completeness": 0.67,
+   "richness_chars": 365,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "fibrocartilage",
+   "title_en": "Fibrocartilage",
+   "module": "histology",
+   "category": "connective",
+   "fields_present": 6,
+   "fields_expected": 9,
+   "completeness": 0.67,
+   "richness_chars": 420,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "compact-bone",
+   "title_en": "Compact Bone",
+   "module": "histology",
+   "category": "connective",
+   "fields_present": 6,
+   "fields_expected": 9,
+   "completeness": 0.67,
+   "richness_chars": 416,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "spongy-bone",
+   "title_en": "Spongy (Trabecular) Bone",
+   "module": "histology",
+   "category": "connective",
+   "fields_present": 7,
+   "fields_expected": 9,
+   "completeness": 0.78,
+   "richness_chars": 407,
+   "missing_fields": [
+    "tissue_overview",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "lymph-node",
+   "title_en": "Lymph Node",
+   "module": "histology",
+   "category": "connective",
+   "fields_present": 6,
+   "fields_expected": 9,
+   "completeness": 0.67,
+   "richness_chars": 419,
+   "missing_fields": [
+    "tissue_overview",
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "renal-corpuscle-tubules",
+   "title_en": "Renal Corpuscle and Tubules",
+   "module": "histology",
+   "category": "organ-histology",
+   "fields_present": 7,
+   "fields_expected": 9,
+   "completeness": 0.78,
+   "richness_chars": 467,
+   "missing_fields": [
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "hepatic-lobule",
+   "title_en": "Classical Hepatic Lobule",
+   "module": "histology",
+   "category": "organ-histology",
+   "fields_present": 7,
+   "fields_expected": 9,
+   "completeness": 0.78,
+   "richness_chars": 477,
+   "missing_fields": [
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "pulmonary-alveoli",
+   "title_en": "Pulmonary Alveoli",
+   "module": "histology",
+   "category": "organ-histology",
+   "fields_present": 7,
+   "fields_expected": 9,
+   "completeness": 0.78,
+   "richness_chars": 447,
+   "missing_fields": [
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "small-intestinal-mucosa",
+   "title_en": "Small Intestinal Mucosa",
+   "module": "histology",
+   "category": "organ-histology",
+   "fields_present": 7,
+   "fields_expected": 9,
+   "completeness": 0.78,
+   "richness_chars": 446,
+   "missing_fields": [
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "thick-thin-skin",
+   "title_en": "Thick and Thin Skin",
+   "module": "histology",
+   "category": "organ-histology",
+   "fields_present": 7,
+   "fields_expected": 9,
+   "completeness": 0.78,
+   "richness_chars": 453,
+   "missing_fields": [
+    "stain",
+    "identification_strategy"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "amoxicillin",
+   "title_en": "Amoxicillin",
+   "module": "pharmacology",
+   "category": "Antibiotics",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 604,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "azithromycin",
+   "title_en": "Azithromycin",
+   "module": "pharmacology",
+   "category": "Antibiotics",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 375,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "ciprofloxacin",
+   "title_en": "Ciprofloxacin",
+   "module": "pharmacology",
+   "category": "Antibiotics",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 427,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "doxycycline",
+   "title_en": "Doxycycline",
+   "module": "pharmacology",
+   "category": "Antibiotics",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 582,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "vancomycin",
+   "title_en": "Vancomycin",
+   "module": "pharmacology",
+   "category": "Antibiotics",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 386,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "metronidazole",
+   "title_en": "Metronidazole",
+   "module": "pharmacology",
+   "category": "Antibiotics",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 500,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "ceftriaxone",
+   "title_en": "Ceftriaxone",
+   "module": "pharmacology",
+   "category": "Antibiotics",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 406,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "gentamicin",
+   "title_en": "Gentamicin",
+   "module": "pharmacology",
+   "category": "Antibiotics",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 403,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "atorvastatin",
+   "title_en": "Atorvastatin",
+   "module": "pharmacology",
+   "category": "Cardiovascular",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 535,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "lisinopril",
+   "title_en": "Lisinopril",
+   "module": "pharmacology",
+   "category": "Cardiovascular",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 383,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "amlodipine",
+   "title_en": "Amlodipine",
+   "module": "pharmacology",
+   "category": "Cardiovascular",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 350,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "metoprolol",
+   "title_en": "Metoprolol",
+   "module": "pharmacology",
+   "category": "Cardiovascular",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 427,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "furosemide",
+   "title_en": "Furosemide",
+   "module": "pharmacology",
+   "category": "Cardiovascular",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 404,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "losartan",
+   "title_en": "Losartan",
+   "module": "pharmacology",
+   "category": "Cardiovascular",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 361,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "digoxin",
+   "title_en": "Digoxin",
+   "module": "pharmacology",
+   "category": "Cardiovascular",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 408,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "phenytoin",
+   "title_en": "Phenytoin",
+   "module": "pharmacology",
+   "category": "CNS",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 443,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "levodopa-carbidopa",
+   "title_en": "Levodopa-Carbidopa",
+   "module": "pharmacology",
+   "category": "CNS",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 484,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "diazepam",
+   "title_en": "Diazepam",
+   "module": "pharmacology",
+   "category": "CNS",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 372,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "sumatriptan",
+   "title_en": "Sumatriptan",
+   "module": "pharmacology",
+   "category": "CNS",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 370,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "gabapentin",
+   "title_en": "Gabapentin",
+   "module": "pharmacology",
+   "category": "CNS",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 392,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "donepezil",
+   "title_en": "Donepezil",
+   "module": "pharmacology",
+   "category": "CNS",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 340,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "fluoxetine",
+   "title_en": "Fluoxetine",
+   "module": "pharmacology",
+   "category": "Psychiatry",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 386,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "sertraline",
+   "title_en": "Sertraline",
+   "module": "pharmacology",
+   "category": "Psychiatry",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 314,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "haloperidol",
+   "title_en": "Haloperidol",
+   "module": "pharmacology",
+   "category": "Psychiatry",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 382,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "lithium",
+   "title_en": "Lithium",
+   "module": "pharmacology",
+   "category": "Psychiatry",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 381,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "risperidone",
+   "title_en": "Risperidone",
+   "module": "pharmacology",
+   "category": "Psychiatry",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 332,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "ibuprofen",
+   "title_en": "Ibuprofen",
+   "module": "pharmacology",
+   "category": "Analgesics & NSAIDs",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 379,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "acetaminophen",
+   "title_en": "Acetaminophen (Paracetamol)",
+   "module": "pharmacology",
+   "category": "Analgesics & NSAIDs",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 361,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "morphine",
+   "title_en": "Morphine",
+   "module": "pharmacology",
+   "category": "Analgesics & NSAIDs",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 380,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "aspirin",
+   "title_en": "Aspirin",
+   "module": "pharmacology",
+   "category": "Analgesics & NSAIDs",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 478,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "celecoxib",
+   "title_en": "Celecoxib",
+   "module": "pharmacology",
+   "category": "Analgesics & NSAIDs",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 359,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "metformin",
+   "title_en": "Metformin",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 642,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "insulin-regular",
+   "title_en": "Insulin (Regular)",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 366,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "levothyroxine",
+   "title_en": "Levothyroxine",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 444,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "glipizide",
+   "title_en": "Glipizide",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 302,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "hydrocortisone",
+   "title_en": "Hydrocortisone",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 552,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "prednisone",
+   "title_en": "Prednisone",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 440,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "albuterol",
+   "title_en": "Albuterol (Salbutamol)",
+   "module": "pharmacology",
+   "category": "Respiratory",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 363,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "ipratropium",
+   "title_en": "Ipratropium",
+   "module": "pharmacology",
+   "category": "Respiratory",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 349,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "montelukast",
+   "title_en": "Montelukast",
+   "module": "pharmacology",
+   "category": "Respiratory",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 433,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "theophylline",
+   "title_en": "Theophylline",
+   "module": "pharmacology",
+   "category": "Respiratory",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 371,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "omeprazole",
+   "title_en": "Omeprazole",
+   "module": "pharmacology",
+   "category": "GI",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 526,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "famotidine",
+   "title_en": "Famotidine",
+   "module": "pharmacology",
+   "category": "GI",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 355,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "loperamide",
+   "title_en": "Loperamide",
+   "module": "pharmacology",
+   "category": "GI",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 437,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "ondansetron",
+   "title_en": "Ondansetron",
+   "module": "pharmacology",
+   "category": "GI",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 372,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "metoclopramide",
+   "title_en": "Metoclopramide",
+   "module": "pharmacology",
+   "category": "GI",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 419,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "warfarin",
+   "title_en": "Warfarin",
+   "module": "pharmacology",
+   "category": "Anticoagulants",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 456,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "heparin",
+   "title_en": "Heparin (Unfractionated)",
+   "module": "pharmacology",
+   "category": "Anticoagulants",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 415,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "clopidogrel",
+   "title_en": "Clopidogrel",
+   "module": "pharmacology",
+   "category": "Anticoagulants",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 400,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "methotrexate",
+   "title_en": "Methotrexate",
+   "module": "pharmacology",
+   "category": "Immunosuppressant/Antineoplastic",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 557,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "hydrochlorothiazide",
+   "title_en": "Hydrochlorothiazide",
+   "module": "pharmacology",
+   "category": "Cardiovascular",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 628,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "spironolactone",
+   "title_en": "Spironolactone",
+   "module": "pharmacology",
+   "category": "Cardiovascular",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 577,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "acetazolamide",
+   "title_en": "Acetazolamide",
+   "module": "pharmacology",
+   "category": "Cardiovascular",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 509,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "mannitol",
+   "title_en": "Mannitol",
+   "module": "pharmacology",
+   "category": "Cardiovascular",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 603,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "alprazolam",
+   "title_en": "Alprazolam",
+   "module": "pharmacology",
+   "category": "CNS",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 433,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "zolpidem",
+   "title_en": "Zolpidem",
+   "module": "pharmacology",
+   "category": "CNS",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 495,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "buspirone",
+   "title_en": "Buspirone",
+   "module": "pharmacology",
+   "category": "CNS",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 555,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "flumazenil",
+   "title_en": "Flumazenil",
+   "module": "pharmacology",
+   "category": "CNS",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 647,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "bisacodyl",
+   "title_en": "Bisacodyl",
+   "module": "pharmacology",
+   "category": "GI",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 484,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "lactulose",
+   "title_en": "Lactulose",
+   "module": "pharmacology",
+   "category": "GI",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 475,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "sulfasalazine",
+   "title_en": "Sulfasalazine",
+   "module": "pharmacology",
+   "category": "GI",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 535,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "clozapine",
+   "title_en": "Clozapine",
+   "module": "pharmacology",
+   "category": "Psychiatry",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 717,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "chlorpromazine",
+   "title_en": "Chlorpromazine",
+   "module": "pharmacology",
+   "category": "Psychiatry",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 600,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "dexamethasone",
+   "title_en": "Dexamethasone",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 620,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "fludrocortisone",
+   "title_en": "Fludrocortisone",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 508,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "alendronate",
+   "title_en": "Alendronate",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 609,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "denosumab",
+   "title_en": "Denosumab",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 718,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "calcitriol",
+   "title_en": "Calcitriol",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 519,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "ethinyl-estradiol-levonorgestrel",
+   "title_en": "Ethinyl Estradiol / Levonorgestrel",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 690,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "tamoxifen",
+   "title_en": "Tamoxifen",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 591,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "testosterone-cypionate",
+   "title_en": "Testosterone Cypionate",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 504,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "leuprolide",
+   "title_en": "Leuprolide",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 672,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "desmopressin",
+   "title_en": "Desmopressin (DDAVP)",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 747,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "octreotide",
+   "title_en": "Octreotide",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 572,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "methimazole",
+   "title_en": "Methimazole",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 700,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "empagliflozin",
+   "title_en": "Empagliflozin",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 589,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "semaglutide",
+   "title_en": "Semaglutide",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 784,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "sitagliptin",
+   "title_en": "Sitagliptin",
+   "module": "pharmacology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 579,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "valproate",
+   "title_en": "Valproate (Valproic Acid)",
+   "module": "pharmacology",
+   "category": "CNS",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 684,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "carbamazepine",
+   "title_en": "Carbamazepine",
+   "module": "pharmacology",
+   "category": "CNS",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 614,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "lamotrigine",
+   "title_en": "Lamotrigine",
+   "module": "pharmacology",
+   "category": "CNS",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 504,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "selegiline",
+   "title_en": "Selegiline",
+   "module": "pharmacology",
+   "category": "CNS",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 583,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "amantadine",
+   "title_en": "Amantadine",
+   "module": "pharmacology",
+   "category": "CNS",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 541,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "fentanyl",
+   "title_en": "Fentanyl",
+   "module": "pharmacology",
+   "category": "Analgesics & NSAIDs",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 859,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "methadone",
+   "title_en": "Methadone",
+   "module": "pharmacology",
+   "category": "Analgesics & NSAIDs",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 564,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "naloxone",
+   "title_en": "Naloxone",
+   "module": "pharmacology",
+   "category": "Analgesics & NSAIDs",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 633,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "tramadol",
+   "title_en": "Tramadol",
+   "module": "pharmacology",
+   "category": "Analgesics & NSAIDs",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 562,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "amitriptyline",
+   "title_en": "Amitriptyline",
+   "module": "pharmacology",
+   "category": "Psychiatry",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 560,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "venlafaxine",
+   "title_en": "Venlafaxine",
+   "module": "pharmacology",
+   "category": "Psychiatry",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 489,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "bupropion",
+   "title_en": "Bupropion",
+   "module": "pharmacology",
+   "category": "Psychiatry",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 651,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "mirtazapine",
+   "title_en": "Mirtazapine",
+   "module": "pharmacology",
+   "category": "Psychiatry",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 622,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "propofol",
+   "title_en": "Propofol",
+   "module": "pharmacology",
+   "category": "Anesthetics",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 721,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "ketamine",
+   "title_en": "Ketamine",
+   "module": "pharmacology",
+   "category": "Anesthetics",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 1045,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "lidocaine",
+   "title_en": "Lidocaine",
+   "module": "pharmacology",
+   "category": "Anesthetics",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 672,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "albendazole",
+   "title_en": "Albendazole",
+   "module": "pharmacology",
+   "category": "Antiparasitic",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 626,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "ivermectin",
+   "title_en": "Ivermectin",
+   "module": "pharmacology",
+   "category": "Antiparasitic",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 715,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "praziquantel",
+   "title_en": "Praziquantel",
+   "module": "pharmacology",
+   "category": "Antiparasitic",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 688,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "apixaban",
+   "title_en": "Apixaban",
+   "module": "pharmacology",
+   "category": "Anticoagulants",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 544,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "rifampin",
+   "title_en": "Rifampin",
+   "module": "pharmacology",
+   "category": "Antibiotics",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 512,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "budesonide-inhaled",
+   "title_en": "Budesonide (inhaled)",
+   "module": "pharmacology",
+   "category": "Respiratory",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 620,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "cyclophosphamide",
+   "title_en": "Cyclophosphamide",
+   "module": "pharmacology",
+   "category": "Immunosuppressant/Antineoplastic",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 461,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "epinephrine",
+   "title_en": "Epinephrine",
+   "module": "pharmacology",
+   "category": "Cardiovascular",
+   "fields_present": 7,
+   "fields_expected": 7,
+   "completeness": 1.0,
+   "richness_chars": 561,
+   "missing_fields": [],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "caseous-necrosis",
+   "title_en": "Caseous Necrosis",
+   "module": "pathology",
+   "category": "General Pathology",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 539,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "granuloma",
+   "title_en": "Granuloma",
+   "module": "pathology",
+   "category": "General Pathology",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 526,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "dysplasia-cis",
+   "title_en": "Dysplasia & Carcinoma In Situ",
+   "module": "pathology",
+   "category": "General Pathology",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 611,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "atherosclerosis",
+   "title_en": "Atherosclerosis",
+   "module": "pathology",
+   "category": "Cardiovascular",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 943,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "myocardial-infarction",
+   "title_en": "Myocardial Infarction",
+   "module": "pathology",
+   "category": "Cardiovascular",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1066,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "rheumatic-heart-disease",
+   "title_en": "Rheumatic Heart Disease",
+   "module": "pathology",
+   "category": "Cardiovascular",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1034,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "lobar-pneumonia",
+   "title_en": "Lobar Pneumonia",
+   "module": "pathology",
+   "category": "Respiratory",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 607,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "pulmonary-tuberculosis",
+   "title_en": "Pulmonary Tuberculosis",
+   "module": "pathology",
+   "category": "Respiratory",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 612,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "bronchogenic-carcinoma",
+   "title_en": "Bronchogenic Carcinoma",
+   "module": "pathology",
+   "category": "Respiratory",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 680,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "peptic-ulcer-disease",
+   "title_en": "Peptic Ulcer Disease",
+   "module": "pathology",
+   "category": "GI",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 610,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "cirrhosis-of-liver",
+   "title_en": "Cirrhosis of the Liver",
+   "module": "pathology",
+   "category": "Hepatobiliary",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 573,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "hepatocellular-carcinoma",
+   "title_en": "Hepatocellular Carcinoma (HCC)",
+   "module": "pathology",
+   "category": "Hepatobiliary",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1344,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "acute-tubular-necrosis",
+   "title_en": "Acute Tubular Necrosis",
+   "module": "pathology",
+   "category": "Renal",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 608,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "glomerulonephritis-poststreptococcal",
+   "title_en": "Post-Streptococcal Glomerulonephritis",
+   "module": "pathology",
+   "category": "Renal",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 685,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "renal-cell-carcinoma",
+   "title_en": "Renal Cell Carcinoma",
+   "module": "pathology",
+   "category": "Renal",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 640,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "graves-disease",
+   "title_en": "Graves' Disease",
+   "module": "pathology",
+   "category": "Endocrine",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 620,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "papillary-thyroid-carcinoma",
+   "title_en": "Papillary Thyroid Carcinoma",
+   "module": "pathology",
+   "category": "Endocrine",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 572,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "iron-deficiency-anemia",
+   "title_en": "Iron Deficiency Anemia",
+   "module": "pathology",
+   "category": "Hematologic & Lymphoid",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 637,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "hodgkin-lymphoma",
+   "title_en": "Hodgkin Lymphoma",
+   "module": "pathology",
+   "category": "Hematologic & Lymphoid",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 633,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "chronic-myeloid-leukemia",
+   "title_en": "Chronic Myeloid Leukemia",
+   "module": "pathology",
+   "category": "Hematologic & Lymphoid",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 593,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "osteosarcoma",
+   "title_en": "Osteosarcoma",
+   "module": "pathology",
+   "category": "Musculoskeletal",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 595,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "rheumatoid-arthritis",
+   "title_en": "Rheumatoid Arthritis",
+   "module": "pathology",
+   "category": "Musculoskeletal",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 715,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "fibroadenoma-breast",
+   "title_en": "Fibroadenoma of the Breast",
+   "module": "pathology",
+   "category": "Female Reproductive System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 681,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "type-2-diabetes-mellitus",
+   "title_en": "Type 2 Diabetes Mellitus",
+   "module": "pathology",
+   "category": "Endocrine",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 599,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "deep-vein-thrombosis",
+   "title_en": "Deep Vein Thrombosis (DVT)",
+   "module": "pathology",
+   "category": "Cardiovascular",
+   "fields_present": 10,
+   "fields_expected": 11,
+   "completeness": 0.91,
+   "richness_chars": 858,
+   "missing_fields": [
+    "differential_diagnosis"
+   ],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "asthma",
+   "title_en": "Asthma",
+   "module": "pathology",
+   "category": "Respiratory",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 809,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "benign-prostatic-hyperplasia",
+   "title_en": "Benign Prostatic Hyperplasia (BPH)",
+   "module": "pathology",
+   "category": "Male Reproductive System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 701,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "bronchopneumonia",
+   "title_en": "Bronchopneumonia",
+   "module": "pathology",
+   "category": "Respiratory",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 795,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "atypical-mycoplasma-pneumonia",
+   "title_en": "Atypical (Mycoplasma) Pneumonia",
+   "module": "pathology",
+   "category": "Respiratory",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 681,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "idiopathic-pulmonary-fibrosis",
+   "title_en": "Idiopathic Pulmonary Fibrosis (IPF)",
+   "module": "pathology",
+   "category": "Respiratory",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 850,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "pneumoconiosis",
+   "title_en": "Pneumoconiosis (Coal Worker's / Silicosis / Asbestosis)",
+   "module": "pathology",
+   "category": "Respiratory",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1054,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "pulmonary-carcinoid-tumor",
+   "title_en": "Pulmonary Carcinoid Tumor",
+   "module": "pathology",
+   "category": "Respiratory",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 767,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "cushing-syndrome",
+   "title_en": "Cushing Syndrome",
+   "module": "pathology",
+   "category": "Endocrine",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1022,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "primary-hyperaldosteronism",
+   "title_en": "Primary Hyperaldosteronism (Conn Syndrome)",
+   "module": "pathology",
+   "category": "Endocrine",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 886,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "addison-disease",
+   "title_en": "Addison Disease (Primary Chronic Adrenocortical Insufficiency)",
+   "module": "pathology",
+   "category": "Endocrine",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1115,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "pheochromocytoma",
+   "title_en": "Pheochromocytoma",
+   "module": "pathology",
+   "category": "Endocrine",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 965,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "bartholin-cyst-vulvar-inflammation",
+   "title_en": "Bartholin Cyst & Vulvar Inflammatory Conditions",
+   "module": "pathology",
+   "category": "Female Reproductive System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 961,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "lichen-sclerosus-vulva",
+   "title_en": "Lichen Sclerosus & Squamous Cell Hyperplasia (Vulva)",
+   "module": "pathology",
+   "category": "Female Reproductive System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1297,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "condyloma-vin-classic",
+   "title_en": "Condyloma Acuminatum & Classic VIN (HPV-related)",
+   "module": "pathology",
+   "category": "Female Reproductive System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1236,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "differentiated-vin-vulvar-scc",
+   "title_en": "Differentiated VIN & Vulvar Squamous Cell Carcinoma",
+   "module": "pathology",
+   "category": "Female Reproductive System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1211,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "vaginal-scc-rhabdomyosarcoma",
+   "title_en": "Vaginal Squamous Cell Carcinoma & Embryonal Rhabdomyosarcoma",
+   "module": "pathology",
+   "category": "Female Reproductive System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1367,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "cervical-hpv-cin-carcinoma",
+   "title_en": "Cervical HPV Biology, CIN/SIL Spectrum & Cervical Carcinoma",
+   "module": "pathology",
+   "category": "Female Reproductive System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1893,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "cryptorchidism",
+   "title_en": "Cryptorchidism",
+   "module": "pathology",
+   "category": "Male Reproductive System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1319,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "testicular-torsion",
+   "title_en": "Testicular Torsion",
+   "module": "pathology",
+   "category": "Male Reproductive System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 820,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "epididymo-orchitis",
+   "title_en": "Epididymo-orchitis",
+   "module": "pathology",
+   "category": "Male Reproductive System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1223,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "seminoma-embryonal-carcinoma",
+   "title_en": "Seminoma & Embryonal Carcinoma",
+   "module": "pathology",
+   "category": "Male Reproductive System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1549,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "yolk-sac-tumor-choriocarcinoma",
+   "title_en": "Yolk Sac Tumor & Choriocarcinoma",
+   "module": "pathology",
+   "category": "Male Reproductive System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1617,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "sex-cord-tumors-testis",
+   "title_en": "Sex Cord–Stromal Tumors of the Testis (Leydig & Sertoli)",
+   "module": "pathology",
+   "category": "Male Reproductive System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1865,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "astrocytoma-glioblastoma",
+   "title_en": "Astrocytoma & Glioblastoma",
+   "module": "pathology",
+   "category": "Nervous System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 2228,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "meningioma",
+   "title_en": "Meningioma",
+   "module": "pathology",
+   "category": "Nervous System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1220,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "medulloblastoma",
+   "title_en": "Medulloblastoma",
+   "module": "pathology",
+   "category": "Nervous System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1140,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "bacterial-fungal-meningitis",
+   "title_en": "Bacterial & Fungal Meningitis",
+   "module": "pathology",
+   "category": "Nervous System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1589,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "viral-encephalitis",
+   "title_en": "Viral Encephalitis (HSV, VZV, Rabies)",
+   "module": "pathology",
+   "category": "Nervous System",
+   "fields_present": 8,
+   "fields_expected": 11,
+   "completeness": 0.73,
+   "richness_chars": 1675,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis",
+    "image"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "alzheimer-disease",
+   "title_en": "Alzheimer Disease",
+   "module": "pathology",
+   "category": "Nervous System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1370,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "parkinson-disease",
+   "title_en": "Parkinson Disease",
+   "module": "pathology",
+   "category": "Nervous System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1359,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "multiple-sclerosis",
+   "title_en": "Multiple Sclerosis (MS)",
+   "module": "pathology",
+   "category": "Nervous System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1601,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "peripheral-nerve-sheath-tumors",
+   "title_en": "Peripheral Nerve Sheath Tumors (Schwannoma, Neurofibroma, MPNST)",
+   "module": "pathology",
+   "category": "Nervous System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1808,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "ischemic-stroke",
+   "title_en": "Ischemic Stroke (Thrombotic & Embolic)",
+   "module": "pathology",
+   "category": "Nervous System",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1731,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "myocarditis-pericarditis",
+   "title_en": "Myocarditis & Pericarditis",
+   "module": "pathology",
+   "category": "Cardiovascular",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1888,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "gastritis-acute-chronic",
+   "title_en": "Acute & Chronic Gastritis",
+   "module": "pathology",
+   "category": "GI",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1643,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "gastric-carcinoma",
+   "title_en": "Gastric Carcinoma (Intestinal & Diffuse Type)",
+   "module": "pathology",
+   "category": "GI",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1341,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "reflux-esophagitis-barrett",
+   "title_en": "Reflux Esophagitis & Barrett Esophagus",
+   "module": "pathology",
+   "category": "GI",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1156,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "esophageal-carcinoma",
+   "title_en": "Esophageal Carcinoma (Squamous Cell & Adenocarcinoma)",
+   "module": "pathology",
+   "category": "GI",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1240,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "achalasia-mallory-weiss",
+   "title_en": "Achalasia & Mallory-Weiss Syndrome",
+   "module": "pathology",
+   "category": "GI",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1269,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "ibd-crohn-ulcerative-colitis",
+   "title_en": "Inflammatory Bowel Disease (Crohn Disease & Ulcerative Colitis)",
+   "module": "pathology",
+   "category": "GI",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1374,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "celiac-disease",
+   "title_en": "Celiac Disease",
+   "module": "pathology",
+   "category": "GI",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1180,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "c-difficile-colitis",
+   "title_en": "Clostridioides difficile Colitis (Pseudomembranous Colitis)",
+   "module": "pathology",
+   "category": "GI",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1010,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "colorectal-adenocarcinoma-polyps",
+   "title_en": "Colorectal Adenocarcinoma & Polyps (FAP)",
+   "module": "pathology",
+   "category": "GI",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1386,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "oral-mucosal-lesions",
+   "title_en": "Oral Mucosal Lesions (Leukoplakia & Oral SCC)",
+   "module": "pathology",
+   "category": "GI",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1423,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "salivary-gland-tumors",
+   "title_en": "Salivary Gland Tumors (Pleomorphic Adenoma, Warthin Tumor, Mucoepidermoid Carcinoma)",
+   "module": "pathology",
+   "category": "GI",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1673,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "ischemic-bowel-disease",
+   "title_en": "Ischemic Bowel Disease",
+   "module": "pathology",
+   "category": "GI",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 2092,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "chronic-viral-hepatitis-cirrhosis",
+   "title_en": "Chronic Viral Hepatitis & Cirrhosis",
+   "module": "pathology",
+   "category": "Hepatobiliary",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1426,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "hemochromatosis-wilson-disease",
+   "title_en": "Hemochromatosis & Wilson Disease",
+   "module": "pathology",
+   "category": "Hepatobiliary",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1352,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "alpha1-antitrypsin-deficiency",
+   "title_en": "Alpha-1 Antitrypsin Deficiency",
+   "module": "pathology",
+   "category": "Hepatobiliary",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1142,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "cholestatic-liver-disease-pbc-psc",
+   "title_en": "Cholestatic Liver Disease (PBC & PSC)",
+   "module": "pathology",
+   "category": "Hepatobiliary",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1307,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "cholelithiasis-cholecystitis",
+   "title_en": "Cholelithiasis & Cholecystitis",
+   "module": "pathology",
+   "category": "Hepatobiliary",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1576,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "acute-chronic-pancreatitis",
+   "title_en": "Acute & Chronic Pancreatitis",
+   "module": "pathology",
+   "category": "Hepatobiliary",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1670,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "pancreatic-ductal-adenocarcinoma",
+   "title_en": "Pancreatic Ductal Adenocarcinoma",
+   "module": "pathology",
+   "category": "Hepatobiliary",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1163,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "type-1-diabetes-mellitus",
+   "title_en": "Type 1 Diabetes Mellitus",
+   "module": "pathology",
+   "category": "Endocrine",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 740,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "mody-lada-other-diabetes",
+   "title_en": "Other Specific Types of Diabetes (MODY, LADA, Gestational, Secondary)",
+   "module": "pathology",
+   "category": "Endocrine",
+   "fields_present": 7,
+   "fields_expected": 11,
+   "completeness": 0.64,
+   "richness_chars": 842,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis",
+    "complications"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "pituitary-adenoma-functioning",
+   "title_en": "Functioning Pituitary Adenomas",
+   "module": "pathology",
+   "category": "Endocrine",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 896,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "pituitary-adenoma-nonfunctioning",
+   "title_en": "Non-functioning Pituitary Adenoma & Mass Effect",
+   "module": "pathology",
+   "category": "Endocrine",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 797,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "hypopituitarism-sheehan-syndrome",
+   "title_en": "Hypopituitarism & Sheehan Syndrome",
+   "module": "pathology",
+   "category": "Endocrine",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 797,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "hashimoto-thyroiditis",
+   "title_en": "Hashimoto Thyroiditis",
+   "module": "pathology",
+   "category": "Endocrine",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 652,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "toxic-nodular-goiter-toxic-adenoma",
+   "title_en": "Toxic Multinodular Goiter & Toxic Adenoma",
+   "module": "pathology",
+   "category": "Endocrine",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 807,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "follicular-thyroid-carcinoma",
+   "title_en": "Follicular Thyroid Carcinoma",
+   "module": "pathology",
+   "category": "Endocrine",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 656,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "medullary-anaplastic-thyroid-carcinoma",
+   "title_en": "Medullary & Anaplastic Thyroid Carcinoma",
+   "module": "pathology",
+   "category": "Endocrine",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1121,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "gallbladder-carcinoma",
+   "title_en": "Carcinoma of the Gallbladder",
+   "module": "pathology",
+   "category": "Hepatobiliary",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 813,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "polycystic-kidney-disease",
+   "title_en": "Polycystic Kidney Disease (Autosomal Dominant & Recessive)",
+   "module": "pathology",
+   "category": "Renal",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1063,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "tubulointerstitial-nephritis-pyelonephritis",
+   "title_en": "Tubulointerstitial Nephritis & Pyelonephritis",
+   "module": "pathology",
+   "category": "Renal",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1052,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "nephrosclerosis-renal-artery-stenosis",
+   "title_en": "Nephrosclerosis & Renal Artery Stenosis",
+   "module": "pathology",
+   "category": "Renal",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1141,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "angiomyolipoma-renal",
+   "title_en": "Renal Angiomyolipoma",
+   "module": "pathology",
+   "category": "Renal",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 720,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "bladder-urothelial-carcinoma",
+   "title_en": "Urothelial (Transitional Cell) Carcinoma of the Bladder",
+   "module": "pathology",
+   "category": "Renal",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 850,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "wilms-tumor",
+   "title_en": "Wilms Tumor (Nephroblastoma)",
+   "module": "pathology",
+   "category": "Renal",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 994,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "necrosis-patterns-other",
+   "title_en": "Other Necrosis Patterns (Coagulative, Liquefactive, Fat)",
+   "module": "pathology",
+   "category": "General Pathology",
+   "fields_present": 7,
+   "fields_expected": 11,
+   "completeness": 0.64,
+   "richness_chars": 947,
+   "missing_fields": [
+    "definition",
+    "clinical_features",
+    "differential_diagnosis",
+    "complications"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "apoptosis-cell-death",
+   "title_en": "Apoptosis (Programmed Cell Death)",
+   "module": "pathology",
+   "category": "General Pathology",
+   "fields_present": 7,
+   "fields_expected": 11,
+   "completeness": 0.64,
+   "richness_chars": 774,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis",
+    "complications"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "amyloidosis",
+   "title_en": "Amyloidosis",
+   "module": "pathology",
+   "category": "General Pathology",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 837,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "vasculitis-classification-overview",
+   "title_en": "Vasculitis Classification by Vessel Size",
+   "module": "pathology",
+   "category": "General Pathology",
+   "fields_present": 8,
+   "fields_expected": 11,
+   "completeness": 0.73,
+   "richness_chars": 1089,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "tumor-metastasis-cascade",
+   "title_en": "Tumor Metastatic Cascade",
+   "module": "pathology",
+   "category": "General Pathology",
+   "fields_present": 8,
+   "fields_expected": 11,
+   "completeness": 0.73,
+   "richness_chars": 884,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis",
+    "complications"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "vascular-tumors",
+   "title_en": "Vascular Tumors",
+   "module": "pathology",
+   "category": "General Pathology",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 2063,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "non-hodgkin-lymphoma-overview",
+   "title_en": "Non-Hodgkin Lymphoma Overview (DLBCL, Follicular, Burkitt, MALT)",
+   "module": "pathology",
+   "category": "Hematologic & Lymphoid",
+   "fields_present": 8,
+   "fields_expected": 11,
+   "completeness": 0.73,
+   "richness_chars": 974,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis",
+    "complications"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "multiple-myeloma",
+   "title_en": "Multiple Myeloma",
+   "module": "pathology",
+   "category": "Hematologic & Lymphoid",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 837,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "acute-leukemia-aml-all",
+   "title_en": "Acute Leukemia (AML vs ALL)",
+   "module": "pathology",
+   "category": "Hematologic & Lymphoid",
+   "fields_present": 8,
+   "fields_expected": 11,
+   "completeness": 0.73,
+   "richness_chars": 804,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "chronic-lymphocytic-leukemia",
+   "title_en": "Chronic Lymphocytic Leukemia / Small Lymphocytic Lymphoma",
+   "module": "pathology",
+   "category": "Hematologic & Lymphoid",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 794,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "thymoma",
+   "title_en": "Thymoma",
+   "module": "pathology",
+   "category": "Hematologic & Lymphoid",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 671,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "splenomegaly-spleen-pathology",
+   "title_en": "Splenomegaly & Spleen Pathology",
+   "module": "pathology",
+   "category": "Hematologic & Lymphoid",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 842,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "diffuse-large-b-cell-lymphoma",
+   "title_en": "Diffuse Large B-cell Lymphoma (DLBCL)",
+   "module": "pathology",
+   "category": "Hematologic & Lymphoid",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1486,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "follicular-lymphoma",
+   "title_en": "Follicular Lymphoma",
+   "module": "pathology",
+   "category": "Hematologic & Lymphoid",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1300,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "burkitt-lymphoma",
+   "title_en": "Burkitt Lymphoma",
+   "module": "pathology",
+   "category": "Hematologic & Lymphoid",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1424,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "mantle-cell-lymphoma",
+   "title_en": "Mantle Cell Lymphoma",
+   "module": "pathology",
+   "category": "Hematologic & Lymphoid",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1169,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "hairy-cell-leukemia",
+   "title_en": "Hairy Cell Leukemia",
+   "module": "pathology",
+   "category": "Hematologic & Lymphoid",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1321,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "malt-marginal-zone-lymphoma",
+   "title_en": "MALT & Marginal Zone Lymphoma",
+   "module": "pathology",
+   "category": "Hematologic & Lymphoid",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1384,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "chondrosarcoma",
+   "title_en": "Chondrosarcoma",
+   "module": "pathology",
+   "category": "Musculoskeletal",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 735,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "ewing-sarcoma",
+   "title_en": "Ewing Sarcoma",
+   "module": "pathology",
+   "category": "Musculoskeletal",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 787,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "osteochondroma-chondroma",
+   "title_en": "Osteochondroma & Chondroma (Enchondroma)",
+   "module": "pathology",
+   "category": "Musculoskeletal",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 968,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "osteoporosis",
+   "title_en": "Osteoporosis",
+   "module": "pathology",
+   "category": "Musculoskeletal",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 828,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "paget-disease-bone",
+   "title_en": "Paget Disease of Bone",
+   "module": "pathology",
+   "category": "Musculoskeletal",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 911,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "dermatomyositis-polymyositis",
+   "title_en": "Dermatomyositis & Polymyositis",
+   "module": "pathology",
+   "category": "Musculoskeletal",
+   "fields_present": 8,
+   "fields_expected": 11,
+   "completeness": 0.73,
+   "richness_chars": 942,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "duchenne-becker-muscular-dystrophy",
+   "title_en": "Duchenne & Becker Muscular Dystrophy",
+   "module": "pathology",
+   "category": "Musculoskeletal",
+   "fields_present": 8,
+   "fields_expected": 11,
+   "completeness": 0.73,
+   "richness_chars": 994,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis",
+    "image"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "osteoarthritis",
+   "title_en": "Osteoarthritis",
+   "module": "pathology",
+   "category": "Musculoskeletal",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1756,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "gout",
+   "title_en": "Gout",
+   "module": "pathology",
+   "category": "Musculoskeletal",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 2037,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "osteonecrosis",
+   "title_en": "Osteonecrosis (Avascular Necrosis)",
+   "module": "pathology",
+   "category": "Musculoskeletal",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1194,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "fracture-healing",
+   "title_en": "Fracture Healing",
+   "module": "pathology",
+   "category": "Musculoskeletal",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1606,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "skeletal-dysplasias",
+   "title_en": "Skeletal Dysplasias (Achondroplasia, Osteogenesis Imperfecta)",
+   "module": "pathology",
+   "category": "Musculoskeletal",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1605,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "osteopetrosis",
+   "title_en": "Osteopetrosis",
+   "module": "pathology",
+   "category": "Musculoskeletal",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1433,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "cleidocranial-dysplasia",
+   "title_en": "Cleidocranial Dysplasia",
+   "module": "pathology",
+   "category": "Musculoskeletal",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1031,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "osteomalacia-rickets",
+   "title_en": "Osteomalacia and Rickets",
+   "module": "pathology",
+   "category": "Musculoskeletal",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1303,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "copd-emphysema-chronic-bronchitis",
+   "title_en": "COPD (Emphysema & Chronic Bronchitis)",
+   "module": "pathology",
+   "category": "Respiratory",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1037,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "pneumothorax-mesothelioma-pleural",
+   "title_en": "Pneumothorax & Malignant Pleural Mesothelioma",
+   "module": "pathology",
+   "category": "Respiratory",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 946,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "pulmonary-embolism-hypertension",
+   "title_en": "Pulmonary Embolism & Pulmonary Hypertension",
+   "module": "pathology",
+   "category": "Respiratory",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1015,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "laryngeal-carcinoma-vocal-cord-lesions",
+   "title_en": "Laryngeal Carcinoma & Vocal Cord Lesions",
+   "module": "pathology",
+   "category": "Respiratory",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 1051,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "lung-abscess",
+   "title_en": "Lung Abscess",
+   "module": "pathology",
+   "category": "Respiratory",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1224,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "sinonasal-nasopharyngeal-disease",
+   "title_en": "Sinonasal & Nasopharyngeal Disease",
+   "module": "pathology",
+   "category": "Respiratory",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1844,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "cholangiocarcinoma",
+   "title_en": "Cholangiocarcinoma",
+   "module": "pathology",
+   "category": "Hepatobiliary",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 948,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "hepatic-adenoma",
+   "title_en": "Hepatic (Hepatocellular) Adenoma",
+   "module": "pathology",
+   "category": "Hepatobiliary",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 951,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "focal-nodular-hyperplasia",
+   "title_en": "Focal Nodular Hyperplasia (FNH)",
+   "module": "pathology",
+   "category": "Hepatobiliary",
+   "fields_present": 9,
+   "fields_expected": 11,
+   "completeness": 0.82,
+   "richness_chars": 961,
+   "missing_fields": [
+    "definition",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "minimal-change-disease",
+   "title_en": "Minimal Change Disease (MCD)",
+   "module": "pathology",
+   "category": "Renal",
+   "fields_present": 8,
+   "fields_expected": 11,
+   "completeness": 0.73,
+   "richness_chars": 934,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "focal-segmental-glomerulosclerosis",
+   "title_en": "Focal Segmental Glomerulosclerosis (FSGS)",
+   "module": "pathology",
+   "category": "Renal",
+   "fields_present": 8,
+   "fields_expected": 11,
+   "completeness": 0.73,
+   "richness_chars": 738,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "membranous-nephropathy",
+   "title_en": "Membranous Nephropathy",
+   "module": "pathology",
+   "category": "Renal",
+   "fields_present": 8,
+   "fields_expected": 11,
+   "completeness": 0.73,
+   "richness_chars": 868,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "iga-nephropathy",
+   "title_en": "IgA Nephropathy",
+   "module": "pathology",
+   "category": "Renal",
+   "fields_present": 8,
+   "fields_expected": 11,
+   "completeness": 0.73,
+   "richness_chars": 725,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "rapidly-progressive-glomerulonephritis",
+   "title_en": "Rapidly Progressive (Crescentic) Glomerulonephritis",
+   "module": "pathology",
+   "category": "Renal",
+   "fields_present": 8,
+   "fields_expected": 11,
+   "completeness": 0.73,
+   "richness_chars": 957,
+   "missing_fields": [
+    "definition",
+    "gross_features",
+    "differential_diagnosis"
+   ],
+   "depth_status": "NEEDS TARGETED EXPANSION"
+  },
+  {
+   "id": "congenital-renal-anomalies",
+   "title_en": "Congenital Renal Anomalies",
+   "module": "pathology",
+   "category": "Renal",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1849,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "dilated-cardiomyopathy",
+   "title_en": "Dilated Cardiomyopathy (DCM)",
+   "module": "pathology",
+   "category": "Cardiovascular",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1171,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "hypertrophic-cardiomyopathy",
+   "title_en": "Hypertrophic Cardiomyopathy (HCM)",
+   "module": "pathology",
+   "category": "Cardiovascular",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1320,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "restrictive-cardiomyopathy",
+   "title_en": "Restrictive Cardiomyopathy (RCM)",
+   "module": "pathology",
+   "category": "Cardiovascular",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1330,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "epidural-hematoma",
+   "title_en": "Epidural Hematoma",
+   "module": "pathology",
+   "category": "Nervous System",
+   "fields_present": 10,
+   "fields_expected": 11,
+   "completeness": 0.91,
+   "richness_chars": 924,
+   "missing_fields": [
+    "microscopic_features"
+   ],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "subdural-hematoma",
+   "title_en": "Subdural Hematoma",
+   "module": "pathology",
+   "category": "Nervous System",
+   "fields_present": 10,
+   "fields_expected": 11,
+   "completeness": 0.91,
+   "richness_chars": 1172,
+   "missing_fields": [
+    "microscopic_features"
+   ],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "subarachnoid-hemorrhage",
+   "title_en": "Subarachnoid Hemorrhage (SAH)",
+   "module": "pathology",
+   "category": "Nervous System",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1328,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "intracerebral-hemorrhage",
+   "title_en": "Intracerebral (Intraparenchymal) Hemorrhage",
+   "module": "pathology",
+   "category": "Nervous System",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1447,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "oligodendroglioma",
+   "title_en": "Oligodendroglioma",
+   "module": "pathology",
+   "category": "Nervous System",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1243,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "ependymoma",
+   "title_en": "Ependymoma",
+   "module": "pathology",
+   "category": "Nervous System",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1405,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "cns-lymphoma-brain-metastasis",
+   "title_en": "Primary CNS Lymphoma & Brain Metastasis",
+   "module": "pathology",
+   "category": "Nervous System",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1658,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "brain-abscess",
+   "title_en": "Brain Abscess",
+   "module": "pathology",
+   "category": "Nervous System",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1239,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "gestational-trophoblastic-disease",
+   "title_en": "Gestational Trophoblastic Disease (Hydatidiform Mole, Choriocarcinoma)",
+   "module": "pathology",
+   "category": "Female Reproductive System",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 2424,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "primary-hyperparathyroidism",
+   "title_en": "Primary Hyperparathyroidism",
+   "module": "pathology",
+   "category": "Endocrine",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 2001,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "prostatic-adenocarcinoma",
+   "title_en": "Prostatic Adenocarcinoma",
+   "module": "pathology",
+   "category": "Male Reproductive System",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1881,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "prostatitis",
+   "title_en": "Prostatitis",
+   "module": "pathology",
+   "category": "Male Reproductive System",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 1689,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "endometrial-hyperplasia-carcinoma",
+   "title_en": "Endometrial Hyperplasia & Carcinoma",
+   "module": "pathology",
+   "category": "Female Reproductive System",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 2233,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "invasive-breast-carcinoma",
+   "title_en": "Invasive Breast Carcinoma",
+   "module": "pathology",
+   "category": "Female Reproductive System",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 2424,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "uterine-leiomyoma-leiomyosarcoma",
+   "title_en": "Uterine Leiomyoma & Leiomyosarcoma",
+   "module": "pathology",
+   "category": "Female Reproductive System",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 2270,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "endometriosis-adenomyosis",
+   "title_en": "Endometriosis & Adenomyosis",
+   "module": "pathology",
+   "category": "Female Reproductive System",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 2376,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  },
+  {
+   "id": "calcific-aortic-stenosis-mitral-valve-prolapse",
+   "title_en": "Calcific Aortic Stenosis & Mitral Valve Prolapse",
+   "module": "pathology",
+   "category": "Cardiovascular",
+   "fields_present": 11,
+   "fields_expected": 11,
+   "completeness": 1.0,
+   "richness_chars": 2364,
+   "missing_fields": [],
+   "depth_status": "SUFFICIENT FOR MVP"
+  }
+ ],
+ "status_counts": {
+  "histology": {
+   "SUFFICIENT FOR MVP": 1,
+   "NEEDS TARGETED EXPANSION": 24
+  },
+  "pharmacology": {
+   "SUFFICIENT FOR MVP": 28,
+   "NEEDS TARGETED EXPANSION": 74
+  },
+  "pathology": {
+   "NEEDS TARGETED EXPANSION": 118,
+   "SUFFICIENT FOR MVP": 44
+  }
+ }
+}

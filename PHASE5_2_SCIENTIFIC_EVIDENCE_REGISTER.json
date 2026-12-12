@@ -1,0 +1,32 @@
+{
+ "phase": "5.2",
+ "generated": "2026-11-29",
+ "disclosure": "All new content is AI-authored from reference knowledge; reference TEXTS were NOT directly accessed; no page numbers/chapters/quotations/approvals fabricated. AI agreement is not independent validation.",
+ "evidence_levels": [
+  "DIRECT SOURCE VERIFIED",
+  "CURRICULUM MAPPING VERIFIED",
+  "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED",
+  "EVIDENCE INSUFFICIENT",
+  "HUMAN EXPERT REVIEW REQUIRED"
+ ],
+ "new_content_evidence": {
+  "6 new drug records": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED; PENDING_HUMAN_VALIDATION",
+  "68 new questions": "REFERENCE KNOWLEDGE — NOT DIRECTLY VERIFIED; PENDING_HUMAN_VALIDATION"
+ },
+ "references_framework": {
+  "pharmacology": [
+   "Katzung",
+   "Goodman & Gilman"
+  ],
+  "histology": [
+   "Junqueira",
+   "Ross & Pawlina"
+  ],
+  "note": "cited by name only; not directly accessed"
+ },
+ "distribution": {
+  "DIRECT_SOURCE_VERIFIED": 0,
+  "REFERENCE_KNOWLEDGE_NOT_DIRECTLY_VERIFIED": 74,
+  "HUMAN_EXPERT_REVIEW_REQUIRED": "ALL new content"
+ }
+}

@@ -971,5 +971,215 @@
     ],
     "correctOptionId": "c",
     "explanation_fa": "طبقه‌بندی بر اساس ضخامت اپیدرم، به‌ویژه لایهٔ شاخی، انجام می‌شود."
+  },
+  {
+    "id": "h-s02-simple-cuboidal-epithelium-1",
+    "topicId": "simple-cuboidal-epithelium",
+    "category": "epithelial",
+    "question_fa": "کدام ویژگی اپیتلیوم مکعبی ساده را بهترین توصیف می‌کند؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "سلول‌های بلند استوانه‌ای با هستهٔ قاعده‌ای",
+        "text_en": "Tall columnar cells with basal nucleus"
+      },
+      {
+        "id": "b",
+        "text_fa": "چند لایه سلول سنگفرشی",
+        "text_en": "Multiple squamous layers"
+      },
+      {
+        "id": "c",
+        "text_fa": "یک لایه سلول با ارتفاع و عرض تقریباً برابر و هستهٔ گرد مرکزی",
+        "text_en": "Single layer of cells of roughly equal height and width with central round nucleus"
+      },
+      {
+        "id": "d",
+        "text_fa": "سلول‌های پهن و نازک با هستهٔ مسطح",
+        "text_en": "Flat thin cells with flattened nucleus"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "اپیتلیوم مکعبی ساده یک لایهٔ واحد از سلول‌های مکعبی با هستهٔ گرد مرکزی است؛ در مجاری غدد و لولهٔ کلیه دیده می‌شود."
+  },
+  {
+    "id": "h-s02-simple-columnar-epithelium-1",
+    "topicId": "simple-columnar-epithelium",
+    "category": "epithelial",
+    "question_fa": "اپیتلیوم استوانه‌ای ساده معمولاً در کدام محل یافت می‌شود؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "مثانه",
+        "text_en": "Urinary bladder"
+      },
+      {
+        "id": "b",
+        "text_fa": "مخاط معده و روده",
+        "text_en": "Lining of stomach and intestine"
+      },
+      {
+        "id": "c",
+        "text_fa": "سطح پوست",
+        "text_en": "Skin surface"
+      },
+      {
+        "id": "d",
+        "text_fa": "آلوئول ریه",
+        "text_en": "Lung alveoli"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "اپیتلیوم استوانه‌ای ساده یک لایه سلول بلند با هستهٔ قاعده‌ای است؛ برای جذب و ترشح در دستگاه گوارش (معده تا رکتوم) مناسب است و اغلب با سلول‌های جامی همراه است."
+  },
+  {
+    "id": "h-s02-loose-areolar-connective-tissue-1",
+    "topicId": "loose-areolar-connective-tissue",
+    "category": "connective",
+    "question_fa": "کدام مشخصه بافت همبند سست (آرئولار) را متمایز می‌کند؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "ماتریکس کلسیفیه",
+        "text_en": "Calcified matrix"
+      },
+      {
+        "id": "b",
+        "text_fa": "رشته‌های کلاژن متراکم و موازی",
+        "text_en": "Dense parallel collagen bundles"
+      },
+      {
+        "id": "c",
+        "text_fa": "فقط سلول‌های چربی",
+        "text_en": "Only adipocytes"
+      },
+      {
+        "id": "d",
+        "text_fa": "ماتریکس فراوان با رشته‌های پراکنده و سلول‌های متنوع",
+        "text_en": "Abundant ground substance with loosely arranged fibers and varied cells"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation_fa": "بافت همبند سست دارای ماتریکس فراوان، رشته‌های کلاژن/الاستیک پراکنده و سلول‌های متنوع (فیبروبلاست، ماکروفاژ، ماست‌سل) است و بستر حمایتی اندام‌ها را می‌سازد."
+  },
+  {
+    "id": "h-s02-elastic-cartilage-1",
+    "topicId": "elastic-cartilage",
+    "category": "connective",
+    "question_fa": "وجه تمایز اصلی غضروف الاستیک از غضروف هیالین چیست؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "فقدان کندروسیت",
+        "text_en": "Absence of chondrocytes"
+      },
+      {
+        "id": "b",
+        "text_fa": "شبکهٔ فراوان رشته‌های الاستیک در ماتریکس",
+        "text_en": "Abundant elastic fibers in the matrix"
+      },
+      {
+        "id": "c",
+        "text_fa": "کلسیفیکاسیون ماتریکس",
+        "text_en": "Calcified matrix"
+      },
+      {
+        "id": "d",
+        "text_fa": "رشته‌های کلاژن نوع I متراکم",
+        "text_en": "Dense type I collagen"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation_fa": "غضروف الاستیک علاوه بر کلاژن نوع II، شبکهٔ فراوانی از رشته‌های الاستیک دارد که انعطاف‌پذیری می‌دهد؛ در لالهٔ گوش و اپی‌گلوت دیده می‌شود."
+  },
+  {
+    "id": "h-s02-fibrocartilage-1",
+    "topicId": "fibrocartilage",
+    "category": "connective",
+    "question_fa": "کدام ویژگی فیبروکارتیلاژ را مشخص می‌کند؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "دسته‌های ضخیم کلاژن نوع I و فقدان پری‌کندریوم",
+        "text_en": "Thick type I collagen bundles and lack of perichondrium"
+      },
+      {
+        "id": "b",
+        "text_fa": "پوشش اپیتلیالی",
+        "text_en": "Epithelial covering"
+      },
+      {
+        "id": "c",
+        "text_fa": "ماتریکس کاملاً شفاف بدون رشته",
+        "text_en": "Clear matrix without fibers"
+      },
+      {
+        "id": "d",
+        "text_fa": "شبکهٔ الاستیک فراوان",
+        "text_en": "Abundant elastic network"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation_fa": "فیبروکارتیلاژ دارای دسته‌های ضخیم کلاژن نوع I، مقاومت کششی بالا و فاقد پری‌کندریوم است؛ در دیسک بین‌مهره‌ای، سمفیز پوبیس و مینیسک دیده می‌شود."
+  },
+  {
+    "id": "h-s02-spongy-bone-1",
+    "topicId": "spongy-bone",
+    "category": "connective",
+    "question_fa": "استخوان اسفنجی (ترابکولار) از نظر ساختاری چه مشخصه‌ای دارد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "استئون‌های متراکم و منظم",
+        "text_en": "Dense regular osteons"
+      },
+      {
+        "id": "b",
+        "text_fa": "فقدان استئوسیت",
+        "text_en": "Absence of osteocytes"
+      },
+      {
+        "id": "c",
+        "text_fa": "شبکه‌ای از ترابکول‌ها با فضاهای حاوی مغز استخوان",
+        "text_en": "Network of trabeculae with marrow-filled spaces"
+      },
+      {
+        "id": "d",
+        "text_fa": "ماتریکس غضروفی",
+        "text_en": "Cartilaginous matrix"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation_fa": "استخوان اسفنجی از تیغه‌ها/ترابکول‌های استخوانی تشکیل شده که فضاهای بینابینی آن حاوی مغز استخوان است؛ برخلاف استخوان متراکم، سیستم هاورسی منظم ندارد."
+  },
+  {
+    "id": "h-s02-lymph-node-1",
+    "topicId": "lymph-node",
+    "category": "connective",
+    "question_fa": "کدام توصیف ساختار گرهٔ لنفی را بهتر نشان می‌دهد؟",
+    "options": [
+      {
+        "id": "a",
+        "text_fa": "آلوئول‌های پوشیده از سورفاکتانت",
+        "text_en": "Surfactant-lined alveoli"
+      },
+      {
+        "id": "b",
+        "text_fa": "جزایر غددی درون‌ریز",
+        "text_en": "Endocrine islets"
+      },
+      {
+        "id": "c",
+        "text_fa": "لایه‌های سنگفرشی مطبق",
+        "text_en": "Stratified squamous layers"
+      },
+      {
+        "id": "d",
+        "text_fa": "قشر حاوی فولیکول‌های لنفوئیدی و مدولا با طناب‌ها و سینوس‌ها",
+        "text_en": "Cortex with lymphoid follicles and medulla with cords and sinuses"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation_fa": "گرهٔ لنفی کپسول‌دار است با قشر (فولیکول‌های B و مراکز زایا)، پاراکورتکس (سلول‌های T) و مدولا (طناب‌ها و سینوس‌های مدولاری)؛ محل فیلتراسیون لنف و پاسخ ایمنی است."
   }
 ]
